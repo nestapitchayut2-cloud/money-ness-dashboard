@@ -713,32 +713,32 @@
   </div></div>
   <div class="tab-panel" data-tgroup="learning" data-tab="week"><div class="card">
       <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px"><button onclick="openBriefFile('ielts-week-theme.md')" style="background:var(--info-soft);color:var(--info);border:none;border-radius:8px;padding:8px 14px;font-size:12px;font-weight:700;cursor:pointer">📅 Weekly Topics — แผนสัปดาห์นี้</button><button onclick="openBriefFile('weekly-report-latest.md')" style="background:var(--warn-soft);color:var(--warn);border:none;border-radius:8px;padding:8px 14px;font-size:12px;font-weight:700;cursor:pointer">📊 Weekly Report — รายงานอาทิตย์ล่าสุด</button></div>
-      <div class="layer-badge">🎯 สัปดาห์นี้ (23–27 พ.ย.): IELTS — Nasdaq หารายได้จากอะไร (listing fees · market data · technology)</div>
+      <div class="layer-badge">🎯 สัปดาห์นี้ (30 พ.ย.–4 ธ.ค.): IELTS — Credit rating agency หากินยังไง (issuer-pays · conflict of interest · downgrade)</div>
       <div class="topic-grid">
         <div class="topic-card">
           <div class="t-day">จ.</div>
           <div class="t-content">📖 Reading</div>
-          <div class="t-learn">ตลาดหลักทรัพย์ยุคใหม่หาเงินจาก data/technology มากกว่าค่าเทรด (Nasdaq Solutions vs Market Services)</div>
+          <div class="t-learn">rating agency หารายได้จากอะไร (issuer-pays vs subscriber-pays) + บทบาทในวิกฤต 2008</div>
         </div>
         <div class="topic-card">
           <div class="t-day">อ.</div>
           <div class="t-content">🎧 Listening</div>
-          <div class="t-learn">Listening S3 ตามรอบ + warm-up คลิปเรื่องตลาดหุ้น/IPO</div>
+          <div class="t-learn">Listening S4 ตามรอบ + warm-up คลิปเรื่อง credit rating (สำเนียง British)</div>
         </div>
         <div class="topic-card">
           <div class="t-day">พ.</div>
           <div class="t-content">📊 Writing T1</div>
-          <div class="t-learn">Process diagram: ขั้นตอนที่บริษัทเข้าจดทะเบียน IPO · ต้องมี overview "Overall, ..."</div>
+          <div class="t-learn">Map: ย่านการเงิน/ท่าเรือของเมืองสมมติ 2000 vs ปัจจุบัน · ต้องมี overview "Overall, ..."</div>
         </div>
         <div class="topic-card post-day">
           <div class="t-day">พฤ.</div>
           <div class="t-content">🗣️ Speaking + คลิป</div>
-          <div class="t-learn">Cue card: Describe a well-known successful company in your country + P3 ทำไมบริษัทเข้าตลาด / ควรลงทุนหุ้นไหม</div>
+          <div class="t-learn">Cue card: Describe a time you checked reviews or ratings before choosing something + P3 เชื่อ rating ได้แค่ไหน / ใครควรจ่ายเงินผู้จัดอันดับ</div>
         </div>
         <div class="topic-card">
           <div class="t-day">ศ.</div>
           <div class="t-content">✍️ Writing T2</div>
-          <div class="t-learn">Discussion: list on a stock exchange vs stay private — discuss both views + give your opinion</div>
+          <div class="t-learn">Problem/Solution: online ratings & reviews ไม่น่าเชื่อถือ — ปัญหาคืออะไร แก้ยังไง</div>
         </div>
       </div>
       <div class="curriculum-box">
@@ -1218,6 +1218,7 @@ const contentDrafts = [
 ];
 
 const learningBriefs = [
+  { label:'29 พ.ย.', day:'อาทิตย์', topic:'IELTS Mock — Writing เต็มชุด T1+T2 (Claude สร้าง) + ปิดเดือน พ.ย. + ธีมใหม่ Credit rating agency + ตาราง risk/return XAU/SPX', path:'C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\sunday-lesson-2026-11-29.md' },
   { label:'22 พ.ย.', day:'อาทิตย์', topic:'IELTS Mock — Speaking เต็มชุด P1+P2+P3 (Claude สร้าง) + ทบทวนเดือน พ.ย. + ธีมใหม่ Nasdaq + rolling correlation XAU/SPX', path:'C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\sunday-lesson-2026-11-22.md' },
   { label:'15 พ.ย.', day:'อาทิตย์', topic:'IELTS — สร้าง Shared Mock #3 (21–22 พ.ย., ยังไม่เผยแพร่) + Weekly review + ธีมใหม่ AI data center', path:'C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\sunday-lesson-2026-11-15.md' },
   { label:'8 พ.ย.', day:'อาทิตย์', topic:'IELTS Mock — Reading เต็มชุด (3 passages / 40 ข้อ, Claude สร้าง) + Weekly review + ยืนยันธีม index fund + XAU/SPX 3 ปี', path:'C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\sunday-lesson-2026-11-08.md' },
@@ -1909,7 +1910,7 @@ function renderWarmup(w){
     '<div style="font-size:11px;color:var(--cyan);margin-top:10px;font-weight:600">👇 ฟังให้ครบก่อน แล้วค่อยลงมือทำโจทย์ด้านล่าง</div>' +
   '</div>';
 }
-const ieltsInfo = { goal:'IELTS Academic · เป้า Overall 7.0+ (ไม่มีพาร์ทต่ำกว่า 6.5) · สอบ ~ก.พ. 2027', theme:'Nasdaq หารายได้จากอะไร — listing fees, market data, technology (23–27 พ.ย.)' };
+const ieltsInfo = { goal:'IELTS Academic · เป้า Overall 7.0+ (ไม่มีพาร์ทต่ำกว่า 6.5) · สอบ ~ก.พ. 2027', theme:'Credit rating agency หากินยังไง — issuer-pays, conflict of interest (30 พ.ย.–4 ธ.ค.)' };
 const ieltsGuides = [
   { label:'📖 Reading', file:'ielts-reading-strategy.md' },
   { label:'🎧 Listening', file:'ielts-listening-strategy.md' },
@@ -1932,6 +1933,76 @@ const IELTS_PARTS = {
                       boxes:[['a','✍️ คำตอบทั้งชุด','...']] }
 };
 const ieltsTasks = [
+  { id:'i1129mockT1', date:'29 พ.ย.', day:'อาทิตย์', part:'Writing Task 1', title:'🧪 Sunday Mock — Writing เต็มชุด (1/2) Task 1 bar chart รีไซเคิลขยะ 5 ประเทศ · 150+ คำ / 20 นาที (โจทย์ที่ Claude สร้างขึ้น)', brief:'sunday-lesson-2026-11-29.md', url:'',
+    warmup:{ mode:'—', clip:'ไม่มี warm-up (วันนี้คือวันสอบซ้อม)', url:'', steps:['Mock day ไม่มี warm-up — เตรียมนาฬิกาจับเวลา 60 นาที ปิด spell-check แล้วเข้า mock เลย'] },
+    questions:`**⚠️ กติกาสภาพสอบจริง (Writing เต็มชุด 60 นาทีเป๊ะ — การ์ดนี้คือ Task 1)**
+
+⚠️ จับเวลารวม 60 นาทีไม่ต่อเวลา (แนะนำ T1 = 20 นาที แล้วไปการ์ด Task 2 ต่อทันที) · ห้าม dict / Google / AI · ปิด spell-check + autocorrect · ที่เงียบ ปิดแจ้งเตือน · 3 นาทีสุดท้าย = proofread การสะกดอย่างเดียว
+
+💡 โจทย์ที่ Claude สร้างขึ้นเองตามรูปแบบข้อสอบจริง (ไม่ใช่ official test) · ตัวเลขสมมติ · หัวข้อนอกสายการเงิน
+
+**Writing Task 1 — 150+ คำ / แนะนำ 20 นาที**
+
+The chart below shows the percentage of household waste that was recycled in five countries in 2010 and 2023.
+
+**Summarise the information by selecting and reporting the main features, and make comparisons where relevant.**
+
+Write at least 150 words.
+
+(Bar chart — แสดงเป็นตัวเลขแทนภาพ)
+
+Germany: 2010 = 62% · 2023 = 67%
+South Korea: 2010 = 49% · 2023 = 58%
+Australia: 2010 = 41% · 2023 = 37%
+United Kingdom: 2010 = 39% · 2023 = 44%
+Thailand: 2010 = 14% · 2023 = 32%
+
+💡 ส่งกลับ: ข้อความที่เขียนจริงไม่แก้ + เวลาจริง + จำนวนคำที่นับเอง`,
+    answerKey:`Overview ที่ต้องมี (≥ 2 ข้อใน "Overall, ..."): เยอรมนีสูงสุดทั้งสองปี · 4 ใน 5 ประเทศเพิ่มขึ้น · ไทยเปลี่ยนมากสุด (เพิ่มกว่าเท่าตัว) แต่ยังต่ำสุด · ออสเตรเลียประเทศเดียวที่ลดลง
+
+จุดตรวจ: ครบ 5 ประเทศ × 2 ปี · เกาหลีเพิ่ม 9 percentage points (ไม่ใช่ 9%) · จัดกลุ่มย่อหน้า (2010 / การเปลี่ยนแปลงถึง 2023) · ห้ามใส่เหตุผลที่ไม่มีในข้อมูล
+
+Model answer (~180 คำ):
+
+The bar chart compares the proportion of household waste that was recycled in five countries in 2010 and 2023.
+
+Overall, recycling rates rose in four of the five countries, with Germany recording the highest figure in both years. The most dramatic change was seen in Thailand, whereas Australia was the only country where the rate fell.
+
+In 2010, Germany recycled 62% of its household waste, considerably more than any other nation. South Korea came second at 49%, followed by Australia and the United Kingdom, at 41% and 39% respectively. Thailand lagged far behind, recycling a mere 14%.
+
+By 2023, Germany's rate had edged up to 67%, while South Korea's had climbed by nine percentage points to 58%. The UK saw a modest increase to 44%. In contrast, Thailand's figure more than doubled to 32%, although it remained the lowest of the five. Australia was the exception, as its rate dropped slightly to 37%, which left it below the UK for the first time.` },
+  { id:'i1129mockT2', date:'29 พ.ย.', day:'อาทิตย์', part:'Writing Task 2', title:'🧪 Sunday Mock — Writing เต็มชุด (2/2) Task 2 Two-part: cashless payments · 250+ คำ / 40 นาที (โจทย์ที่ Claude สร้างขึ้น)', brief:'sunday-lesson-2026-11-29.md', url:'',
+    warmup:{ mode:'—', clip:'ไม่มี warm-up (วันนี้คือวันสอบซ้อม)', url:'', steps:['Mock day ไม่มี warm-up — เตรียมนาฬิกาจับเวลา 60 นาที ปิด spell-check แล้วเข้า mock เลย'] },
+    questions:`**⚠️ กติกาสภาพสอบจริง (ต่อจาก Task 1 — เวลารวมทั้งชุด 60 นาทีเป๊ะ)**
+
+⚠️ แนะนำ 40 นาที (Task 2 คะแนนหนักกว่า Task 1 สองเท่า) · ถึง 60 นาทีรวมหยุดทันที · ห้าม dict / Google / AI · ปิด spell-check · 3 นาทีสุดท้าย = proofread การสะกด
+
+💡 โจทย์ที่ Claude สร้างขึ้นเองตามรูปแบบข้อสอบจริง (ไม่ใช่ official test)
+
+**Writing Task 2 — 250+ คำ / แนะนำ 40 นาที**
+
+In many countries, people now pay for almost everything with mobile apps or bank cards rather than cash.
+
+**Why is this happening? Is this a positive or negative development?**
+
+Give reasons for your answer and include any relevant examples from your own knowledge or experience.
+
+Write at least 250 words.
+
+💡 ส่งกลับ: ข้อความที่เขียนจริงไม่แก้ + เวลาจริง + จำนวนคำที่นับเอง`,
+    answerKey:`ประเภท Two-part question — ต้องตอบทั้ง 2 คำถาม (ทำไม + ดี/ไม่ดี) ตอบข้อเดียว = TR ไม่เกิน 5 · จุดยืนต้องชัดตั้งแต่บทนำ · บทสรุปต้อง paraphrase ไม่พูดซ้ำบทนำ
+
+Model essay (~290 คำ):
+
+Over the past decade, cash has rapidly disappeared from everyday life in many countries, as consumers increasingly pay for goods and services with mobile applications or bank cards. In my view, this shift is driven mainly by convenience and technology, and although it has some drawbacks, it is largely a positive development.
+
+The main reason for this trend is convenience. Paying with a phone takes only a few seconds, and customers no longer need to carry coins or wait for change. In Thailand, for example, QR-code payments have spread to street-food stalls and market vendors, so even very small purchases can be made without cash. A second factor is the widespread ownership of smartphones combined with incentives from banks and payment companies, which often offer cashback or discounts to attract users rather than charging fees. Finally, the pandemic accelerated the change, as many people avoided handling notes and coins for hygiene reasons.
+
+I believe this development is mostly beneficial. Digital payments are safer than carrying large amounts of cash, and every transaction leaves a record, which makes it easier for individuals to track their spending and harder for criminals to hide illegal income. Businesses also save time and money on counting and transporting cash. However, there are genuine concerns. Elderly people and those in rural areas without reliable internet access may be excluded, and some research suggests that people tend to spend more when they do not physically hand over money. Governments therefore need to ensure that cash remains an option for those who depend on it.
+
+In conclusion, the move towards cashless payment is mainly a result of convenience, technology and financial incentives. Provided that vulnerable groups are protected, I consider it a welcome change rather than a threat.
+
+Band Writing รวม ≈ (Task 1 + Task 2 × 2) ÷ 3` },
   { id:'i1127', date:'27 พ.ย.', day:'ศุกร์', part:'Writing Task 2', title:'Discussion essay — should growing companies list on a stock exchange or stay private? (250+ คำ / 40 นาที)', brief:'morning-brief-27nov2026.md', url:'',
     warmup:{ mode:'ถอดเทป 1 นาทีแรก (ปิด transcript)', clip:'How does the stock market work? — Oliver Elfenbaum, TED-Ed (~4–5 นาที · American)', url:'https://ed.ted.com/lessons/how-does-the-stock-market-work-oliver-elfenbaum',
       steps:[

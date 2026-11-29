@@ -5,7 +5,36 @@
 
 ---
 
-## สัปดาห์ปัจจุบัน: 23 – 27 พ.ย. 2026
+## สัปดาห์ปัจจุบัน: 30 พ.ย. – 4 ธ.ค. 2026
+
+✅ **เลือกโดย `sunday-english-lesson` อาทิตย์ 29 พ.ย.** — ใช้ธีมนี้จันทร์ 30 พ.ย. – ศุกร์ 4 ธ.ค.
+ℹ️ เสาร์-อาทิตย์ 5–6 ธ.ค. ไม่ใช่รอบ Shared Mock (รอบ #4 = 2–3 ม.ค. 2570 → สร้างชุดวันอาทิตย์ 27 ธ.ค.) · อาทิตย์ 6 ธ.ค. = สัปดาห์ที่ 1 ของ ธ.ค. → Listening เต็มชุด
+✍️ Sunday Mock 29 พ.ย. = Writing เต็มชุด (การ์ด `i1129mockT1` + `i1129mockT2`) — ถ้า Ness ส่งกลับมา จะได้ band Writing ใหม่ครั้งแรกตั้งแต่ ส.ค.
+
+**5 คำจาก vocab-list ที่ต้องใช้ให้ได้สัปดาห์นี้:** deteriorated · barometers · drawbacks · permissive · rather than
+**1 เรื่องที่ต้องแก้สัปดาห์นี้:** เก็บ 3 นาทีสุดท้ายของทุก Writing task ไว้ proofread การสะกดอย่างเดียว (ข้อผิดพลาดซ้ำ — สะกดผิด ~15 คำใน T2 เดียว)
+
+**ธีม:** Credit rating agency (S&P, Moody's, Fitch) หากินยังไง และมีอำนาจแค่ไหน — โมเดล issuer-pays และ conflict of interest
+**ทำไมธีมนี้:** ต่อจากสาย "ตัวกลางหาเงินยังไง" (broker → PFOF → Nasdaq) ไปที่คนให้คะแนนความน่าเชื่อถือ · ขยายไปหัวข้อทั่วไปเรื่อง ratings & reviews ที่ออกสอบบ่อย · ตรงกับรอบหมุน T1 = map และ T2 = Problem/Solution
+
+**Angle รายวัน:**
+| วัน | ใช้ธีมยังไง |
+|---|---|
+| จันทร์ (Reading) | บทความว่า rating agency หารายได้จากอะไร (issuer-pays vs subscriber-pays) + บทบาทในวิกฤต 2008 — morning brief ต้องหาบทความจริงที่เข้าถึงฟรีเอง ห้ามแต่ง URL |
+| อังคาร (Listening) | Listening **S4** ตามรอบ (S3 ทำแล้ว 24 พ.ย.) + warm-up คลิปเรื่อง credit rating / ความน่าเชื่อถือ — **หมุนกลับสำเนียง British** (สัปดาห์ก่อนใช้ American) |
+| พุธ (Writing T1) | **Map** (รอบหมุนถึงคิว): แผนที่ย่านการเงิน/ท่าเรือของเมืองสมมติ ปี 2000 vs ปัจจุบัน (ผังสมมติ บอกในโจทย์) · ต้องมี overview "Overall, ..." ก่อนรายละเอียด |
+| พฤหัส (Speaking) | Cue card: Describe a time you checked reviews or ratings before buying something or choosing a service + P3: เชื่อ rating ได้แค่ไหน / ผู้ถูกจัดอันดับไม่ควรเป็นคนจ่ายเงินให้ผู้จัดอันดับ / ควรกำกับเว็บรีวิวไหม |
+| ศุกร์ (Writing T2) | **Problem/Solution** (รอบหมุนถึงคิว): Many online ratings and reviews of products and companies are unreliable. What problems does this cause, and what can be done to solve them? |
+
+**Vocab เป้าหมายของสัปดาห์:** creditworthiness · downgrade · default · investment grade · issuer-pays model · conflict of interest
+
+**ข้อมูลตั้งต้น:** ยังไม่ได้ตรวจตัวเลขรายได้ของ S&P Global Ratings / Moody's / Fitch — morning brief ต้องหาจากแหล่งจริงเอง ห้ามแต่งตัวเลข
+
+**Backlog:** งานค้างตรวจ ~46 การ์ด (รวม Writing mock 29 พ.ย. 2 การ์ด) · Shared Mock #3 ยังไม่ยืนยันว่าทำแล้ว
+
+---
+
+## สัปดาห์ก่อนหน้า: 23 – 27 พ.ย. 2026 (เก็บไว้อ้างอิง — ออกโจทย์ครบ 5/5)
 
 ✅ **เลือกโดย `sunday-english-lesson` อาทิตย์ 22 พ.ย.** — ใช้ธีมนี้จันทร์ 23 – ศุกร์ 27 พ.ย.
 ℹ️ เสาร์-อาทิตย์ 28–29 พ.ย. ไม่ใช่รอบ Shared Mock (รอบ #4 = 2–3 ม.ค. 2570) · อาทิตย์ 29 พ.ย. = สัปดาห์ที่ 5 ของเดือน → mock พาร์ทที่ band ต่ำสุด
@@ -163,7 +192,6 @@
 - SWIFT กับระบบชำระเงินระหว่างประเทศ ทำงานยังไงและใครคุม
 - Sovereign wealth fund — กองทุนความมั่งคั่งแห่งชาติลงทุนอะไร
 - ทำไมหุ้น dividend กับหุ้น growth ถึงเหมาะกับนักลงทุนคนละแบบ
-- Credit rating agency (S&P, Moody's, Fitch) หากินยังไงและมีอำนาจแค่ไหน
 
 ---
 
@@ -178,4 +206,5 @@
 - Subscription vs advertising business model (5–6 พ.ย. 2026 — จันทร์–พุธไม่มีโจทย์)
 - Index fund กินส่วนแบ่งตลาดจาก active fund ได้ยังไง (9–13 พ.ย. 2026 — 3/5 วัน)
 - ต้นทุนไฟฟ้าของ AI data center (16–20 พ.ย. 2026 — ออกโจทย์ครบ 5/5)
-- Nasdaq หารายได้จากอะไรบ้าง (23–27 พ.ย. 2026 — สัปดาห์ปัจจุบัน)
+- Nasdaq หารายได้จากอะไรบ้าง (23–27 พ.ย. 2026 — ออกโจทย์ครบ 5/5)
+- Credit rating agency (S&P, Moody's, Fitch) หากินยังไงและมีอำนาจแค่ไหน (30 พ.ย.–4 ธ.ค. 2026 — สัปดาห์ปัจจุบัน)
