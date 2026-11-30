@@ -30,7 +30,18 @@
 
 **ข้อมูลตั้งต้น:** ยังไม่ได้ตรวจตัวเลขรายได้ของ S&P Global Ratings / Moody's / Fitch — morning brief ต้องหาจากแหล่งจริงเอง ห้ามแต่งตัวเลข
 
-**Backlog:** งานค้างตรวจ ~46 การ์ด (รวม Writing mock 29 พ.ย. 2 การ์ด) · Shared Mock #3 ยังไม่ยืนยันว่าทำแล้ว
+**Listening warm-up ของสัปดาห์นี้:**
+- ✅ **เลือกแล้ว (30 พ.ย.) — fallback:** BBC Learning English 6 Minute English "Living with debt" (Neil & Pippa · ~6 นาที · สำเนียง **British**)
+  https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-260528 (หน้า BBC มี transcript + worksheet)
+  ฟังผ่านแอปสำรอง: https://pocketcasts.com/podcast/6-minute-english/48a1eb10-1ad6-0132-b114-5f4c86fd3263/living-with-debt/69970fbb-d148-4581-a8ea-2679bfbf5650
+- หาคลิป British/Australian 3–4 นาทีเรื่อง credit rating agency ที่มี transcript ฟรีไม่เจอ (BBC Money Box "Credit ratings" 13 ก.พ. 2021 ยาว 38 นาที transcript ต้อง login) → ใช้ 6 Minute English แทน
+- โหมด: จ. ฟังดิบ · อ. ฟังซ้ำ+จด · พ. พร้อม transcript · พฤ. shadowing · ศ. ถอดเทป 1 นาทีแรก
+
+**Reading จันทร์ 30 พ.ย. (ใช้แล้ว):** The Conversation — "Why credit rating agencies are still getting away with bad behaviour" (2019) ~1,050 คำ ทั้งบทความ (Section A–D ตามหัวข้อย่อย)
+  https://theconversation.com/why-credit-rating-agencies-are-still-getting-away-with-bad-behaviour-117549
+  ข้อมูลในบทความ: Moody's + S&P = 80% ตลาดโลก, Fitch 15% · ESMA ปรับ Fitch €5.132m · เป็นบทความปี 2019 — ตัวเลขส่วนแบ่งตลาดอาจเก่า ห้ามใช้เป็นข้อมูล T1 วันพุธโดยไม่ตรวจใหม่
+
+**Backlog:** งานค้างตรวจ ~46 การ์ด (30 พ.ย.: 46 การ์ดรวม i1130) (รวม Writing mock 29 พ.ย. 2 การ์ด) · Shared Mock #3 ยังไม่ยืนยันว่าทำแล้ว
 
 ---
 

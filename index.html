@@ -1113,6 +1113,7 @@ const vocab = [
 
 // ── Brief Archive ──
 const morningBriefs = [
+  { label:'30 พ.ย.', day:'จันทร์', topic:'IELTS Reading / Credit rating agencies — issuer-pay model & conflict of interest (The Conversation, ~1,050 คำ, 13 ข้อ / 20 นาที) / EA: Volatile ทองเด้งจาก low 15 เดือน ~$3,664 Caution', path:'C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-30nov2026.md' },
   { label:'27 พ.ย.', day:'ศุกร์', topic:'IELTS Writing Task 2 / Discussion — growing companies: list on a stock exchange vs stay private (250+ คำ / 40 นาที) + Vocab review 5 ข้อ / EA: Sideways ทอง ~$3,550–3,570 กรอบ $3,500–3,600 Black Friday volume บาง Caution', path:'C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-27nov2026.md' },
   { label:'26 พ.ย.', day:'พฤหัส', topic:'IELTS Speaking / Cue card — a well-known successful company in your country + Part 3 go public / ordinary investors / market oversight (เตรียม 1 นาที / พูด 2 นาที) / EA: Volatile ทองหลุด $3,500 ~$3,476 หลัง core PCE ร้อน ไม่เหมาะ test (Thanksgiving volume บาง)', path:'C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-26nov2026.md' },
   { label:'25 พ.ย.', day:'พุธ', topic:'IELTS Writing Task 1 / Process diagram — ขั้นตอน IPO ของบริษัทที่เข้าตลาดหุ้นสหรัฐฯ 9 ขั้น (SEC Investor Bulletin, 150+ คำ / 20 นาที) / EA: Volatile ทองหลุดกลับใต้ $3,600 ~$3,545 กรอบ $3,500–3,600 Pause PCE คืนนี้', path:'C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-25nov2026.md' },
@@ -1933,6 +1934,57 @@ const IELTS_PARTS = {
                       boxes:[['a','✍️ คำตอบทั้งชุด','...']] }
 };
 const ieltsTasks = [
+{ id:'i1130', date:'30 พ.ย.', day:'จันทร์', part:'Reading', title:'Why credit rating agencies are still getting away with bad behaviour (The Conversation, ~1,050 คำ, 13 ข้อ) · ธีม Credit rating agency', brief:'morning-brief-30nov2026.md', url:'https://theconversation.com/why-credit-rating-agencies-are-still-getting-away-with-bad-behaviour-117549',
+    warmup:{ mode:'ฟังดิบ (ไม่ดู transcript)', clip:'Living with debt — BBC Learning English 6 Minute English (Neil & Pippa · ~6 นาที · สำเนียง British)', url:'https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-260528',
+      steps:['ฟังรวด 1 รอบ ไม่หยุด ไม่เปิด transcript','ช่วงต้นมี quiz เรื่องหนี้เฉลี่ยของผู้ใหญ่อังกฤษ — เดาก่อน แล้วจดตัวเลขเฉลยท้ายตอน','จดสำนวนเรื่องหนี้ที่ได้ยินให้ครบที่สุด (~5–6 ตัว)','เขียนสรุป 1 ประโยคภาษาอังกฤษว่า ทำไมหนี้ถึงทำให้คนเครียด','ฟังผ่านแอปสำรอง: https://pocketcasts.com/podcast/6-minute-english/48a1eb10-1ad6-0132-b114-5f4c86fd3263/living-with-debt/69970fbb-d148-4581-a8ea-2679bfbf5650'] },
+    sections:[
+      { key:'a1', type:'tfng', label:'Questions 1–4 · TRUE / FALSE / NOT GIVEN', note:'อ่านบทความที่ URL ด้านบน · ⏱️ จับเวลา 20 นาทีรวมทุกข้อ · ตอบจากบทความเท่านั้น',
+        items:["Credit ratings affect the interest rate that a borrower has to pay.","Under the issuer-pay model, the investors who use a rating are the ones who pay for it.","The writer considers Standard & Poor's to be the most politically biased of the three main agencies.","The penalty imposed on the Fitch group companies in Europe was the largest fine ever given to a rating agency."] },
+      { key:'a2', type:'text', label:'Questions 5–8 · MATCHING HEADINGS', note:'⚠️ ห้ามอ่านหัวข้อย่อยในบทความ — บังไว้ก่อน',
+        text:`Section A = ต้นบทความ ถึงก่อนหัวข้อย่อยแรก · Section B = หัวข้อย่อยที่ 1 · Section C = หัวข้อย่อยที่ 2 (รวมตัวอย่างคดีทั้งหมด) · Section D = หัวข้อย่อยที่ 3 จนจบ
+
+Choose the correct heading for Sections A–D. There are more headings than sections.
+
+i. Ratings at the centre of repeated financial disasters
+ii. Four reasons existing rules fall short
+iii. New laws around the world, yet misconduct continues
+iv. Why misconduct should be treated as a crime
+v. How investors can check a rating for themselves
+vi. A plan to make investors pay for ratings
+vii. The rapid growth of small agencies in Asia
+
+5. Section A
+6. Section B
+7. Section C
+8. Section D`, placeholder:'5. \n6. \n7. \n8. ' },
+      { key:'a3', type:'text', label:'Questions 9–11 · SUMMARY COMPLETION (NO MORE THAN THREE WORDS AND/OR A NUMBER)', note:'ใช้คำ/ตัวเลขจากบทความ · เกิน 3 คำ/สะกดผิด = ผิด',
+        text:`The rating industry is highly concentrated: Moody's and Standard & Poor's together control **(9) ______** of the global market, and Fitch holds a further 15%. Problems have been found in several countries. In Europe, one shareholder indirectly owned **(10) ______** of each Fitch group company while also sitting on the boards of companies that Fitch rated. In South Africa, the agency GCR was given an administrative penalty of **(11) ______**.`, placeholder:'9. \n10. \n11. ' },
+      { key:'a4', type:'text', label:'Questions 12–13 · MULTIPLE CHOICE', note:'เลือก A–D ข้อละ 1 ตัว',
+        text:`**12.** What does the writer say about individual employees of rating agencies?
+A. They are paid directly by the issuers they rate.
+B. They face no criminal liability.
+C. They are appointed by financial regulators.
+D. They usually work alone rather than in teams.
+
+**13.** What is the writer's main recommendation?
+A. abandoning the issuer-pay model completely
+B. increasing scrutiny by investors and the media
+C. making rating misconduct a criminal offence
+D. allowing more competition among agencies`, placeholder:'12. \n13. ' }
+    ],
+    answerKey:`1. TRUE — ratings ใช้กำหนดอัตราดอกเบี้ยที่ผู้กู้ต้องจ่าย
+2. FALSE — issuer-pay = สถาบันที่ถูกจัดอันดับเป็นคนจ่าย ไม่ใช่นักลงทุน
+3. NOT GIVEN — big three ถูกกล่าวหาว่า bias แบบรวมๆ ไม่ได้แยกว่าเจ้าไหนมากสุด (ไม่ใช่ FALSE เพราะไม่ได้บอกว่าเจ้าอื่น bias มากกว่า)
+4. NOT GIVEN — บอกแค่จำนวน €5,132,000 ไม่ได้บอกว่าเป็นสถิติ (ไม่ใช่ FALSE เพราะไม่ได้บอกว่าเคยมีค่าปรับใหญ่กว่า)
+5. i — วิกฤต 1970s / 1997–98 / Enron 2001 / 2008
+6. ii — 4 เหตุผลว่ากฎปัจจุบันแก้ conflict of interest ไม่ได้
+7. iii — กฎหมายหลังปี 2008 (US/EU/จีน/แอฟริกาใต้) แต่ยังมีคดี Fitch, Dagong, GCR
+8. iv — ทางออกเดียว = criminalise rating misconduct (vi = ตัวลวง ผู้เขียนบอกว่าทิ้ง issuer-pay ไม่ใช่ทางออก)
+9. 80% (ตัวลวง 15% = Fitch, 20% = หุ้นของ shareholder)
+10. 20%
+11. R487 000
+12. B — พนักงานรายบุคคลไม่มี criminal liability
+13. C — A/B/D ถูกผู้เขียนปฏิเสธหรือเป็นข้ออ้างของ big three` },
   { id:'i1129mockT1', date:'29 พ.ย.', day:'อาทิตย์', part:'Writing Task 1', title:'🧪 Sunday Mock — Writing เต็มชุด (1/2) Task 1 bar chart รีไซเคิลขยะ 5 ประเทศ · 150+ คำ / 20 นาที (โจทย์ที่ Claude สร้างขึ้น)', brief:'sunday-lesson-2026-11-29.md', url:'',
     warmup:{ mode:'—', clip:'ไม่มี warm-up (วันนี้คือวันสอบซ้อม)', url:'', steps:['Mock day ไม่มี warm-up — เตรียมนาฬิกาจับเวลา 60 นาที ปิด spell-check แล้วเข้า mock เลย'] },
     questions:`**⚠️ กติกาสภาพสอบจริง (Writing เต็มชุด 60 นาทีเป๊ะ — การ์ดนี้คือ Task 1)**
