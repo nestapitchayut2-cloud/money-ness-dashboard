@@ -1113,6 +1113,7 @@ const vocab = [
 
 // ── Brief Archive ──
 const morningBriefs = [
+  { label:'1 ธ.ค.', day:'อังคาร', topic:'IELTS Listening / Section 4 — lecture: The Gherkin Building (ielts-up.com Sample #12 S4, note completion 10 ข้อ ONE WORD + dictation 5 ประโยค) / EA: Volatile ทองอ่อนตัว ~$3,600–3,618 Caution ก่อนตัวเลขแรงงาน', path:'C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-01dec2026.md' },
   { label:'30 พ.ย.', day:'จันทร์', topic:'IELTS Reading / Credit rating agencies — issuer-pay model & conflict of interest (The Conversation, ~1,050 คำ, 13 ข้อ / 20 นาที) / EA: Volatile ทองเด้งจาก low 15 เดือน ~$3,664 Caution', path:'C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-30nov2026.md' },
   { label:'27 พ.ย.', day:'ศุกร์', topic:'IELTS Writing Task 2 / Discussion — growing companies: list on a stock exchange vs stay private (250+ คำ / 40 นาที) + Vocab review 5 ข้อ / EA: Sideways ทอง ~$3,550–3,570 กรอบ $3,500–3,600 Black Friday volume บาง Caution', path:'C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-27nov2026.md' },
   { label:'26 พ.ย.', day:'พฤหัส', topic:'IELTS Speaking / Cue card — a well-known successful company in your country + Part 3 go public / ordinary investors / market oversight (เตรียม 1 นาที / พูด 2 นาที) / EA: Volatile ทองหลุด $3,500 ~$3,476 หลัง core PCE ร้อน ไม่เหมาะ test (Thanksgiving volume บาง)', path:'C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-26nov2026.md' },
@@ -1934,6 +1935,55 @@ const IELTS_PARTS = {
                       boxes:[['a','✍️ คำตอบทั้งชุด','...']] }
 };
 const ieltsTasks = [
+{ id:'i1201', date:'1 ธ.ค.', day:'อังคาร', part:'Listening', title:'Listening Section 4 — lecture: The Gherkin Building (ielts-up.com Sample #12 S4) · note completion 10 ข้อ ONE WORD + dictation 5 ประโยค', brief:'morning-brief-01dec2026.md', url:'https://ielts-up.com/listening/ielts-listening-sample-12.4.html',
+    warmup:{ mode:'ฟังซ้ำ + จดคำที่ยังจับไม่ได้', clip:'Living with debt — BBC Learning English 6 Minute English (Neil & Pippa · ~6 นาที · สำเนียง British)', url:'https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-260528',
+      steps:['ฟังทั้งคลิปอีกรอบ ยังไม่เปิด transcript (เก็บไว้วันพุธ)','จดคำ/วลีที่ยังจับไม่ได้อย่างน้อย 5 จุด — เขียนเสียงที่ได้ยินไว้ก่อน','เช็คตัวเลขเฉลย quiz ต้นตอนว่าเมื่อวานจดถูกไหม','เทียบกับเมื่อวานว่าเข้าใจเพิ่มขึ้นตรงไหน · โยงกับคำธีม default / creditworthiness'] },
+    sections:[
+      { key:'a1', type:'text', label:'Questions 31–40 · NOTE COMPLETION (ONE WORD ONLY)', note:'กด play ไฟล์เสียงในหน้า URL ด้านบน (mp3: https://ielts-up.com/listening/12.4.mp3) · ฟังรอบเดียว ห้ามหยุด ห้ามย้อน · คำเดียวเท่านั้น · สะกดผิด = ผิด',
+        text:`⚠️ อ่านโน้ตทั้ง 10 ข้อให้ครบก่อนกด play — S4 ไม่มีช่วงพักกลางทาง
+
+**The Gherkin Building**
+
+**Commissioned by:** a (31) ______ firm, (designed by) Foster and Partners
+
+**Features of its appearance:**
+32. Its shape looks like a ______
+33. It can reduce the carbon ______ of the city
+34. It lets ______ pass through the building → lower heating costs + brighter workspace
+35. A false story says part of the outside is made of ______
+
+**Architectural concept:**
+36. Connects ______ with the workplace
+37. Depends less on ______ to control temperature than similar buildings
+
+**Features of its interior:**
+38. The atria that move fresh air through the building are called "______"
+39. An entertainment space at the top is called the ______
+
+**The future of urban planning and architecture:**
+40. The whole ______ will probably be designed with more eco-friendly buildings
+
+💡 โน้ตเรียบเรียงจากหน้า ielts-up.com — ถ้อยคำอาจต่างเล็กน้อย ยึดหน้าต้นทาง`, placeholder:'31. \n32. \n33. \n34. \n35. \n36. \n37. \n38. \n39. \n40. ' },
+      { key:'a2', type:'text', label:'Dictation · 5 ประโยค', note:'ทำหลังตอบครบ 10 ข้อ · ย้อนฟังได้ไม่จำกัด',
+        text:`ฟังช่วงที่บรรยาย **features of its appearance** (เนื้อหาข้อ 32–35: รูปทรง, carbon, แสง, ข่าวลือเรื่องวัสดุ) แล้วเขียนตามให้ครบ 5 ประโยคติดกัน ทุกคำ ทุกเครื่องหมาย
+
+⚠️ หน้าต้นทางไม่มี transcript — ไม่มีเฉลยคำต่อคำ · ขีดเส้นใต้ (หรือใส่ [ ]) คำที่ไม่แน่ใจ แล้ว Claude จะตรวจ grammar/การสะกดให้`, placeholder:'1. \n2. \n3. \n4. \n5. ' },
+      { key:'a3', type:'text', label:'Warm-up · คำที่จับไม่ได้', note:'จากคลิป Living with debt',
+        text:`จดคำ/วลีที่ยังจับไม่ได้อย่างน้อย 5 จุด (เขียนตามเสียงที่ได้ยิน)`, placeholder:'1. \n2. \n3. \n4. \n5. ' }
+    ],
+    answerKey:`31. law — law firm (เขียนคำเดียว)
+32. cigar
+33. footprint — carbon footprint
+34. light
+35. grass
+36. nature
+37. air-conditioning — หน้าต้นทางนับเป็นคำเดียว (มีขีด)
+38. lungs — ต้องมี s
+39. clubroom — คำเดียวติดกัน
+40. city
+
+วิธีอ่านผล: 9–10 = ดีมาก (S4 band 7+) · 7–8 = ผ่าน ดูว่าพลาดเพราะสะกดหรือตามไม่ทัน · ≤6 = ฝึกอ่านโน้ตล่วงหน้า + ตามหัวข้อตัวหนา
+Dictation: ไม่มีเฉลยคำต่อคำ (ไม่มี transcript) — ส่งมาให้ Claude ตรวจ` },
 { id:'i1130', date:'30 พ.ย.', day:'จันทร์', part:'Reading', title:'Why credit rating agencies are still getting away with bad behaviour (The Conversation, ~1,050 คำ, 13 ข้อ) · ธีม Credit rating agency', brief:'morning-brief-30nov2026.md', url:'https://theconversation.com/why-credit-rating-agencies-are-still-getting-away-with-bad-behaviour-117549',
     warmup:{ mode:'ฟังดิบ (ไม่ดู transcript)', clip:'Living with debt — BBC Learning English 6 Minute English (Neil & Pippa · ~6 นาที · สำเนียง British)', url:'https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-260528',
       steps:['ฟังรวด 1 รอบ ไม่หยุด ไม่เปิด transcript','ช่วงต้นมี quiz เรื่องหนี้เฉลี่ยของผู้ใหญ่อังกฤษ — เดาก่อน แล้วจดตัวเลขเฉลยท้ายตอน','จดสำนวนเรื่องหนี้ที่ได้ยินให้ครบที่สุด (~5–6 ตัว)','เขียนสรุป 1 ประโยคภาษาอังกฤษว่า ทำไมหนี้ถึงทำให้คนเครียด','ฟังผ่านแอปสำรอง: https://pocketcasts.com/podcast/6-minute-english/48a1eb10-1ad6-0132-b114-5f4c86fd3263/living-with-debt/69970fbb-d148-4581-a8ea-2679bfbf5650'] },
