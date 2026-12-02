@@ -22,7 +22,7 @@
 |---|---|
 | จันทร์ (Reading) | บทความว่า rating agency หารายได้จากอะไร (issuer-pays vs subscriber-pays) + บทบาทในวิกฤต 2008 — morning brief ต้องหาบทความจริงที่เข้าถึงฟรีเอง ห้ามแต่ง URL |
 | อังคาร (Listening) | Listening **S4** ตามรอบ (S3 ทำแล้ว 24 พ.ย.) + warm-up คลิปเรื่อง credit rating / ความน่าเชื่อถือ — **หมุนกลับสำเนียง British** (สัปดาห์ก่อนใช้ American) |
-| พุธ (Writing T1) | **Map** (รอบหมุนถึงคิว): แผนที่ย่านการเงิน/ท่าเรือของเมืองสมมติ ปี 2000 vs ปัจจุบัน (ผังสมมติ บอกในโจทย์) · ต้องมี overview "Overall, ..." ก่อนรายละเอียด |
+| พุธ (Writing T1) | **Map** (รอบหมุนถึงคิว): แผนที่ย่านการเงิน/ท่าเรือของเมืองสมมติ ปี 2000 vs ปัจจุบัน (ผังสมมติ บอกในโจทย์) · ต้องมี overview "Overall, ..." ก่อนรายละเอียด (ออกโจทย์แล้ว 2 ธ.ค. — การ์ด `i1202` · เมืองสมมติ Port Calder) |
 | พฤหัส (Speaking) | Cue card: Describe a time you checked reviews or ratings before buying something or choosing a service + P3: เชื่อ rating ได้แค่ไหน / ผู้ถูกจัดอันดับไม่ควรเป็นคนจ่ายเงินให้ผู้จัดอันดับ / ควรกำกับเว็บรีวิวไหม |
 | ศุกร์ (Writing T2) | **Problem/Solution** (รอบหมุนถึงคิว): Many online ratings and reviews of products and companies are unreliable. What problems does this cause, and what can be done to solve them? |
 
