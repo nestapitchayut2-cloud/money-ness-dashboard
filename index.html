@@ -1113,6 +1113,7 @@ const vocab = [
 
 // ── Brief Archive ──
 const morningBriefs = [
+  { label:'7 ธ.ค.', day:'จันทร์', topic:'IELTS Reading / How insurance companies turn premiums into profit — float (Motley Fool, 13 ข้อ) / EA: Volatile ทอง ~$3,771 (−0.7%) Caution ก่อน Fed 8–9 ธ.ค.', path:'C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-07dec2026.md' },
   { label:'4 ธ.ค.', day:'ศุกร์', topic:'IELTS Writing Task 2 / Problem/Solution — unreliable online ratings & reviews + Vocab review / EA: Sideways ทองทรงตัว ~$3,750 range $3,700–3,800', path:'C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-04dec2026.md' },
   { label:'3 ธ.ค.', day:'พฤหัส', topic:'IELTS Speaking / Cue card — a time you checked reviews or ratings before buying + Part 3 trust in ratings / issuer-pays / regulating review sites / EA: Volatile ทองเด้ง ~$3,675 (+1.3%) range $3,600–3,700', path:'C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-03dec2026.md' },
   { label:'2 ธ.ค.', day:'พุธ', topic:'IELTS Writing Task 1 / Maps — Port Calder harbour district 2000 vs present (เมืองสมมติ, 150+ คำ / 20 นาที) / EA: Volatile ทอง ~$3,600 หลัง ISM+JOLTS ดอลลาร์แข็ง รอ ADP คืนนี้', path:'C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-02dec2026.md' },
@@ -1939,7 +1940,60 @@ const IELTS_PARTS = {
                       boxes:[['a','✍️ คำตอบทั้งชุด','...']] }
 };
 const ieltsTasks = [
-{ id:'i1206mock', date:'6 ธ.ค.', day:'อาทิตย์', part:'Listening', title:'🧪 Sunday Mock — Listening เต็มชุด (ielts-up.com Sample #13 · S1–S4 · 40 ข้อ)', brief:'sunday-lesson-2026-12-06.md', url:'https://ielts-up.com/listening/ielts-listening-sample-13.1.html',
+{ id:'i1207', date:'7 ธ.ค.', day:'จันทร์', part:'Reading', title:'How Insurance Companies Turn Their Premiums Into Billions in Profit (Motley Fool, ~850 คำ, 13 ข้อ) · ธีม Insurance float', brief:'morning-brief-07dec2026.md', url:'https://www.fool.com/investing/2026/06/13/how-insurance-companies-turn-their-premiums-into-b',
+    warmup:{ mode:'ฟังดิบ (ไม่ดู transcript)', clip:'What is insurance? — Marketplace, Million Bazillion S4 E2 (Ryan Perez & Bridget Bodnar · สำเนียง American · ใช้แค่ 4 นาทีแรก)', url:'https://www.marketplace.org/episode/2023/02/14/what-is-insurance',
+      steps:['ฟัง 0:00–4:00 รวด 1 รอบ ไม่หยุด ไม่เปิด transcript','จดคำเกี่ยวกับประกันที่ได้ยินให้มากที่สุด (premium? claim? risk?)','ฟังรอบ 2 ช่วงเดิม แล้วเขียน 1 ประโยค: "Insurance works because ..."','ตอนนี้ยาวกว่า 4 นาที — ทั้งสัปดาห์ใช้แค่ 4 นาทีแรก'] },
+    sections:[
+      { key:'a1', type:'tfng', label:'Questions 1–4 · TRUE / FALSE / NOT GIVEN', note:'อ่านบทความที่ URL ด้านบน (ข้ามกล่องราคาหุ้น + โฆษณาท้ายบทความ) · ⏱️ จับเวลา 20 นาทีรวมทุกข้อ · ตอบจากบทความเท่านั้น',
+        items:["Progressive does not pay out any money until a claim has been filed.","All insurance companies invest their float mainly in stocks.","Progressive holds a larger float than Berkshire Hathaway.","Most insurers make a profit from underwriting alone, before any investment income is added."] },
+      { key:'a2', type:'text', label:'Questions 5–8 · MATCHING HEADINGS', note:'⚠️ ห้ามอ่านหัวข้อย่อยในบทความ — บังไว้ก่อน',
+        text:`Section A = ย่อหน้าเปิดก่อนหัวข้อย่อยแรก (ข้าม Key Points) · Section B = หัวข้อย่อยที่ 1 · Section C = หัวข้อย่อยที่ 2 · Section D = หัวข้อย่อยที่ 3 จนถึงก่อนโฆษณา "Where to invest $1,000"
+
+Choose the correct heading for Sections A–D. There are more headings than sections.
+
+i. How governments limit what insurers can invest in
+ii. Painful downturns that can also be chances to buy
+iii. The overlooked secret behind a famous investor's record
+iv. Why so few customers ever make a claim
+v. One investor's bold approach, its imitators and a more careful rival
+vi. Collecting first, paying later — and what happens to the money in between
+vii. Comparing the price of car and home insurance
+
+5. Section A
+6. Section B
+7. Section C
+8. Section D`, placeholder:'5. \n6. \n7. \n8. ' },
+      { key:'a3', type:'text', label:'Questions 9–11 · SUMMARY COMPLETION (NO MORE THAN THREE WORDS AND/OR A NUMBER)', note:'ใช้คำ/ตัวเลขจากบทความ · เกิน 3 คำ/สะกดผิด = ผิด',
+        text:`The money that an insurance company has collected and is holding to pay claims is called the **(9) ______**. Rather than leaving this money idle, insurers invest it. Conservative companies put it largely into **(10) ______** in order to generate income. Even this careful approach can be very profitable: in the first quarter of 2026, Progressive generated investment income of **(11) ______**, putting it on pace for nearly $3.7 billion for the year.`, placeholder:'9. \n10. \n11. ' },
+      { key:'a4', type:'text', label:'Questions 12–13 · MULTIPLE CHOICE', note:'เลือก A–D ข้อละ 1 ตัว',
+        text:`**12.** According to the writer, what can cause the value of an insurer's investments to fall?
+A. a sudden increase in the number of claims
+B. a bear market and/or a sharp rise in interest rates
+C. competition from Markel Group and Brookfield Corporation
+D. customers cancelling their insurance policies
+
+**13.** What does the writer suggest patient investors should do?
+A. avoid insurance stocks completely
+B. buy only Berkshire Hathaway shares
+C. build a wishlist of insurers to consider when markets fall
+D. sell insurance shares at the top of a bull market
+
+💡 หลังทำเสร็จ (ไม่นับเวลา): บทความไม่พูดถึง combined ratio เลย — combined ratio = (เคลม + ค่าใช้จ่าย) ÷ เบี้ยรับ · ต่ำกว่า 100% = underwriting profit`, placeholder:'12. \n13. ' }
+    ],
+    answerKey:`1. TRUE — "doesn't actually pay out any money until a claim is filed"
+2. FALSE — บริษัท conservative ลงส่วนใหญ่ใน bonds มีแค่บริษัท aggressive (เช่น Berkshire) ที่ลงหุ้น → "All ... mainly in stocks" ขัดกับบทความ
+3. NOT GIVEN — บทความไม่ให้ขนาด float ของทั้งสองบริษัท (ให้แค่ investment income ของ Progressive) · ถ้าตอบ FALSE เพราะรู้ว่า Berkshire float ใหญ่ = ใช้ความรู้นอกบทความ
+4. NOT GIVEN — บทความไม่พูดถึง underwriting profit / combined ratio เลย
+5. iii — key ingredient ที่คนมองข้ามของสถิติ Buffett = float
+6. vi — เก็บเบี้ยก่อน จ่ายเมื่อมีเคลม (timing mismatch) แล้วเอาเงินช่วงกลางไปลงทุน (iv = ตัวลวง พูดแค่ประโยคเดียว)
+7. v — Buffett ใช้ float แบบที่คนอื่นไม่ทำ · Markel + Brookfield เลียนแบบ · Progressive conservative กว่า
+8. ii — bear market ทำให้หุ้นประกันถือยาก แต่เปิดโอกาสซื้อ
+9. float
+10. bonds
+11. $917 million (ตัวลวง: $3.7 billion = annualised, $3.58 billion = ปี 2025)
+12. B — bear market และ/หรือดอกเบี้ยขึ้นแรง ทำให้มูลค่าเงินลงทุนลด
+13. C — ทำ wishlist ของบริษัทประกันไว้ซื้อตอนตลาดลง` },
+  { id:'i1206mock', date:'6 ธ.ค.', day:'อาทิตย์', part:'Listening', title:'🧪 Sunday Mock — Listening เต็มชุด (ielts-up.com Sample #13 · S1–S4 · 40 ข้อ)', brief:'sunday-lesson-2026-12-06.md', url:'https://ielts-up.com/listening/ielts-listening-sample-13.1.html',
     warmup:{ mode:'—', clip:'ไม่มี warm-up (วันนี้คือวันสอบซ้อม)', url:'', steps:['Mock day ไม่มี warm-up — เช็กเสียงสั้นๆ แล้วเข้า mock เลย'] },
     sections:[
       { key:'m0', type:'text', label:'⚠️ กติกา — อ่านก่อนเริ่ม', note:'สัปดาห์ที่ 1 ของ ธ.ค. = Listening เต็มชุด · ทำวันไหนก็ได้ในสัปดาห์นี้ (task รันช้า)',
