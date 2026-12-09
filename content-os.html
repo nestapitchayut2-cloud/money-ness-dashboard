@@ -216,6 +216,24 @@
   .copybtn:hover{color:var(--text);border-color:var(--muted)}
   .tagrow{display:flex;flex-wrap:wrap;gap:5px}
   .tagchip{background:var(--surface);border:1px solid var(--line);color:var(--info);border-radius:99px;padding:2px 9px;font-size:11px}
+  .ap-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:14px}
+  @media(max-width:900px){.ap-grid{grid-template-columns:repeat(2,1fr)}}
+  .ap-plat{background:var(--surface-2);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+  .ap-plat.on{border-color:#1f5c1f;background:#0d1c10}
+  .ap-plat .pn{font-size:13px;font-weight:700;display:flex;justify-content:space-between;align-items:center}
+  .ap-plat .ps{font-size:11px;color:var(--text-dim);margin-top:5px;line-height:1.4}
+  .ap-job{background:var(--surface-2);border:1px solid var(--line);border-radius:10px;padding:14px;margin-bottom:12px}
+  .ap-job-h{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+  .ap-job-t{font-size:14px;font-weight:700;color:var(--text);line-height:1.35}
+  .ap-job-m{font-size:11px;color:var(--muted);margin-top:3px}
+  .ap-strip{display:flex;gap:8px;overflow-x:auto;padding:4px 0 10px}
+  .ap-strip a{flex:0 0 auto;display:block}
+  .ap-strip img{height:150px;width:auto;border-radius:7px;border:1px solid var(--line);display:block;transition:.15s}
+  .ap-strip img:hover{transform:scale(1.03);border-color:var(--accent)}
+  .ap-ops{display:flex;gap:7px;flex-wrap:wrap;margin-top:8px}
+  .ap-cap{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px 12px;font-size:12px;line-height:1.55;color:var(--text-dim);white-space:pre-wrap;margin-top:8px;max-height:150px;overflow-y:auto}
+  .ap-pub-row{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:9px 10px;border-top:1px solid var(--line);font-size:12.5px}
+  .ap-pub-row:first-child{border-top:none}
 </style>
 </head>
 <body>
@@ -243,6 +261,7 @@
     <button class="tab" data-v="board">📋 คิว (Pipeline)</button>
     <button class="tab" data-v="cal">📅 ปฏิทิน</button>
     <button class="tab" data-v="review">🔁 Review</button>
+    <button class="tab" data-v="autopost">🚀 Auto-Post</button>
   </div>
 
   <section class="view" data-v="monitor">
@@ -363,6 +382,24 @@
       <div class="panel-h">🔁 สรุปทุก 2 สัปดาห์ — รส/หัวข้อ/format ไหนเวิร์ก → เอียงไปทางนั้น</div>
       <textarea id="rv2wk" placeholder="เช่น: คลิปรส ❓ engagement สูงกว่า 🔧 2 เท่า → เดือนหน้าเพิ่มคำถาม / บทความคู่มือ บท 1 ยอดอ่านดี → ดันบทถัดไปเร็วขึ้น"
         style="width:100%;background:var(--surface-2);border:1px solid var(--line);color:var(--text);border-radius:8px;padding:10px 12px;font-size:13px;font-family:inherit;resize:vertical;min-height:90px"></textarea>
+    </div>
+  </section>
+
+  <section class="view" data-v="autopost">
+    <div class="panel">
+      <div class="panel-h">🔌 สถานะการเชื่อมต่อ 4 แพลตฟอร์ม (NP-Mini-PC 24/7)</div>
+      <div class="ap-grid" id="apPlats"></div>
+      <div style="font-size:11.5px;color:var(--muted)">
+        สั่งโพสต์หรือตั้งเวลาจากมือถือได้ทันทีใน Discord <code>#ideas-content</code> (เช่น <code>!post w5-carousel</code> · <code>!schedule w5-carousel 2026-12-11 19:00</code>) · ตั้งค่า OAuth ที่ <code>Tools/social-publisher/auth_wizard.py</code>
+      </div>
+    </div>
+    <div class="panel">
+      <div class="panel-h">🚀 คิวพร้อมโพสต์ / ตั้งเวลา (แตะรูปเพื่อดูเต็ม 1080×1350)</div>
+      <div id="apQueue"></div>
+    </div>
+    <div class="panel">
+      <div class="panel-h">✅ โพสต์แล้ว + สถิติจาก Auto-Post (อัปเดตอัตโนมัติ)</div>
+      <div id="apPublished"></div>
     </div>
   </section>
 </div>
@@ -495,7 +532,7 @@ var FRESH_START="2026-11-18";
     d.setDate(d.getDate()-day+wk*7+(dow-1)); return d.toISOString().slice(0,10);
   };
 
-  var state=load(), view="monitor", dbFilter={stream:"all",status:"all",q:""}, boardFilter="all", rvFilter={stream:"all"}, calRef=new Date(), editId=null, inbox=[], statusUpdates=[], scripts=[], articles=[], vlogBriefs=[];
+  var state=load(), view="monitor", dbFilter={stream:"all",status:"all",q:""}, boardFilter="all", rvFilter={stream:"all"}, calRef=new Date(), editId=null, inbox=[], statusUpdates=[], scripts=[], articles=[], vlogBriefs=[], pubQueueData=null, publishedLog=[];
 
   function load(){
     try{var d=JSON.parse(localStorage.getItem(LS));if(d&&d.items)return norm(d);}catch(e){}
@@ -1256,6 +1293,100 @@ var FRESH_START="2026-11-18";
     r.readAsText(f);e.target.value="";
   };
 
+  function loadPublishQueue(){
+    try{
+      fetch("content/os-publish-queue.json?"+Date.now()).then(function(r){return r.ok?r.json():null;}).then(function(d){
+        if(d){pubQueueData=d;if(view==="autopost")renderAutoPost();}
+      }).catch(function(){});
+      fetch("content/os-published.json?"+Date.now()).then(function(r){return r.ok?r.json():null;}).then(function(d){
+        if(d&&d.posts){publishedLog=d.posts;if(view==="autopost")renderAutoPost();}
+      }).catch(function(){});
+    }catch(e){}
+  }
+
+  function copyTxt(txt,btn){
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(txt).then(function(){
+        if(btn){var old=btn.textContent;btn.textContent="✅ คัดลอกแล้ว";setTimeout(function(){btn.textContent=old;},1400);}
+      }).catch(function(){prompt("คัดลอกข้อความนี้:",txt);});
+    }else{prompt("คัดลอกข้อความนี้:",txt);}
+  }
+
+  function renderAutoPost(){
+    var plEl=document.getElementById("apPlats");
+    var qEl=document.getElementById("apQueue");
+    var pubEl=document.getElementById("apPublished");
+    if(!plEl||!qEl||!pubEl)return;
+
+    var plats=(pubQueueData&&pubQueueData.platforms)||{
+      fb:{name:"Facebook Page",connected:false,note:"ยังไม่ได้ซิงก์"},
+      ig:{name:"Instagram",connected:false,note:"ยังไม่ได้ซิงก์"},
+      yt:{name:"YouTube",connected:false,note:"ยังไม่ได้ซิงก์"},
+      tt:{name:"TikTok",connected:false,note:"ยังไม่ได้ซิงก์"}
+    };
+    var icons={fb:"📘",ig:"📷",yt:"📺",tt:"🎵"};
+    plEl.innerHTML=["fb","ig","yt","tt"].map(function(k){
+      var p=plats[k]||{};
+      var ok=!!p.connected;
+      return '<div class="ap-plat'+(ok?' on':'')+'"><div class="pn"><span>'+icons[k]+' '+esc(p.name||k)+'</span>'+
+        '<span class="pill st'+(ok?' published':'')+'">'+(ok?'🟢 พร้อม':'⚪ รอ OAuth')+'</span></div>'+
+        '<div class="ps">'+esc(p.note||"")+'</div></div>';
+    }).join("");
+
+    var jobs=(pubQueueData&&pubQueueData.jobs)||[];
+    if(!jobs.length){
+      qEl.innerHTML='<div style="font-size:12.5px;color:var(--muted);padding:10px 0">ยังไม่มีงานในคิว — พิมพ์ <code>!render W5</code> หรือ <code>!render W7</code> ใน Discord เพื่อสร้าง Carousel พร้อมโพสต์ได้เลย</div>';
+    }else{
+      var stMap={ready:"🟡 พร้อมโพสต์",scheduled:"⏰ ตั้งเวลา",published:"✅ โพสต์แล้ว",partial:"🟠 โพสต์บางส่วน",cancelled:"❌ ยกเลิก"};
+      qEl.innerHTML=jobs.map(function(j,idx){
+        var imgs=(j.previews||[]).map(function(src){
+          return '<a href="'+esc(src)+'" target="_blank" rel="noopener"><img src="'+esc(src)+'" loading="lazy" alt="slide" /></a>';
+        }).join("");
+        var platsTxt=(j.platforms||[]).map(function(x){return x.toUpperCase();}).join(" · ");
+        var links=Object.keys(j.results||{}).map(function(pk){
+          var r=j.results[pk]||{};
+          return r.url?'<a class="btn sm" href="'+esc(r.url)+'" target="_blank" rel="noopener">↗ '+pk.toUpperCase()+'</a>':"";
+        }).join(" ");
+        return '<div class="ap-job">'+
+          '<div class="ap-job-h"><div><div class="ap-job-t">'+esc(j.title)+'</div>'+
+          '<div class="ap-job-m">ID: <code>'+esc(j.id)+'</code> · '+esc(platsTxt)+' · '+esc(j.slide_count||0)+' ไฟล์'+
+          (j.scheduled_at?' · ⏰ '+esc(j.scheduled_at):'')+'</div></div>'+
+          '<span class="pill st '+(j.status==="published"?"published":j.status==="scheduled"?"scheduled":"")+'">'+esc(stMap[j.status]||j.status)+'</span></div>'+
+          (imgs?'<div class="ap-strip">'+imgs+'</div>':'')+
+          (j.caption_fb?'<details class="ref" style="margin-top:6px"><summary>📝 ดูแคปชั่น FB & IG</summary><div class="rb">'+
+            '<b>📘 Facebook:</b><div class="ap-cap">'+esc(j.caption_fb)+'</div>'+
+            '<b style="display:block;margin-top:8px">📷 Instagram:</b><div class="ap-cap">'+esc(j.caption_ig||"")+'</div></div></details>':'')+
+          '<div class="ap-ops">'+
+            '<button class="btn sm primary ap-cmd" data-cmd="!post '+esc(j.id)+'">📋 ก๊อปคำสั่ง !post</button>'+
+            '<button class="btn sm ap-cmd" data-cmd="!schedule '+esc(j.id)+' '+today()+' 19:00">⏰ ก๊อปคำสั่งตั้งเวลา</button>'+
+            (j.caption_fb?'<button class="btn sm ap-capbtn" data-idx="'+idx+'" data-k="caption_fb">📘 ก๊อปแคปชั่น FB</button>':'')+
+            (j.caption_ig?'<button class="btn sm ap-capbtn" data-idx="'+idx+'" data-k="caption_ig">📷 ก๊อปแคปชั่น IG</button>':'')+
+            links+
+          '</div></div>';
+      }).join("");
+      qEl.querySelectorAll(".ap-cmd").forEach(function(b){
+        b.onclick=function(){copyTxt(b.dataset.cmd,b);};
+      });
+      qEl.querySelectorAll(".ap-capbtn").forEach(function(b){
+        b.onclick=function(){var jb=jobs[+b.dataset.idx]; if(jb)copyTxt(jb[b.dataset.k]||"",b);};
+      });
+    }
+
+    if(!publishedLog.length){
+      pubEl.innerHTML='<div style="font-size:12.5px;color:var(--muted);padding:6px 0">ยังไม่มีรายการที่โพสต์ผ่าน Auto-Post — เมื่อกดโพสต์ผ่าน Discord หรือพิมพ์ <code>!posted &lt;id&gt;</code> จะมาแสดงที่นี่พร้อมยอดวิว/เซฟ</div>';
+    }else{
+      pubEl.innerHTML=publishedLog.map(function(p){
+        var st=p.stats||{};
+        var statTxt=(st.views!=null)?('👁 '+st.views+' · 📌 '+(st.saves||0)+' · 💬 '+(st.comments||0)):'ยังไม่กรอกผล (พิมพ์ <code>!stats '+esc(p.id)+' &lt;views&gt;</code>)';
+        var plinks=Object.keys(p.platforms||{}).map(function(k){
+          var u=(p.platforms[k]||{}).url;
+          return u?'<a class="btn sm" href="'+esc(u)+'" target="_blank" rel="noopener">↗ '+k.toUpperCase()+'</a>':'<span class="pill st">'+esc(k.toUpperCase())+'</span>';
+        }).join(" ");
+        return '<div class="ap-pub-row"><div><b>'+esc(p.title)+'</b><div style="font-size:11px;color:var(--muted)">'+esc(p.published_at||p.date||"")+' · '+statTxt+'</div></div><div style="display:flex;gap:5px">'+plinks+'</div></div>';
+      }).join("");
+    }
+  }
+
   function render(){
     document.querySelectorAll(".tab").forEach(function(t){t.dataset.on=t.dataset.v===view?"1":"0";});
     document.querySelectorAll(".view").forEach(function(s){s.dataset.on=s.dataset.v===view?"1":"0";});
@@ -1264,6 +1395,7 @@ var FRESH_START="2026-11-18";
     else if(view==="board")renderBoard();
     else if(view==="cal")renderCal();
     else if(view==="review")renderReview();
+    else if(view==="autopost")renderAutoPost();
   }
   render();
   loadQueue();
@@ -1272,6 +1404,7 @@ var FRESH_START="2026-11-18";
   loadScripts();
   loadArticles();
   loadVlogBriefs();
+  loadPublishQueue();
 })();
 </script>
 </body>
