@@ -1113,6 +1113,7 @@ const vocab = [
 
 // ── Brief Archive ──
 const morningBriefs = [
+  { label:'10 ธ.ค.', day:'พฤหัส', topic:'IELTS Speaking / Cue card — something you did to protect yourself or your family against a risk + P3 why people skip insurance / compulsory health insurance / moral hazard / EA: Volatile ทอง ~$3,783 รอผล Fed + CPI พ.ย. คืนนี้', path:'C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-10dec2026.md' },
   { label:'9 ธ.ค.', day:'พุธ', topic:'IELTS Writing Task 1 / Line graph — Harbourline Insurance premiums vs claims vs float 2015–2025 (บริษัทสมมติ, 150+ คำ / 20 นาที) / EA: Volatile ทอง ~$3,750–3,780 รอ Fed (คาดขึ้น 25bp) + CPI พรุ่งนี้', path:'C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-09dec2026.md' },
   { label:'7 ธ.ค.', day:'จันทร์', topic:'IELTS Reading / How insurance companies turn premiums into profit — float (Motley Fool, 13 ข้อ) / EA: Volatile ทอง ~$3,771 (−0.7%) Caution ก่อน Fed 8–9 ธ.ค.', path:'C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-07dec2026.md' },
   { label:'4 ธ.ค.', day:'ศุกร์', topic:'IELTS Writing Task 2 / Problem/Solution — unreliable online ratings & reviews + Vocab review / EA: Sideways ทองทรงตัว ~$3,750 range $3,700–3,800', path:'C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-04dec2026.md' },
@@ -1941,6 +1942,35 @@ const IELTS_PARTS = {
                       boxes:[['a','✍️ คำตอบทั้งชุด','...']] }
 };
 const ieltsTasks = [
+{ id:'i1210', date:'10 ธ.ค.', day:'พฤหัส', part:'Speaking', title:'Cue card — something you did to protect yourself or your family against a risk + Part 3 why people skip insurance / compulsory health insurance / moral hazard · เตรียม 1 นาที / พูด 2 นาที', brief:'morning-brief-10dec2026.md', url:'',
+  warmup:{ mode:'Shadowing', clip:'What is insurance? — Marketplace, Million Bazillion S4 E2 (Ryan Perez & Bridget Bodnar · American) · ใช้แค่ 0:00–4:00 · transcript ในหน้า กด Read Episode Transcript', url:'https://www.marketplace.org/episode/2023/02/14/what-is-insurance',
+    steps:[
+      'เปิด transcript ไว้ข้างๆ เล่นเสียงแล้วพูดตามพร้อมกันไปเลย ไล่ให้ทัน ห้ามกดหยุดรอ',
+      'เลือกช่วงที่ตามไม่ทัน ~30 วินาที ทำซ้ำ 2-3 รอบจนตามทัน',
+      'เลียนแบบเสียง American: flap t (better, matter, water), ออกเสียง r ท้ายคำ (insurer, cover), linking เช่น pay a little, in case of',
+      'ลงเสียงหนักให้ถูก: in-SUR-ance, PRE-mium, DE-ductible แล้วยกคำที่คล่องไปใช้ใน Part 2/Part 3'
+    ] },
+  questions:`**Part 2 — Cue Card (เตรียม 1 นาที / พูดสด 2 นาที ห้ามหยุด ห้ามอัดใหม่ ห้ามเขียนสคริปต์)**
+
+Describe something you did to protect yourself or your family against a risk.
+You should say:
+  - what the risk was
+  - what you did to protect against it
+  - how much it cost you in time or money
+and explain whether you think it was worth it.
+
+💡 เลือกเรื่องจริงที่จำรายละเอียดได้ (ซื้อประกันรถ/สุขภาพ/ชีวิต, กันเงินสำรองฉุกเฉิน, ใส่ stop-loss ให้ EA, backup ไฟล์งาน, กระจายพอร์ต) — ข้อ "worth it" ต้องมีความเห็นของตัวเอง
+
+**Part 3 — ถกประเด็นต่อยอด (ข้อละ ~45–60 วินาที: ความเห็น → เหตุผล → ตัวอย่าง)**
+
+1. Why do you think many people choose not to buy insurance, even when they can afford it?
+2. Should governments require everyone to have health insurance, or should it be a personal choice?
+3. Some people say that having insurance makes people more careless. Do you agree?
+
+⚠️ เทค 1 (ส่งตรวจ) ต้องพูดสด ห้ามท่องสคริปต์ — examiner ถูกฝึกมาให้จับคำตอบที่ท่องมาและไม่นับคะแนนช่วงนั้น
+
+💡 ใช้ vocab สัปดาห์นี้ให้ได้ 2–3 คำ: premium · claim · payout · risk pooling · moral hazard · surge · plateau · retained · predatory`,
+  answerKey:'' },
 { id:'i1209', date:'9 ธ.ค.', day:'พุธ', part:'Writing Task 1', title:'Line graph — Harbourline Insurance: premiums vs claims vs float 2015–2025 (บริษัทสมมติ) · ธีม Insurance float (150+ คำ / 20 นาที)', brief:'morning-brief-09dec2026.md', url:'',
   warmup:{ mode:'ฟังพร้อมอ่าน transcript', clip:'What is insurance? — Marketplace, Million Bazillion S4 E2 (Ryan Perez & Bridget Bodnar · สำเนียง American · ใช้แค่ 4 นาทีแรก)', url:'https://www.marketplace.org/episode/2023/02/14/what-is-insurance',
     steps:['เปิด transcript (กด Read Episode Transcript) คู่กับเสียง ฟัง 0:00–4:00 พร้อมอ่านตามทีละประโยค','เช็คคำที่จดไว้จันทร์–อังคารว่าจริงๆ คือคำอะไร — ขีดเส้นใต้จุดที่ฟังผิด','หาคำ premium / claim / risk ใน transcript ดูว่าอธิบายด้วยภาษาง่ายๆ ยังไง (ใช้ต่อ Speaking พรุ่งนี้)','จดคำใหม่ 3–5 คำลง vocab-list'] },

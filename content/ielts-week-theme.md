@@ -5,7 +5,46 @@
 
 ---
 
-## สัปดาห์ปัจจุบัน: 30 พ.ย. – 4 ธ.ค. 2026
+## สัปดาห์ปัจจุบัน: 7 – 11 ธ.ค. 2026
+
+✅ **เลือกโดย `sunday-english-lesson` อาทิตย์ 6 ธ.ค.** — ใช้ธีมนี้จันทร์ 7 ธ.ค. – ศุกร์ 11 ธ.ค.
+ℹ️ เสาร์-อาทิตย์ 12–13 ธ.ค. ไม่ใช่รอบ Shared Mock (รอบ #4 = 2–3 ม.ค. 2570 → **สร้างชุดวันอาทิตย์ 27 ธ.ค.**) · อาทิตย์ 13 ธ.ค. = สัปดาห์ที่ 2 ของ ธ.ค. → Reading เต็มชุด
+🎧 Sunday Mock 6 ธ.ค. = Listening เต็มชุด ielts-up.com Sample #13 (การ์ด `i1206mock`) — ถ้า Ness ส่งกลับมา จะได้ band Listening แรก
+
+**5 คำจาก vocab-list ที่ต้องใช้ให้ได้สัปดาห์นี้:** surge · plateau · retention rate · retained · predatory
+**1 เรื่องที่ต้องแก้สัปดาห์นี้:** Writing Task 1 ต้องถึง 150 คำ — นับคำก่อนส่งทุกครั้ง (ข้อผิดพลาดซ้ำ: 59 → 121 คำ) · ยังคง overview "Overall, ..." + proofread 3 นาทีสุดท้ายต่อจากสัปดาห์ก่อน
+
+**ธีม:** ทำไม insurance ถึงเป็นธุรกิจ "เงินลอยตัว" (float) — บริษัทประกันได้เงินเบี้ยก่อน จ่ายเคลมทีหลัง แล้วเอาเงินช่วงกลางไปลงทุน
+**ทำไมธีมนี้:** ต่อสาย "ธุรกิจการเงินหาเงินยังไง" (broker → PFOF → Nasdaq → rating agency) ไปที่บริษัทประกัน (โมเดลที่ Buffett ใช้สร้าง Berkshire Hathaway) · เปิดไปหัวข้อทั่วไปเรื่อง **สุขภาพ / ความเสี่ยง / ประกันภาคบังคับ** ที่ออกสอบบ่อย (สัปดาห์ก่อนสายธุรกิจล้วน → สัปดาห์นี้สอดหัวข้อนอกสาย) · ตรงกับรอบหมุน T1 = line graph และ T2 = Adv/Disadv
+
+**Angle รายวัน:**
+| วัน | ใช้ธีมยังไง |
+|---|---|
+| จันทร์ (Reading) | บทความว่าบริษัทประกันหาเงิน 2 ทาง: underwriting profit (เบี้ย > เคลม+ค่าใช้จ่าย) + ผลตอบแทนจากลงทุนเงิน float · combined ratio คืออะไร — morning brief ต้องหาบทความจริงที่เข้าถึงฟรีเอง ห้ามแต่ง URL |
+| อังคาร (Listening) | Listening **S1** ตามรอบ (S4 ทำแล้ว 1 ธ.ค. = ครบรอบที่ 2) — form completion เข้ากับธีมแบบฟอร์มเคลม/สมัครประกัน + warm-up คลิปใหม่เรื่องประกัน/ความเสี่ยง — **หมุนสำเนียงไป American หรือ Australian** (3 สัปดาห์หลังใช้ British) |
+| พุธ (Writing T1) | **Line graph** (รอบหมุนถึงคิว): เบี้ยประกันรับ vs เคลมที่จ่าย (และ/หรือ float สะสม) ของบริษัทประกันสมมติ 2015–2025 — ตัวเลขสมมติ ต้องบอกในโจทย์ · ต้อง ≥150 คำ + overview "Overall, ..." (ออกโจทย์แล้ว 9 ธ.ค. — การ์ด `i1209` · บริษัทสมมติ Harbourline) |
+| พฤหัส (Speaking) | Cue card: Describe something you did to protect yourself or your family against a risk + P3: ทำไมคนจำนวนมากไม่ซื้อประกัน / รัฐควรบังคับประกันสุขภาพไหม / ประกันทำให้คนประมาทขึ้นไหม (moral hazard) (ออกโจทย์แล้ว 10 ธ.ค. — การ์ด `i1210`) |
+| ศุกร์ (Writing T2) | **Advantages/Disadvantages** (รอบหมุนถึงคิว): In some countries, people are required by law to buy certain types of insurance, such as health or car insurance. Do the advantages of this outweigh the disadvantages? |
+
+**Vocab เป้าหมายของสัปดาห์:** premium · claim · underwriting · float · combined ratio · risk pooling · payout
+
+**ข้อมูลตั้งต้น:** ยังไม่ได้ตรวจตัวเลข float ของ Berkshire หรือ combined ratio ของอุตสาหกรรม — morning brief ต้องหาจากแหล่งจริงเอง ห้ามแต่งตัวเลข · ถ้าใช้ตัวเลขสมมติใน T1 ต้องบอกตรงๆ
+
+**Listening warm-up ของสัปดาห์นี้:**
+- ✅ **เลือกแล้ว (7 ธ.ค.):** "What is insurance?" — Marketplace, *Million Bazillion* S4 E2 (14 ก.พ. 2023 · Ryan Perez & Bridget Bodnar · สำเนียง **American**)
+  https://www.marketplace.org/episode/2023/02/14/what-is-insurance (เสียง + transcript ในหน้า กด "Read Episode Transcript")
+- หน้าเว็บไม่ระบุความยาว และตอนนี้ยาวกว่า 3–4 นาที → **ใช้แค่ 0:00–4:00 ทั้งสัปดาห์** · เป็นพอดแคสต์การเงินสำหรับเด็ก ภาษาง่ายกว่าระดับข้อสอบ · ไม่เจอคลิป American/Australian 3–4 นาทีเรื่องประกันที่มี transcript และยืนยันความยาวได้
+- โหมด: จ. ฟังดิบ · อ. ฟังซ้ำ+จด · พ. พร้อม transcript · พฤ. shadowing · ศ. ถอดเทป 1 นาทีแรก
+
+**Reading จันทร์ 7 ธ.ค. (ใช้แล้ว):** The Motley Fool — "How Insurance Companies Turn Their Premiums Into Billions in Profit" (Reuben Gregg Brewer, 13 มิ.ย. 2026) ~850 คำ (Section A–D ตามหัวข้อย่อย)
+  https://www.fool.com/investing/2026/06/13/how-insurance-companies-turn-their-premiums-into-b
+  ข้อมูลในบทความ: float = เงินที่เก็บไว้จ่ายเคลม · Progressive investment income Q1 2026 = $917m (annualised ~$3.7B vs ~$3.58B ปี 2025) · Markel + Brookfield เลียนแบบโมเดล Berkshire · **ไม่มี combined ratio และไม่มีตัวเลข float ของ Berkshire** — ถ้าวันพุธต้องใช้ ต้องหาจากแหล่งจริงเพิ่ม
+
+**Backlog:** งานค้างตรวจ 54 การ์ด (10 ธ.ค.: รวม i1210 · 9 ธ.ค.: รวม i1209 · อังคาร 8 ธ.ค. ไม่มี brief → Listening S1 ยังไม่ได้ออก) · Shared Mock #3 ยังไม่ยืนยันว่าทำแล้ว
+
+---
+
+## สัปดาห์ก่อนหน้า: 30 พ.ย. – 4 ธ.ค. 2026 (เก็บไว้อ้างอิง — ออกโจทย์ครบ 5/5)
 
 ✅ **เลือกโดย `sunday-english-lesson` อาทิตย์ 29 พ.ย.** — ใช้ธีมนี้จันทร์ 30 พ.ย. – ศุกร์ 4 ธ.ค.
 ℹ️ เสาร์-อาทิตย์ 5–6 ธ.ค. ไม่ใช่รอบ Shared Mock (รอบ #4 = 2–3 ม.ค. 2570 → สร้างชุดวันอาทิตย์ 27 ธ.ค.) · อาทิตย์ 6 ธ.ค. = สัปดาห์ที่ 1 ของ ธ.ค. → Listening เต็มชุด
@@ -24,7 +63,7 @@
 | อังคาร (Listening) | Listening **S4** ตามรอบ (S3 ทำแล้ว 24 พ.ย.) + warm-up คลิปเรื่อง credit rating / ความน่าเชื่อถือ — **หมุนกลับสำเนียง British** (สัปดาห์ก่อนใช้ American) |
 | พุธ (Writing T1) | **Map** (รอบหมุนถึงคิว): แผนที่ย่านการเงิน/ท่าเรือของเมืองสมมติ ปี 2000 vs ปัจจุบัน (ผังสมมติ บอกในโจทย์) · ต้องมี overview "Overall, ..." ก่อนรายละเอียด (ออกโจทย์แล้ว 2 ธ.ค. — การ์ด `i1202` · เมืองสมมติ Port Calder) |
 | พฤหัส (Speaking) | Cue card: Describe a time you checked reviews or ratings before buying something or choosing a service + P3: เชื่อ rating ได้แค่ไหน / ผู้ถูกจัดอันดับไม่ควรเป็นคนจ่ายเงินให้ผู้จัดอันดับ / ควรกำกับเว็บรีวิวไหม (ออกโจทย์แล้ว 3 ธ.ค. — การ์ด `i1203`) |
-| ศุกร์ (Writing T2) | **Problem/Solution** (รอบหมุนถึงคิว): Many online ratings and reviews of products and companies are unreliable. What problems does this cause, and what can be done to solve them? |
+| ศุกร์ (Writing T2) | **Problem/Solution** (รอบหมุนถึงคิว): Many online ratings and reviews of products and companies are unreliable. What problems does this cause, and what can be done to solve them? (ออกโจทย์แล้ว 4 ธ.ค. — การ์ด `i1204`) |
 
 **Vocab เป้าหมายของสัปดาห์:** creditworthiness · downgrade · default · investment grade · issuer-pays model · conflict of interest
 
@@ -41,7 +80,7 @@
   https://theconversation.com/why-credit-rating-agencies-are-still-getting-away-with-bad-behaviour-117549
   ข้อมูลในบทความ: Moody's + S&P = 80% ตลาดโลก, Fitch 15% · ESMA ปรับ Fitch €5.132m · เป็นบทความปี 2019 — ตัวเลขส่วนแบ่งตลาดอาจเก่า ห้ามใช้เป็นข้อมูล T1 วันพุธโดยไม่ตรวจใหม่
 
-**Backlog:** งานค้างตรวจ 49 การ์ด (3 ธ.ค.: รวม i1203) (รวม Writing mock 29 พ.ย. 2 การ์ด) · Shared Mock #3 ยังไม่ยืนยันว่าทำแล้ว
+**Backlog:** งานค้างตรวจ 50 การ์ด (4 ธ.ค.: รวม i1204) (รวม Writing mock 29 พ.ย. 2 การ์ด) · Shared Mock #3 ยังไม่ยืนยันว่าทำแล้ว
 
 ---
 
@@ -199,10 +238,14 @@
 ## คลังธีมที่ยังไม่ได้ใช้
 
 - Freemium ใน fintech ไทย
-- ทำไม insurance ถึงเป็นธุรกิจ "เงินลอยตัว" (float)
 - SWIFT กับระบบชำระเงินระหว่างประเทศ ทำงานยังไงและใครคุม
 - Sovereign wealth fund — กองทุนความมั่งคั่งแห่งชาติลงทุนอะไร
 - ทำไมหุ้น dividend กับหุ้น growth ถึงเหมาะกับนักลงทุนคนละแบบ
+- Buy now, pay later (BNPL) หาเงินจากใคร — ร้านค้าหรือผู้ซื้อ
+- ผู้ออก stablecoin หาเงินจากดอกเบี้ยพันธบัตรที่ค้ำเหรียญ
+- ค่าธรรมเนียม interchange ของบัตรเครดิต 1–3% ใครได้เงินบ้าง
+- โปรแกรมสะสมไมล์ของสายการบิน — ขายไมล์ทำเงินมากกว่าขายตั๋ว?
+- Take rate ของแพลตฟอร์ม ride-hailing / food delivery (เช่น Grab)
 
 ---
 
@@ -218,4 +261,5 @@
 - Index fund กินส่วนแบ่งตลาดจาก active fund ได้ยังไง (9–13 พ.ย. 2026 — 3/5 วัน)
 - ต้นทุนไฟฟ้าของ AI data center (16–20 พ.ย. 2026 — ออกโจทย์ครบ 5/5)
 - Nasdaq หารายได้จากอะไรบ้าง (23–27 พ.ย. 2026 — ออกโจทย์ครบ 5/5)
-- Credit rating agency (S&P, Moody's, Fitch) หากินยังไงและมีอำนาจแค่ไหน (30 พ.ย.–4 ธ.ค. 2026 — สัปดาห์ปัจจุบัน)
+- Credit rating agency (S&P, Moody's, Fitch) หากินยังไงและมีอำนาจแค่ไหน (30 พ.ย.–4 ธ.ค. 2026 — ออกโจทย์ครบ 5/5)
+- ทำไม insurance ถึงเป็นธุรกิจ "เงินลอยตัว" (float) (7–11 ธ.ค. 2026 — สัปดาห์ปัจจุบัน)
