@@ -22,7 +22,7 @@
 |---|---|
 | จันทร์ (Reading) | บทความว่าบริษัทประกันหาเงิน 2 ทาง: underwriting profit (เบี้ย > เคลม+ค่าใช้จ่าย) + ผลตอบแทนจากลงทุนเงิน float · combined ratio คืออะไร — morning brief ต้องหาบทความจริงที่เข้าถึงฟรีเอง ห้ามแต่ง URL |
 | อังคาร (Listening) | Listening **S1** ตามรอบ (S4 ทำแล้ว 1 ธ.ค. = ครบรอบที่ 2) — form completion เข้ากับธีมแบบฟอร์มเคลม/สมัครประกัน + warm-up คลิปใหม่เรื่องประกัน/ความเสี่ยง — **หมุนสำเนียงไป American หรือ Australian** (3 สัปดาห์หลังใช้ British) |
-| พุธ (Writing T1) | **Line graph** (รอบหมุนถึงคิว): เบี้ยประกันรับ vs เคลมที่จ่าย (และ/หรือ float สะสม) ของบริษัทประกันสมมติ 2015–2025 — ตัวเลขสมมติ ต้องบอกในโจทย์ · ต้อง ≥150 คำ + overview "Overall, ..." |
+| พุธ (Writing T1) | **Line graph** (รอบหมุนถึงคิว): เบี้ยประกันรับ vs เคลมที่จ่าย (และ/หรือ float สะสม) ของบริษัทประกันสมมติ 2015–2025 — ตัวเลขสมมติ ต้องบอกในโจทย์ · ต้อง ≥150 คำ + overview "Overall, ..." (ออกโจทย์แล้ว 9 ธ.ค. — การ์ด `i1209` · บริษัทสมมติ Harbourline) |
 | พฤหัส (Speaking) | Cue card: Describe something you did to protect yourself or your family against a risk + P3: ทำไมคนจำนวนมากไม่ซื้อประกัน / รัฐควรบังคับประกันสุขภาพไหม / ประกันทำให้คนประมาทขึ้นไหม (moral hazard) |
 | ศุกร์ (Writing T2) | **Advantages/Disadvantages** (รอบหมุนถึงคิว): In some countries, people are required by law to buy certain types of insurance, such as health or car insurance. Do the advantages of this outweigh the disadvantages? |
 
@@ -30,9 +30,17 @@
 
 **ข้อมูลตั้งต้น:** ยังไม่ได้ตรวจตัวเลข float ของ Berkshire หรือ combined ratio ของอุตสาหกรรม — morning brief ต้องหาจากแหล่งจริงเอง ห้ามแต่งตัวเลข · ถ้าใช้ตัวเลขสมมติใน T1 ต้องบอกตรงๆ
 
-**Listening warm-up ของสัปดาห์นี้:** ยังไม่ได้เลือก — morning brief จันทร์ 7 ธ.ค. เลือกคลิป 3–4 นาทีที่มี transcript จริง (American/Australian) · ถ้าไม่เจอให้ fallback ไปคลิปที่ไม่ใช่ "Living with debt" (ใช้มาแล้วหลายสัปดาห์)
+**Listening warm-up ของสัปดาห์นี้:**
+- ✅ **เลือกแล้ว (7 ธ.ค.):** "What is insurance?" — Marketplace, *Million Bazillion* S4 E2 (14 ก.พ. 2023 · Ryan Perez & Bridget Bodnar · สำเนียง **American**)
+  https://www.marketplace.org/episode/2023/02/14/what-is-insurance (เสียง + transcript ในหน้า กด "Read Episode Transcript")
+- หน้าเว็บไม่ระบุความยาว และตอนนี้ยาวกว่า 3–4 นาที → **ใช้แค่ 0:00–4:00 ทั้งสัปดาห์** · เป็นพอดแคสต์การเงินสำหรับเด็ก ภาษาง่ายกว่าระดับข้อสอบ · ไม่เจอคลิป American/Australian 3–4 นาทีเรื่องประกันที่มี transcript และยืนยันความยาวได้
+- โหมด: จ. ฟังดิบ · อ. ฟังซ้ำ+จด · พ. พร้อม transcript · พฤ. shadowing · ศ. ถอดเทป 1 นาทีแรก
 
-**Backlog:** งานค้างตรวจ 51 การ์ด (6 ธ.ค.: รวม i1206mock) · Shared Mock #3 ยังไม่ยืนยันว่าทำแล้ว
+**Reading จันทร์ 7 ธ.ค. (ใช้แล้ว):** The Motley Fool — "How Insurance Companies Turn Their Premiums Into Billions in Profit" (Reuben Gregg Brewer, 13 มิ.ย. 2026) ~850 คำ (Section A–D ตามหัวข้อย่อย)
+  https://www.fool.com/investing/2026/06/13/how-insurance-companies-turn-their-premiums-into-b
+  ข้อมูลในบทความ: float = เงินที่เก็บไว้จ่ายเคลม · Progressive investment income Q1 2026 = $917m (annualised ~$3.7B vs ~$3.58B ปี 2025) · Markel + Brookfield เลียนแบบโมเดล Berkshire · **ไม่มี combined ratio และไม่มีตัวเลข float ของ Berkshire** — ถ้าวันพุธต้องใช้ ต้องหาจากแหล่งจริงเพิ่ม
+
+**Backlog:** งานค้างตรวจ 53 การ์ด (9 ธ.ค.: รวม i1209 · อังคาร 8 ธ.ค. ไม่มี brief → Listening S1 ยังไม่ได้ออก) · Shared Mock #3 ยังไม่ยืนยันว่าทำแล้ว
 
 ---
 

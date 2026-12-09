@@ -1113,6 +1113,7 @@ const vocab = [
 
 // ── Brief Archive ──
 const morningBriefs = [
+  { label:'9 ธ.ค.', day:'พุธ', topic:'IELTS Writing Task 1 / Line graph — Harbourline Insurance premiums vs claims vs float 2015–2025 (บริษัทสมมติ, 150+ คำ / 20 นาที) / EA: Volatile ทอง ~$3,750–3,780 รอ Fed (คาดขึ้น 25bp) + CPI พรุ่งนี้', path:'C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-09dec2026.md' },
   { label:'7 ธ.ค.', day:'จันทร์', topic:'IELTS Reading / How insurance companies turn premiums into profit — float (Motley Fool, 13 ข้อ) / EA: Volatile ทอง ~$3,771 (−0.7%) Caution ก่อน Fed 8–9 ธ.ค.', path:'C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-07dec2026.md' },
   { label:'4 ธ.ค.', day:'ศุกร์', topic:'IELTS Writing Task 2 / Problem/Solution — unreliable online ratings & reviews + Vocab review / EA: Sideways ทองทรงตัว ~$3,750 range $3,700–3,800', path:'C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-04dec2026.md' },
   { label:'3 ธ.ค.', day:'พฤหัส', topic:'IELTS Speaking / Cue card — a time you checked reviews or ratings before buying + Part 3 trust in ratings / issuer-pays / regulating review sites / EA: Volatile ทองเด้ง ~$3,675 (+1.3%) range $3,600–3,700', path:'C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-03dec2026.md' },
@@ -1940,6 +1941,57 @@ const IELTS_PARTS = {
                       boxes:[['a','✍️ คำตอบทั้งชุด','...']] }
 };
 const ieltsTasks = [
+{ id:'i1209', date:'9 ธ.ค.', day:'พุธ', part:'Writing Task 1', title:'Line graph — Harbourline Insurance: premiums vs claims vs float 2015–2025 (บริษัทสมมติ) · ธีม Insurance float (150+ คำ / 20 นาที)', brief:'morning-brief-09dec2026.md', url:'',
+  warmup:{ mode:'ฟังพร้อมอ่าน transcript', clip:'What is insurance? — Marketplace, Million Bazillion S4 E2 (Ryan Perez & Bridget Bodnar · สำเนียง American · ใช้แค่ 4 นาทีแรก)', url:'https://www.marketplace.org/episode/2023/02/14/what-is-insurance',
+    steps:['เปิด transcript (กด Read Episode Transcript) คู่กับเสียง ฟัง 0:00–4:00 พร้อมอ่านตามทีละประโยค','เช็คคำที่จดไว้จันทร์–อังคารว่าจริงๆ คือคำอะไร — ขีดเส้นใต้จุดที่ฟังผิด','หาคำ premium / claim / risk ใน transcript ดูว่าอธิบายด้วยภาษาง่ายๆ ยังไง (ใช้ต่อ Speaking พรุ่งนี้)','จดคำใหม่ 3–5 คำลง vocab-list'] },
+  questions:`**Writing Task 1 — Line graph (150+ คำ / จับเวลา 20 นาที)**
+
+**⏱️ กติกา:** 150 คำขึ้นไป / จับเวลา **20 นาทีเป๊ะ** / 2 นาทีสุดท้าย = **นับคำ** + proofread การสะกด (เรื่องที่ต้องแก้สัปดาห์นี้: เคยส่ง 59 → 121 คำ)
+
+**You should spend about 20 minutes on this task.**
+
+The graph below shows the premiums received, the claims paid and the size of the float (money held for future claims) at Harbourline, an insurance company, every two years between 2015 and 2025.
+
+Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+
+Write at least 150 words.
+
+⚠️ **Harbourline เป็นบริษัทสมมติ — ตัวเลขทั้งหมดแต่งขึ้นเพื่อฝึกเขียน ไม่ใช่ข้อมูลจริง** (ข้อสอบจริงเป็นกราฟเส้น 3 เส้น — ที่นี่แสดงเป็นตาราง ลองสเก็ตช์เส้นบนกระดาษ 1 นาทีก่อนเขียน)
+
+**Harbourline Insurance (US$ billion)**
+
+| Year | Premiums received | Claims paid | Float (end of year) |
+|---|---|---|---|
+| 2015 | 4.0 | 3.1 | 5.5 |
+| 2017 | 4.6 | 3.4 | 6.6 |
+| 2019 | 5.4 | 3.9 | 8.0 |
+| 2021 | 6.8 | 6.6 | 8.4 |
+| 2023 | 8.9 | 6.2 | 10.5 |
+| 2025 | 9.6 | 6.9 | 12.8 |
+
+**Checklist 4 ข้อ**
+
+1. ย่อหน้าเปิด = paraphrase โจทย์ (ห้ามลอก "The graph below shows...")
+2. **Overview "Overall, ..."** 1–2 ประโยค — แนวโน้มใหญ่ของ 3 เส้น ห้ามใส่ตัวเลข (ขาด = ไม่เกิน band 5)
+3. 2 ย่อหน้ารายละเอียด: A = premiums vs claims (ปีไหนเกือบชนกัน?) · B = float (ช่วงไหนนิ่ง ช่วงไหนพุ่ง)
+4. ห้ามใส่ความเห็น/เหตุผล (ห้าม "because of floods", "well managed")
+
+💡 ภาษาแนวโน้ม 5 อย่าง: surge (from X to Y) · plateau (at around X) · edge up/down · fall back slightly to X · the gap between X and Y narrowed/widened
+
+💡 Tense = past simple ทั้งหมด · ใช้คู่คำให้ถูก: receive premiums / pay claims / hold a float
+
+⚠️ สะกดให้ถูก: premiums, received, insurance, plateaued, surged, billion — และ **เขียนจำนวนคำท้ายคำตอบทุกครั้ง**`,
+  answerKey:`Model Answer (~190 คำ):
+
+The line graph compares the amount of money that Harbourline, an insurance company, received in premiums and paid out in claims, together with the size of its float, at two-year intervals from 2015 to 2025.
+
+Overall, all three figures rose over the period, but premiums and the float grew far more quickly than claims. The float remained the largest of the three throughout and more than doubled by the end of the period.
+
+In 2015, Harbourline received $4.0 billion in premiums and paid $3.1 billion in claims. Premiums climbed steadily to $6.8 billion in 2021, while claims surged from $3.9 billion to $6.6 billion between 2019 and 2021, so the gap between the two narrowed to just $0.2 billion. After that, claims fell back slightly to $6.2 billion in 2023 before edging up to $6.9 billion in 2025, whereas premiums jumped to $8.9 billion and then $9.6 billion.
+
+The float, which stood at $5.5 billion in 2015, increased to $8.0 billion by 2019 and then plateaued at around $8.4 billion in 2021. In the final four years, however, it rose sharply, reaching a peak of $12.8 billion in 2025.
+
+จุดเช็ค: overview ไม่มีตัวเลข · ย่อหน้า 3 = premiums vs claims (2021 เกือบชน แล้วห่างออก) · ย่อหน้า 4 = float (นิ่ง → พุ่ง) · ใช้ครบ surged / plateaued / edging up / fell back / the gap narrowed · ไม่มีความเห็น` },
 { id:'i1207', date:'7 ธ.ค.', day:'จันทร์', part:'Reading', title:'How Insurance Companies Turn Their Premiums Into Billions in Profit (Motley Fool, ~850 คำ, 13 ข้อ) · ธีม Insurance float', brief:'morning-brief-07dec2026.md', url:'https://www.fool.com/investing/2026/06/13/how-insurance-companies-turn-their-premiums-into-b',
     warmup:{ mode:'ฟังดิบ (ไม่ดู transcript)', clip:'What is insurance? — Marketplace, Million Bazillion S4 E2 (Ryan Perez & Bridget Bodnar · สำเนียง American · ใช้แค่ 4 นาทีแรก)', url:'https://www.marketplace.org/episode/2023/02/14/what-is-insurance',
       steps:['ฟัง 0:00–4:00 รวด 1 รอบ ไม่หยุด ไม่เปิด transcript','จดคำเกี่ยวกับประกันที่ได้ยินให้มากที่สุด (premium? claim? risk?)','ฟังรอบ 2 ช่วงเดิม แล้วเขียน 1 ประโยค: "Insurance works because ..."','ตอนนี้ยาวกว่า 4 นาที — ทั้งสัปดาห์ใช้แค่ 4 นาทีแรก'] },
