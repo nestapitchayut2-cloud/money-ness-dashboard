@@ -1,4 +1,27 @@
 {
   "updated": "2026-12-10 11:49",
-  "posts": []
+  "posts": [
+    {
+      "id": "quote-w7-02",
+      "title": "💬 การ์ดคำคม #2 — เงินเดือนขึ้น แต่เก็บเท่าเดิม (W7)",
+      "kind": "quote",
+      "published_at": "2026-12-10 11:49",
+      "date": "2026-12-10",
+      "platforms": {
+        "fb": {
+          "platform": "fb",
+          "post_id": "100488735895510_1154856453802401",
+          "url": "https://www.facebook.com/100488735895510_1154856453802401"
+        },
+        "ig": {
+          "platform": "ig",
+          "post_id": "18103895987437707",
+          "slides": 1,
+          "url": "https://www.instagram.com/p/DgwVVc0iX_t/"
+        }
+      },
+      "stats": {},
+      "notes": ""
+    }
+  ]
 }
