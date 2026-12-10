@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10 11:59",
+  "updated": "2026-12-10 12:19",
   "platforms": {
     "fb": {
       "name": "Facebook Page",
@@ -22,9 +22,9 @@
     },
     "tt": {
       "name": "TikTok",
-      "connected": false,
+      "connected": true,
       "mode": "inbox",
-      "note": "รอต่อ TikTok OAuth (รัน auth_wizard.py)"
+      "note": "พร้อมส่งคลิป (inbox)"
     }
   },
   "jobs": [
@@ -35,7 +35,8 @@
       "media_kind": "image",
       "platforms": [
         "fb",
-        "ig"
+        "ig",
+        "tt"
       ],
       "status": "ready",
       "approved": false,
@@ -58,7 +59,8 @@
       "media_kind": "image",
       "platforms": [
         "fb",
-        "ig"
+        "ig",
+        "tt"
       ],
       "status": "published",
       "approved": true,
@@ -94,7 +96,8 @@
       "media_kind": "image",
       "platforms": [
         "fb",
-        "ig"
+        "ig",
+        "tt"
       ],
       "status": "ready",
       "approved": false,
@@ -123,7 +126,8 @@
       "media_kind": "image",
       "platforms": [
         "fb",
-        "ig"
+        "ig",
+        "tt"
       ],
       "status": "ready",
       "approved": false,
