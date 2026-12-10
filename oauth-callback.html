@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>OAuth Callback — The Money Ness</title>
+<style>
+  body { font-family: system-ui, sans-serif; background: #0e0e0d; color: #f1eee7; padding: 36px; max-width: 640px; margin: 0 auto; line-height: 1.6; }
+  h2 { color: #4be36d; }
+  code, pre { background: #1a1a18; border: 1px solid #2d2d28; border-radius: 8px; padding: 10px 12px; display: block; word-break: break-all; color: #86c4e8; }
+  button { margin-top: 10px; background: #4be36d; color: #0a1a0e; border: none; border-radius: 8px; padding: 10px 18px; font-weight: 700; cursor: pointer; }
+</style>
+</head>
+<body>
+  <h2>🔄 กำลังส่งรหัส OAuth กลับไปที่ Mini PC…</h2>
+  <p id="msg">กำลังส่งต่อไปยัง <code>http://localhost:8765/callback</code> อัตโนมัติ (หน้าต่างนี้จะเปลี่ยนไปเองภายใน 1 วินาที)</p>
+  <div id="fallback" style="display:none">
+    <p>ถ้าไม่ได้เปลี่ยนหน้าอัตโนมัติ ให้ก๊อปค่า <b>code</b> ด้านล่างไปวางใน Wizard:</p>
+    <pre id="codeBox"></pre>
+    <button onclick="navigator.clipboard.writeText(document.getElementById('codeBox').textContent)">📋 คัดลอก Code</button>
+  </div>
+<script>
+(function(){
+  var q = window.location.search || "";
+  var p = new URLSearchParams(q);
+  var code = p.get("code") || "";
+  var err = p.get("error") || "";
+  if (err) {
+    document.querySelector("h2").textContent = "⚠️ OAuth Error: " + err;
+    document.getElementById("msg").textContent = p.get("error_description") || q;
+    return;
+  }
+  if (code) {
+    document.getElementById("codeBox").textContent = code;
+    document.getElementById("fallback").style.display = "block";
+    // Auto-forward straight to local auth_wizard.py listener on localhost:8765
+    setTimeout(function(){
+      window.location.replace("http://localhost:8765/callback" + q);
+    }, 300);
+  } else {
+    document.getElementById("msg").textContent = "ไม่พบพารามิเตอร์ code ใน URL";
+  }
+})();
+</script>
+</body>
+</html>
