@@ -1,24 +1,24 @@
 {
-  "updated": "2026-12-10 09:04",
+  "updated": "2026-12-10 09:30",
   "platforms": {
     "fb": {
       "name": "Facebook Page",
-      "connected": false,
+      "connected": true,
       "page_name": "The Money Ness",
-      "page_id": "",
-      "note": "รอต่อ Meta OAuth (รัน auth_wizard.py)"
+      "page_id": "100488735895510",
+      "note": "พร้อมโพสต์รูป / Carousel / Reels"
     },
     "ig": {
       "name": "Instagram",
-      "connected": false,
-      "ig_user_id": "",
-      "note": "รอเชื่อม IG Business กับ Meta Page"
+      "connected": true,
+      "ig_user_id": "17841439579023575",
+      "note": "พร้อมโพสต์รูป / Carousel / Reels"
     },
     "yt": {
       "name": "YouTube",
-      "connected": false,
+      "connected": true,
       "default_privacy": "unlisted",
-      "note": "รอต่อ Google OAuth (รัน auth_wizard.py)"
+      "note": "พร้อมอัปคลิป (unlisted)"
     },
     "tt": {
       "name": "TikTok",
