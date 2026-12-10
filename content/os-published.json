@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-10 12:44",
+  "updated": "2026-12-10 12:47",
   "posts": [
+    {
+      "id": "quote-w7-11",
+      "title": "💬 การ์ดคำคม #11 — การเปรียบเทียบกับคนอื่น (ใหม่ ยังไม่เคยโพสต์)",
+      "kind": "quote",
+      "published_at": "2026-12-10 12:47",
+      "date": "2026-12-10",
+      "platforms": {
+        "tt": {
+          "platform": "tt",
+          "post_id": "p_inbox_url~v2.7717547335810713652",
+          "mode": "photo_inbox",
+          "slides": 1,
+          "status": "SEND_TO_USER_INBOX",
+          "url": "เปิดแอป TikTok หลัก → Inbox (กล่องข้อความ) → System notifications เพื่อเลือกเพลงแล้วโพสต์!"
+        }
+      },
+      "stats": {},
+      "notes": ""
+    },
     {
       "id": "quote-w7-02",
       "title": "💬 การ์ดคำคม #2 — เงินเดือนขึ้น แต่เก็บเท่าเดิม (W7)",

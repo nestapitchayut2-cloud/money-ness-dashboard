@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10 12:44",
+  "updated": "2026-12-10 12:47",
   "platforms": {
     "fb": {
       "name": "Facebook Page",
@@ -38,12 +38,12 @@
         "ig",
         "tt"
       ],
-      "status": "ready",
+      "status": "published",
       "approved": true,
       "scheduled_at": "",
       "created_at": "2026-12-10 11:59",
-      "updated_at": "2026-12-10 12:38",
-      "published_at": "",
+      "updated_at": "2026-12-10 12:47",
+      "published_at": "2026-12-10 12:47",
       "slide_count": 1,
       "previews": [
         "media-outbox/quote-w7-11/card_11_life-ig.jpg",
@@ -51,7 +51,16 @@
       ],
       "caption_fb": "การเปรียบเทียบกับคนอื่น\nคือการหยิบยืมความทุกข์มาใช้ล่วงหน้า\n\n(Comparison is borrowing misery\nyou were never meant to carry.)\n\nแข่งกับตัวเองเมื่อวานก็พอแล้ว\n\nโซเชียลทำให้เราเทียบชีวิตตัวเองกับ \"ช่วงที่ดีที่สุด\" ของคนอื่นตลอดเวลา\nเกณฑ์เดียวที่แฟร์คือ วันนี้ดีกว่าตัวเองเมื่อวานไหม\n\n#ปรัชญาชีวิต #พัฒนาตัวเอง #mindset #selflove #คำคม #ข้อคิด #คำคมสอนใจ #themoneyness",
       "caption_ig": "การเปรียบเทียบกับคนอื่น\nคือการหยิบยืมความทุกข์มาใช้ล่วงหน้า\n\n(Comparison is borrowing misery\nyou were never meant to carry.)\n\nแข่งกับตัวเองเมื่อวานก็พอแล้ว\n\nโซเชียลทำให้เราเทียบชีวิตตัวเองกับ \"ช่วงที่ดีที่สุด\" ของคนอื่นตลอดเวลา\nเกณฑ์เดียวที่แฟร์คือ วันนี้ดีกว่าตัวเองเมื่อวานไหม\n\n#ปรัชญาชีวิต #พัฒนาตัวเอง #mindset #selflove #คำคม #ข้อคิด #คำคมสอนใจ #themoneyness",
-      "results": {}
+      "results": {
+        "tt": {
+          "platform": "tt",
+          "post_id": "p_inbox_url~v2.7717547335810713652",
+          "mode": "photo_inbox",
+          "slides": 1,
+          "status": "SEND_TO_USER_INBOX",
+          "url": "เปิดแอป TikTok หลัก → Inbox (กล่องข้อความ) → System notifications เพื่อเลือกเพลงแล้วโพสต์!"
+        }
+      }
     },
     {
       "id": "quote-w7-02",
