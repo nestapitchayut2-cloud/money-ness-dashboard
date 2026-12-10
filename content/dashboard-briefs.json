@@ -1,0 +1,989 @@
+{
+    "updated":  "2026-12-10",
+    "morningBriefs":  [
+                          {
+                              "label":  "10 ส.ค.",
+                              "day":  "จันทร์",
+                              "topic":  "📚 Morning Brief — วันพฤหัสบดี [DEEP VERSION]",
+                              "path":  "content/morning/morning-brief-thai-fund-deep-18jun2026.md"
+                          },
+                          {
+                              "label":  "10 ส.ค.",
+                              "day":  "จันทร์",
+                              "topic":  "📚 Morning Brief — วันพฤหัสบดี",
+                              "path":  "content/morning/morning-brief-thai-fund-18jun2026.md"
+                          },
+                          {
+                              "label":  "10 ส.ค.",
+                              "day":  "จันทร์",
+                              "topic":  "📚 Morning Brief — วันจันทร์",
+                              "path":  "content/morning/morning-brief-options-nondirectional.md"
+                          },
+                          {
+                              "label":  "10 ส.ค.",
+                              "day":  "จันทร์",
+                              "topic":  "🌅 Morning Brief — จันทร์ 10 ส.ค. 2569",
+                              "path":  "content/morning/morning-brief-10aug2026-ielts-day1.md"
+                          },
+                          {
+                              "label":  "10 ธ.ค.",
+                              "day":  "พฤหัส",
+                              "topic":  "IELTS Speaking / Cue card — something you did to protect yourself or your family against a risk + P3 why people skip insurance / compulsory health insurance / moral hazard / EA: Volatile ทอง ~$3,783 รอผล Fed + CPI พ.ย. คืนนี้",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-10dec2026.md"
+                          },
+                          {
+                              "label":  "9 ธ.ค.",
+                              "day":  "พุธ",
+                              "topic":  "IELTS Writing Task 1 / Line graph — Harbourline Insurance premiums vs claims vs float 2015–2025 (บริษัทสมมติ, 150+ คำ / 20 นาที) / EA: Volatile ทอง ~$3,750–3,780 รอ Fed (คาดขึ้น 25bp) + CPI พรุ่งนี้",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-09dec2026.md"
+                          },
+                          {
+                              "label":  "7 ธ.ค.",
+                              "day":  "จันทร์",
+                              "topic":  "IELTS Reading / How insurance companies turn premiums into profit — float (Motley Fool, 13 ข้อ) / EA: Volatile ทอง ~$3,771 (−0.7%) Caution ก่อน Fed 8–9 ธ.ค.",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-07dec2026.md"
+                          },
+                          {
+                              "label":  "4 ธ.ค.",
+                              "day":  "ศุกร์",
+                              "topic":  "IELTS Writing Task 2 / Problem/Solution — unreliable online ratings \u0026 reviews + Vocab review / EA: Sideways ทองทรงตัว ~$3,750 range $3,700–3,800",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-04dec2026.md"
+                          },
+                          {
+                              "label":  "3 ธ.ค.",
+                              "day":  "พฤหัส",
+                              "topic":  "IELTS Speaking / Cue card — a time you checked reviews or ratings before buying + Part 3 trust in ratings / issuer-pays / regulating review sites / EA: Volatile ทองเด้ง ~$3,675 (+1.3%) range $3,600–3,700",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-03dec2026.md"
+                          },
+                          {
+                              "label":  "2 ธ.ค.",
+                              "day":  "พุธ",
+                              "topic":  "IELTS Writing Task 1 / Maps — Port Calder harbour district 2000 vs present (เมืองสมมติ, 150+ คำ / 20 นาที) / EA: Volatile ทอง ~$3,600 หลัง ISM+JOLTS ดอลลาร์แข็ง รอ ADP คืนนี้",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-02dec2026.md"
+                          },
+                          {
+                              "label":  "1 ธ.ค.",
+                              "day":  "อังคาร",
+                              "topic":  "IELTS Listening / Section 4 — lecture: The Gherkin Building (ielts-up.com Sample #12 S4, note completion 10 ข้อ ONE WORD + dictation 5 ประโยค) / EA: Volatile ทองอ่อนตัว ~$3,600–3,618 Caution ก่อนตัวเลขแรงงาน",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-01dec2026.md"
+                          },
+                          {
+                              "label":  "30 พ.ย.",
+                              "day":  "จันทร์",
+                              "topic":  "IELTS Reading / Credit rating agencies — issuer-pay model \u0026 conflict of interest (The Conversation, ~1,050 คำ, 13 ข้อ / 20 นาที) / EA: Volatile ทองเด้งจาก low 15 เดือน ~$3,664 Caution",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-30nov2026.md"
+                          },
+                          {
+                              "label":  "27 พ.ย.",
+                              "day":  "ศุกร์",
+                              "topic":  "IELTS Writing Task 2 / Discussion — growing companies: list on a stock exchange vs stay private (250+ คำ / 40 นาที) + Vocab review 5 ข้อ / EA: Sideways ทอง ~$3,550–3,570 กรอบ $3,500–3,600 Black Friday volume บาง Caution",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-27nov2026.md"
+                          },
+                          {
+                              "label":  "26 พ.ย.",
+                              "day":  "พฤหัส",
+                              "topic":  "IELTS Speaking / Cue card — a well-known successful company in your country + Part 3 go public / ordinary investors / market oversight (เตรียม 1 นาที / พูด 2 นาที) / EA: Volatile ทองหลุด $3,500 ~$3,476 หลัง core PCE ร้อน ไม่เหมาะ test (Thanksgiving volume บาง)",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-26nov2026.md"
+                          },
+                          {
+                              "label":  "25 พ.ย.",
+                              "day":  "พุธ",
+                              "topic":  "IELTS Writing Task 1 / Process diagram — ขั้นตอน IPO ของบริษัทที่เข้าตลาดหุ้นสหรัฐฯ 9 ขั้น (SEC Investor Bulletin, 150+ คำ / 20 นาที) / EA: Volatile ทองหลุดกลับใต้ $3,600 ~$3,545 กรอบ $3,500–3,600 Pause PCE คืนนี้",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-25nov2026.md"
+                          },
+                          {
+                              "label":  "24 พ.ย.",
+                              "day":  "อังคาร",
+                              "topic":  "IELTS Listening / Section 3 — Student project planning (ielts-up.com Sample #12, note completion 10 ข้อ + dictation) / EA: Volatile ทองเด้งจาก low $3,503 มา ~$3,670 กรอบ $3,600–3,700 Caution PCE พุธ",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-24nov2026.md"
+                          },
+                          {
+                              "label":  "23 พ.ย.",
+                              "day":  "จันทร์",
+                              "topic":  "IELTS Reading / How does Nasdaq make money? — listing fees, trading, index \u0026 data, fintech (Climb the Ladder, 13 ข้อ / 20 นาที) / EA: Volatile ทองร่วงสัปดาห์ก่อน ~8% ~$3,550 แนวรับ $3,500 Caution flash PMI",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-23nov2026.md"
+                          },
+                          {
+                              "label":  "20 พ.ย.",
+                              "day":  "ศุกร์",
+                              "topic":  "IELTS Writing Task 2 / Opinion — ควรจำกัดการสร้าง data center เพื่อปกป้องไฟฟ้า+สิ่งแวดล้อมไหม (250+ คำ / 40 นาที) / EA: Trending ลง ทองหลุด $3,600 ~$3,545–3,580 Fed hike ~90%",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-20nov2026.md"
+                          },
+                          {
+                              "label":  "19 พ.ย.",
+                              "day":  "พฤหัส",
+                              "topic":  "IELTS Speaking / Cue card — technology you use every day + Part 3 ค่าไฟ AI data center ใครควรจ่าย / EA: Volatile ทองทรุด \u003e3% low 14 เดือน ~$3,719 หลัง FOMC minutes hawkish",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-19nov2026.md"
+                          },
+                          {
+                              "label":  "18 พ.ย.",
+                              "day":  "พุธ",
+                              "topic":  "IELTS Writing Task 1 / Table — ไฟฟ้าที่ data center ใช้ 2024 vs 2030 (IEA, 150+ คำ / 20 นาที) / EA: Trending ลง ~$3,890 แนวรับ $3,841 Pause FOMC minutes",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-18nov2026.md"
+                          },
+                          {
+                              "label":  "17 พ.ย.",
+                              "day":  "อังคาร",
+                              "topic":  "IELTS Listening S2 / Overseas work \u0026 travel programme (ielts-up.com Sample #12, 10 ข้อ + dictation) / EA: Trending ลง ~$3,875 แนวรับ $3,841 Pause Retail Sales + FOMC minutes",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-17nov2026.md"
+                          },
+                          {
+                              "label":  "16 พ.ย.",
+                              "day":  "จันทร์",
+                              "topic":  "IELTS Reading / Who pays for AI? — ค่าไฟ data center (LSE Grantham, 13 ข้อ / 20 นาที) / EA: Trending ลง ~$3,890 แนวรับ $3,790 รอ FOMC minutes",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-16nov2026.md"
+                          },
+                          {
+                              "label":  "13 พ.ย.",
+                              "day":  "ศุกร์",
+                              "topic":  "IELTS Writing Task 2 (advantages/disadvantages — index funds vs paying fund managers, 250+ คำ / 40 นาที) / EA: Trending ลง ~$3,878 low รอบ 1 ปี รอ PPI",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-13nov2026.md"
+                          },
+                          {
+                              "label":  "10 พ.ย.",
+                              "day":  "อังคาร",
+                              "topic":  "IELTS Listening S1 / Phone interview form (ielts-up.com Test #10, 10 ข้อ + dictation) / EA: Volatile ~$4,148 Pause ช่วง CPI 20:30",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-10nov2026.md"
+                          },
+                          {
+                              "label":  "9 พ.ย.",
+                              "day":  "จันทร์",
+                              "topic":  "IELTS Reading / Active vs passive investing (MoneyWeek, 13 ข้อ / 20 นาที) / EA: Sideways ~$4,030-4,126 รอ CPI 10 พ.ย.",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-09nov2026.md"
+                          },
+                          {
+                              "label":  "6 พ.ย.",
+                              "day":  "ศุกร์",
+                              "topic":  "IELTS Writing Task 2 (two-part — why companies prefer subscriptions \u0026 is it good for consumers, 250+ คำ / 40 นาที) / EA: Volatile ~$4,056-4,081 รอ NFP",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-06nov2026.md"
+                          },
+                          {
+                              "label":  "5 พ.ย.",
+                              "day":  "พฤหัส",
+                              "topic":  "IELTS Speaking (cue card — a subscription or paid membership: worth the money? · Part 3 subscription vs ads) / EA: Volatile ~$4,121-4,131",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-05nov2026.md"
+                          },
+                          {
+                              "label":  "23 ก.ย.",
+                              "day":  "พุธ",
+                              "topic":  "IELTS Writing Task 1 (pie charts — client base by trader type: A-Book vs B-Book forex broker, 150+ คำ / 20 นาที) / EA: Volatile กรอบกว้าง $4,291-4,376",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-23sep2026.md"
+                          },
+                          {
+                              "label":  "17 ก.ย.",
+                              "day":  "พฤหัส",
+                              "topic":  "IELTS Speaking (cue card — deciding whether to trust a company/service with your money · Part 3 conflict of interest) / EA: Volatile (event-driven) ~$4,296 รอผล Fed",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-17sep2026.md"
+                          },
+                          {
+                              "label":  "16 ก.ย.",
+                              "day":  "พุธ",
+                              "topic":  "IELTS Writing Task 1 (bar chart — revenue breakdown ของ A-Book vs B-Book forex broker, 150+ คำ / 20 นาที) / EA: Sideways แกว่งแคบ ~$4,290 (กรอบ $4,283-4,317)",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-16sep2026.md"
+                          },
+                          {
+                              "label":  "15 ก.ย.",
+                              "day":  "อังคาร",
+                              "topic":  "IELTS Reading — ทำบล็อกจันทร์ที่ตกไป (How Forex Brokers Make Money - A-Book vs B-Book Model, ~1,050 คำ, 13 ข้อ) / ธีมใหม่: โมเดลรายได้ของ forex broker / EA: ย่อตัวจาก ~$4,406 มาอยู่แถว $4,284 (กรอบ $4,254-4,355)",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-15sep2026.md"
+                          },
+                          {
+                              "label":  "11 ก.ย.",
+                              "day":  "ศุกร์",
+                              "topic":  "IELTS Writing Task 2 (Problem/Solution — เก็บเงินสดในบัญชีดอกเบี้ยต่ำ ปัญหา+ทางแก้, 250+ คำ / 40 นาที) / EA: Trending ขาขึ้น ผันผวนสูง ~$4,380 ใกล้ ATH (แกว่ง $4,342–4,384)",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-11sep2026.md"
+                          },
+                          {
+                              "label":  "10 ก.ย.",
+                              "day":  "พฤหัส",
+                              "topic":  "IELTS Speaking + Content (cue card — a decision where you had to give something up / opportunity cost; Part 3 trade-offs, saving vs spending, time vs money) / EA: Trending-bullish + Volatile ~$4,380 ใกล้ ATH — real yield ต่ำ + ธนาคารกลางซื้อ หนุน; ระวัง spike รอบ US PPI",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-10sep2026.md"
+                          },
+                          {
+                              "label":  "9 ก.ย.",
+                              "day":  "พุธ",
+                              "topic":  "IELTS Writing Task 1 (line graph — annual gold price vs US 10-year real yield 2015–2024, 150+ คำ / 20 นาที) / EA: pullback วันที่ 3 ~$4,350–4,390 เข้าใกล้ 100-day SMA $4,346 เป้าถัดไป $4,300",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-09sep2026.md"
+                          },
+                          {
+                              "label":  "8 ก.ย.",
+                              "day":  "อังคาร",
+                              "topic":  "IELTS Reading — ทำบล็อกจันทร์ที่ตกไป (The Royal Mint — gold, interest rates \u0026 the opportunity cost of a non-yielding asset, ~800 คำ, 13 ข้อ) / EA: Volatile — ย่อจาก ATH ~$4,511 ลงมา ~$4,408 (jobs สหรัฐแรง + เฟดเหยี่ยว)",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-08sep2026.md"
+                          },
+                          {
+                              "label":  "4 ก.ย.",
+                              "day":  "ศุกร์",
+                              "topic":  "IELTS Writing Task 2 (opinion essay — should countries hold more gold than USD in reserves? 250+ คำ / 40 นาที) + Vocab review + Content ชิ้นที่ 2 / EA: Trending-bullish + Volatile จัด ~$4,481 (ATH ใหม่แตะ ~$4,511)",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-04sep2026.md"
+                          },
+                          {
+                              "label":  "3 ก.ย.",
+                              "day":  "พฤหัส",
+                              "topic":  "IELTS Speaking (cue card — a valuable thing your family has kept a long time; P3: gold as a store of value) + Content เทค 2 / EA: Trending-bullish + Volatile ~$4,388 (+2.75% วันเดียว)",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-03sep2026.md"
+                          },
+                          {
+                              "label":  "2 ก.ย.",
+                              "day":  "พุธ",
+                              "topic":  "IELTS Writing Task 1 (table — central bank net gold purchases by country 2019–2024, 150+ คำ / 20 นาที) / EA: Volatile ~$4,400–4,600 (hawkish Fed)",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-02sep2026.md"
+                          },
+                          {
+                              "label":  "1 ก.ย.",
+                              "day":  "อังคาร",
+                              "topic":  "IELTS Listening Section 4 (The Urban Landscape — trees \u0026 urban climate, 10 ข้อ + dictation) / EA: Sideways ~$4,442",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-01sep2026.md"
+                          },
+                          {
+                              "label":  "31 ส.ค.",
+                              "day":  "จันทร์",
+                              "topic":  "IELTS Reading (central bank gold buying — ECB, 13 ข้อ) / EA: Volatile ~$4,450–4,650",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-31aug2026.md"
+                          },
+                          {
+                              "label":  "28 ส.ค.",
+                              "day":  "ศุกร์",
+                              "topic":  "IELTS Writing Task 2 (Adv/Disadv — investing in gold via ETFs) / EA: Sideways-Volatile $4,587",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-28aug2026.md"
+                          },
+                          {
+                              "label":  "25 ส.ค.",
+                              "day":  "อังคาร",
+                              "topic":  "IELTS Listening Section 3 (assignment extension / journal recommendations, 10 ข้อ) / EA: Trending $4,645",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-25aug2026.md"
+                          },
+                          {
+                              "label":  "24 ส.ค.",
+                              "day":  "จันทร์",
+                              "topic":  "IELTS Reading (Physical Gold vs Gold ETFs, 13 ข้อ) / EA: Trending/Volatile $4,600",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-24aug2026.md"
+                          },
+                          {
+                              "label":  "21 ส.ค.",
+                              "day":  "ศุกร์",
+                              "topic":  "IELTS Writing Task 2 (Discussion — payment for order flow regulation) / EA: Volatile $4,518",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-21aug2026.md"
+                          },
+                          {
+                              "label":  "20 ส.ค.",
+                              "day":  "พฤหัส",
+                              "topic":  "IELTS Speaking + Content (cue card: free service that makes money) / EA: Volatile $4,494",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-20aug2026.md"
+                          },
+                          {
+                              "label":  "18 ส.ค.",
+                              "day":  "อังคาร",
+                              "topic":  "IELTS Listening S2 (ticket pricing/booking, 10 ข้อ + dictation) / EA: Trending $4,429",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-18aug2026.md"
+                          },
+                          {
+                              "label":  "17 ส.ค.",
+                              "day":  "จันทร์",
+                              "topic":  "IELTS Reading (payment for order flow — SEC Rule 615) / EA: Volatile $4,381",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-17aug2026.md"
+                          },
+                          {
+                              "label":  "14 ส.ค.",
+                              "day":  "ศุกร์",
+                              "topic":  "IELTS Writing Task 2 (opinion essay: prop firm regulation) + Vocab Review / EA: Volatile — pullback $4,408",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-14aug2026.md"
+                          },
+                          {
+                              "label":  "13 ส.ค.",
+                              "day":  "พฤหัส",
+                              "topic":  "IELTS Speaking (cue card: business that surprised you) / EA: Trending $4,396",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-13aug2026.md"
+                          },
+                          {
+                              "label":  "12 ส.ค.",
+                              "day":  "พุธ",
+                              "topic":  "IELTS Writing Task 1 (table: prop firm revenue breakdown) / EA: Volatile — CPI วันนี้ $4,396",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-12aug2026.md"
+                          },
+                          {
+                              "label":  "11 ส.ค.",
+                              "day":  "อังคาร",
+                              "topic":  "IELTS Listening (S1 apartment booking, 10 ข้อ + dictation) / EA: Trending +volatility $4,352",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-11aug2026.md"
+                          },
+                          {
+                              "label":  "10 ส.ค.",
+                              "day":  "จันทร์",
+                              "topic":  "weekly-topics.md ยังไม่อัปเดต — เตือน Quiz #1 ค้าง / EA: Sideways-Bullish รอ CPI พุธ",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-10aug2026.md"
+                          },
+                          {
+                              "label":  "7 ส.ค.",
+                              "day":  "ศุกร์",
+                              "topic":  "Nonfarm Payrolls — ตัวเลขจ้างงานกระทบทองและ Fed ยังไง / EA: Volatile รอ NFP",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-07aug2026.md"
+                          },
+                          {
+                              "label":  "5 ส.ค.",
+                              "day":  "พุธ",
+                              "topic":  "ISM Services vs Manufacturing ต่างกันยังไง ทำไมภาคบริการสำคัญกว่าในสหรัฐฯ / EA: Sideways/Consolidating รอ ISM Services + NFP",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-05aug2026.md"
+                          },
+                          {
+                              "label":  "4 ส.ค.",
+                              "day":  "อังคาร",
+                              "topic":  "Ep.7 ภาษีการลงทุนในไทย (Dividend tax, Capital gains) / EA: Sideways-Volatile รอ NFP",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-04aug2026.md"
+                          },
+                          {
+                              "label":  "3 ส.ค.",
+                              "day":  "จันทร์",
+                              "topic":  "ISM Manufacturing PMI คืออะไร ทำไมตัวเลขจากคนกลุ่มเล็กขยับตลาดได้ / EA: Sideways-Bearish bias รอ ISM",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-03aug2026.md"
+                          },
+                          {
+                              "label":  "31 ก.ค.",
+                              "day":  "ศุกร์",
+                              "topic":  "PMI คืออะไร ทำไมตลาดขยับแรงกับตัวเลขนี้",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-31jul2026.md"
+                          },
+                          {
+                              "label":  "30 ก.ค.",
+                              "day":  "พฤหัส",
+                              "topic":  "ทำไม Fed \"Hawkish Hold\" (โหวต 9-3) ถึงยังทำให้ทองขึ้น",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-30jul2026.md"
+                          },
+                          {
+                              "label":  "29 ก.ค.",
+                              "day":  "พุธ",
+                              "topic":  "Real Interest Rate vs Fed Rate ที่ประกาศ",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-29jul2026.md"
+                          },
+                          {
+                              "label":  "28 ก.ค.",
+                              "day":  "อังคาร",
+                              "topic":  "FOMC 28-29 ก.ค. — ตลาดคาดคงดอกเบี้ย",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-28jul2026.md"
+                          },
+                          {
+                              "label":  "24 ก.ค.",
+                              "day":  "ศุกร์",
+                              "topic":  "กองทุนเอเชีย AI theme (เกาหลี +105%) ควรมีในพอร์ต Growth ไหม / รอ Flash PMI",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-24jul2026.md"
+                          },
+                          {
+                              "label":  "23 ก.ค.",
+                              "day":  "พฤหัส",
+                              "topic":  "VIX ต่ำ = จังหวะศึกษา Protective Put ก่อน ส.ค. ผันผวน / รอ FOMC 28-29 ก.ค.",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-23jul2026.md"
+                          },
+                          {
+                              "label":  "22 ก.ค.",
+                              "day":  "พุธ",
+                              "topic":  "Drawdown หุ้นรายตัว vs Index (S\u0026P500 นิ่งกว่า) / EA: Trending ขึ้น",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-22jul2026.md"
+                          },
+                          {
+                              "label":  "21 ก.ค.",
+                              "day":  "อังคาร",
+                              "topic":  "Earnings Season (IBM -25%, Netflix -11%) / EA: Sideways/Volatile ทดสอบ $4,000",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-21jul2026.md"
+                          },
+                          {
+                              "label":  "20 ก.ค.",
+                              "day":  "จันทร์",
+                              "topic":  "Tax Planning (Quiz #1 ค้าง 11 วัน) / EA: Volatile/Trending Down ทดสอบ $4,000",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-20jul2026.md"
+                          },
+                          {
+                              "label":  "17 ก.ค.",
+                              "day":  "ศุกร์",
+                              "topic":  "Tax Planning (Quiz #1 ค้าง) / EA: Sideways/Volatile",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-17jul2026.md"
+                          },
+                          {
+                              "label":  "16 ก.ค.",
+                              "day":  "พฤหัส",
+                              "topic":  "[ชดเชย] ทองหลุด $4,000 แม้ CPI/PPI ดีต่อเนื่อง / Tax Planning (Quiz #1 ค้าง)",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-16jul2026.md"
+                          },
+                          {
+                              "label":  "15 ก.ค.",
+                              "day":  "พุธ",
+                              "topic":  "Tax Planning (Quiz #1 ค้าง) / EA: Volatile",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-15jul2026.md"
+                          },
+                          {
+                              "label":  "14 ก.ค.",
+                              "day":  "อังคาร",
+                              "topic":  "[ชดเชย] CPI Day — ทองพุ่ง +1.5% / Tax Planning (Quiz #1 ค้าง)",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-14jul2026.md"
+                          },
+                          {
+                              "label":  "13 ก.ค.",
+                              "day":  "จันทร์",
+                              "topic":  "Tax Planning (Quiz #1 ค้าง) / EA: Sideways",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-13jul2026.md"
+                          },
+                          {
+                              "label":  "10 ก.ค.",
+                              "day":  "ศุกร์",
+                              "topic":  "ทบทวน RMF vs Thai ESG — แผนซื้อจริงปลายปี / EA: Volatile (Caution)",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-10jul2026.md"
+                          },
+                          {
+                              "label":  "9 ก.ค.",
+                              "day":  "พฤหัส",
+                              "topic":  "Forex Week Day 3 — เขียน News Filter spec / EA: Sideways (Caution)",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-09jul2026.md"
+                          },
+                          {
+                              "label":  "8 ก.ค.",
+                              "day":  "พุธ",
+                              "topic":  "XAU/USD: FOMC minutes คืนนี้ / EA: Caution — ห้าม live ช่วง FOMC",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-08jul2026.md"
+                          },
+                          {
+                              "label":  "7 ก.ค.",
+                              "day":  "อังคาร",
+                              "topic":  "XAU/USD: Services PMI, ADP, FOMC minutes / EA: Caution (range ใต้ 4,171)",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-07jul2026.md"
+                          },
+                          {
+                              "label":  "6 ก.ค.",
+                              "day":  "จันทร์",
+                              "topic":  "XAU/USD: Event risk สัปดาห์นี้ — PMI, ADP, FOMC / EA: Caution (Sideways)",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-06jul2026.md"
+                          },
+                          {
+                              "label":  "3 ก.ค.",
+                              "day":  "ศุกร์",
+                              "topic":  "XAU/USD: NFP 57K (ต่ำกว่าคาด) ทองเด้งสวน downtrend / EA: จับตา momentum",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-03jul2026.md"
+                          },
+                          {
+                              "label":  "2 ก.ค.",
+                              "day":  "พฤหัส",
+                              "topic":  "XAU/USD ~$4,026 (กรอบ $3,943–$4,063) / EA: Caution (Volatile)",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-02jul2026.md"
+                          },
+                          {
+                              "label":  "1 ก.ค.",
+                              "day":  "พุธ",
+                              "topic":  "XAU/USD: Volatile Caution — Sideways กว้าง ผันผวนสูง / EA: Caution",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-01jul2026.md"
+                          },
+                          {
+                              "label":  "30 มิ.ย.",
+                              "day":  "อังคาร",
+                              "topic":  "XAU/USD: PMI, JOLTS, ตัวเลขว่างงาน / EA: Caution (Volatile)",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-30jun2026.md"
+                          },
+                          {
+                              "label":  "29 มิ.ย.",
+                              "day":  "จันทร์",
+                              "topic":  "XAU/USD: Volatile ⚠️ / EA: Caution",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-29jun2026.md"
+                          },
+                          {
+                              "label":  "26 มิ.ย.",
+                              "day":  "ศุกร์",
+                              "topic":  "XAU/USD: GDP Q1 Stagflation read — Volatile / EA: Caution",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-26jun2026.md"
+                          },
+                          {
+                              "label":  "25 มิ.ย.",
+                              "day":  "พฤหัส",
+                              "topic":  "BTC On-chain analysis: Exchange flow, MVRV / EA: Volatile (Caution)",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-25jun2026.md"
+                          },
+                          {
+                              "label":  "24 มิ.ย.",
+                              "day":  "พุธ",
+                              "topic":  "US Macro: Fed, Interest Rate, CPI / EA: Sideways (Caution)",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-24jun2026.md"
+                          },
+                          {
+                              "label":  "23 มิ.ย.",
+                              "day":  "อังคาร",
+                              "topic":  "IPO process + VC structure + US Tech valuation / EA: Caution (Sideways)",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-23jun2026.md"
+                          },
+                          {
+                              "label":  "22 มิ.ย.",
+                              "day":  "จันทร์",
+                              "topic":  "Forex Study + Deep Dive Prep",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-22jun2026.md"
+                          },
+                          {
+                              "label":  "20 มิ.ย.",
+                              "day":  "ศุกร์",
+                              "topic":  "Week Recap + Orientation",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-20jun2026.md"
+                          },
+                          {
+                              "label":  "19 มิ.ย.",
+                              "day":  "พฤหัส",
+                              "topic":  "RMF + Thai ESG",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-19jun2026.md"
+                          },
+                          {
+                              "label":  "18 มิ.ย.",
+                              "day":  "พุธ",
+                              "topic":  "BTC แทนเงินได้จริงไหม",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-18jun2026.md"
+                          },
+                          {
+                              "label":  "17 มิ.ย.",
+                              "day":  "อังคาร",
+                              "topic":  "Forex vs หุ้น",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-17jun2026.md"
+                          },
+                          {
+                              "label":  "16 มิ.ย.",
+                              "day":  "จันทร์",
+                              "topic":  "Market Orientation",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-16jun2026.md"
+                          },
+                          {
+                              "label":  "15 มิ.ย.",
+                              "day":  "อาทิตย์",
+                              "topic":  "Market Orientation",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-15jun2026.md"
+                          }
+                      ],
+    "learningBriefs":  [
+                           {
+                               "label":  "6 ก.ย.",
+                               "day":  "อาทิตย์",
+                               "topic":  "🗺️ Topic Map — คู่มือการเงินมนุษย์เงินเดือน",
+                               "path":  "content/briefs/money-manual-topic-map.md"
+                           },
+                           {
+                               "label":  "6 ก.ย.",
+                               "day":  "อาทิตย์",
+                               "topic":  "📘 ซีรีส์: คู่มือการเงินมนุษย์เงินเดือน",
+                               "path":  "content/briefs/money-manual-series-plan.md"
+                           },
+                           {
+                               "label":  "13 ส.ค.",
+                               "day":  "พฤหัส",
+                               "topic":  "✍️ IELTS Academic Writing Task 2 — คู่มือกลยุทธ์ (วิธีทำให้ได้คะแนน)",
+                               "path":  "content/briefs/ielts-writing-task2-strategy.md"
+                           },
+                           {
+                               "label":  "13 ส.ค.",
+                               "day":  "พฤหัส",
+                               "topic":  "📊 IELTS Academic Writing Task 1 — คู่มือกลยุทธ์ (วิธีทำให้ได้คะแนน)",
+                               "path":  "content/briefs/ielts-writing-task1-strategy.md"
+                           },
+                           {
+                               "label":  "9 ธ.ค.",
+                               "day":  "พุธ",
+                               "topic":  "🧵 Weekly Theme — IELTS",
+                               "path":  "content/briefs/ielts-week-theme.md"
+                           },
+                           {
+                               "label":  "13 ส.ค.",
+                               "day":  "พฤหัส",
+                               "topic":  "🗣️ IELTS Academic Speaking — คู่มือกลยุทธ์ (วิธีทำให้ได้คะแนน)",
+                               "path":  "content/briefs/ielts-speaking-strategy.md"
+                           },
+                           {
+                               "label":  "13 ส.ค.",
+                               "day":  "พฤหัส",
+                               "topic":  "📖 IELTS Academic Reading — คู่มือกลยุทธ์ (วิธีทำให้ได้คะแนน)",
+                               "path":  "content/briefs/ielts-reading-strategy.md"
+                           },
+                           {
+                               "label":  "13 ส.ค.",
+                               "day":  "พฤหัส",
+                               "topic":  "🎧 IELTS Academic Listening — คู่มือกลยุทธ์ (วิธีทำให้ได้คะแนน)",
+                               "path":  "content/briefs/ielts-listening-strategy.md"
+                           },
+                           {
+                               "label":  "10 ส.ค.",
+                               "day":  "จันทร์",
+                               "topic":  "📚 Catch-up Brief — สัปดาห์ 16–20 มิ.ย. 2026",
+                               "path":  "content/briefs/catchup-brief-week16jun2026.md"
+                           },
+                           {
+                               "label":  "6 ธ.ค.",
+                               "day":  "อาทิตย์",
+                               "topic":  "IELTS Mock — Listening เต็มชุด (ielts-up.com Sample #13) + Weekly review + ธีมใหม่ Insurance float + Growth of $100 / max drawdown XAU/SPX",
+                               "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\sunday-lesson-2026-12-06.md"
+                           },
+                           {
+                               "label":  "29 พ.ย.",
+                               "day":  "อาทิตย์",
+                               "topic":  "IELTS Mock — Writing เต็มชุด T1+T2 (Claude สร้าง) + ปิดเดือน พ.ย. + ธีมใหม่ Credit rating agency + ตาราง risk/return XAU/SPX",
+                               "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\sunday-lesson-2026-11-29.md"
+                           },
+                           {
+                               "label":  "22 พ.ย.",
+                               "day":  "อาทิตย์",
+                               "topic":  "IELTS Mock — Speaking เต็มชุด P1+P2+P3 (Claude สร้าง) + ทบทวนเดือน พ.ย. + ธีมใหม่ Nasdaq + rolling correlation XAU/SPX",
+                               "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\sunday-lesson-2026-11-22.md"
+                           },
+                           {
+                               "label":  "15 พ.ย.",
+                               "day":  "อาทิตย์",
+                               "topic":  "IELTS — สร้าง Shared Mock #3 (21–22 พ.ย., ยังไม่เผยแพร่) + Weekly review + ธีมใหม่ AI data center",
+                               "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\sunday-lesson-2026-11-15.md"
+                           },
+                           {
+                               "label":  "8 พ.ย.",
+                               "day":  "อาทิตย์",
+                               "topic":  "IELTS Mock — Reading เต็มชุด (3 passages / 40 ข้อ, Claude สร้าง) + Weekly review + ยืนยันธีม index fund + XAU/SPX 3 ปี",
+                               "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\sunday-lesson-2026-11-08.md"
+                           },
+                           {
+                               "label":  "5 พ.ย.",
+                               "day":  "พฤหัส",
+                               "topic":  "IELTS Mock — Listening เต็มชุด (ielts-up Test #9, 40 ข้อ) รอบอาทิตย์แรกของ พ.ย. + Weekly review + ธีมใหม่ index fund vs active fund + XAU/SPX correlation",
+                               "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\sunday-lesson-2026-11-05.md"
+                           },
+                           {
+                               "label":  "6 ก.ย.",
+                               "day":  "อาทิตย์",
+                               "topic":  "IELTS Mock — Listening เต็มชุด (ielts-up Test #8, 40 ข้อ) + Weekly review + ธีมใหม่ opportunity cost of gold + Power BI Get Data",
+                               "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\sunday-lesson-2026-09-06.md"
+                           },
+                           {
+                               "label":  "31 ส.ค.",
+                               "day":  "จันทร์",
+                               "topic":  "IELTS Mock + Review Day (รอบ 30 ส.ค. รันช้า) — Weekly review + ธีมใหม่ central bank gold buying + สถานะ Shared Mock #1",
+                               "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\sunday-lesson-2026-08-31.md"
+                           },
+                           {
+                               "label":  "29 ส.ค.",
+                               "day":  "เสาร์",
+                               "topic":  "🧪 Shared Mock #1 (ร่วมออม) — L+R (ielts-up Test #6) + Writing T1+T2 + Speaking A/B · ทำย้อน 5–6 ก.ย.",
+                               "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\brief-2026-08-29-ielts-mock-01.md"
+                           },
+                           {
+                               "label":  "16 ส.ค.",
+                               "day":  "อาทิตย์",
+                               "topic":  "IELTS Mock — Writing เต็มชุด (Task 1+2, หัวข้อนอกสายธุรกิจ) + SQL SELECT/WHERE/GROUP BY",
+                               "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\sunday-lesson-2026-08-16.md"
+                           },
+                           {
+                               "label":  "10 ส.ค.",
+                               "day":  "อาทิตย์",
+                               "topic":  "English Lesson — SQL: เขียน SELECT/WHERE/GROUP BY เองครั้งแรก (Phase 1 / Week 7)",
+                               "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\sunday-lesson-2026-08-10.md"
+                           },
+                           {
+                               "label":  "9 ส.ค.",
+                               "day":  "อาทิตย์",
+                               "topic":  "English Lesson — SQL Concept: WHERE + Aggregate Functions (Phase 1 / Week 6)",
+                               "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\sunday-lesson-2026-08-09.md"
+                           },
+                           {
+                               "label":  "2 ส.ค.",
+                               "day":  "อาทิตย์",
+                               "topic":  "English Lesson — SQL Concept: Query คืออะไร (Phase 1 / Week 5)",
+                               "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\sunday-lesson-2026-08-02.md"
+                           },
+                           {
+                               "label":  "26 มิ.ย.",
+                               "day":  "ศุกร์",
+                               "topic":  "⭐ BTC Market Cycle + Halving Effect — 4-Year Cycle, Supply Shock, จังหวะ Smart Money (แหล่งที่มาของ Quiz #3)",
+                               "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\brief-26jun-btc-market-cycle.md"
+                           },
+                           {
+                               "label":  "26 ก.ค.",
+                               "day":  "อาทิตย์",
+                               "topic":  "English Lesson — Power Query: Merge Queries รวม 2 ตาราง (Phase 1 / Week 4)",
+                               "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\sunday-lesson-2026-07-26.md"
+                           },
+                           {
+                               "label":  "18 มิ.ย.",
+                               "day":  "พฤหัส",
+                               "topic":  "⭐ กองทุนรวมไทย · Index Fund · DCA — รู้จริงก่อนลงเงินจริง (Deep Dive ฉบับเต็ม 15-20 นาที)",
+                               "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-thai-fund-18jun2026.md"
+                           },
+                           {
+                               "label":  "18 มิ.ย.",
+                               "day":  "พฤหัส",
+                               "topic":  "⭐ กองทุนไทย [DEEP] — Tracking Error, DCA ที่ทำถูก vs ทำผิด, ลำดับซื้อ RMF (Advanced 20-30 นาที)",
+                               "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-thai-fund-deep-18jun2026.md"
+                           },
+                           {
+                               "label":  "22 มิ.ย.",
+                               "day":  "จันทร์",
+                               "topic":  "⭐ Options Greeks ฉบับเต็ม (Delta/Theta/Vega) + Iron Condor/Covered Call/CSP/Wheel เจาะลึก — แหล่งที่มาของ Quiz #5",
+                               "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\morning-brief-options-nondirectional.md"
+                           },
+                           {
+                               "label":  "19 ก.ค.",
+                               "day":  "อาทิตย์",
+                               "topic":  "English Lesson — Power Query เริ่มต้น (Phase 1 / Week 3)",
+                               "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\sunday-lesson-2026-07-19.md"
+                           },
+                           {
+                               "label":  "12 ก.ค.",
+                               "day":  "อาทิตย์",
+                               "topic":  "English Lesson — Pivot Table ปิดท้าย + PivotChart (Phase 1 / Week 2)",
+                               "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\sunday-lesson-2026-07-12.md"
+                           },
+                           {
+                               "label":  "9 ก.ค.",
+                               "day":  "พฤหัส",
+                               "topic":  "Tax Planning Ep.2 — Thai ESG: ปีสุดท้ายของโอกาสลดภาษี 300,000",
+                               "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\learning-brief-09jul2026.md"
+                           },
+                           {
+                               "label":  "5 ก.ค.",
+                               "day":  "อาทิตย์",
+                               "topic":  "English Lesson — Pivot Table ภาค 2: ใช้กับพอร์ตจริง",
+                               "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\sunday-lesson-2026-07-05.md"
+                           },
+                           {
+                               "label":  "1 ก.ค.",
+                               "day":  "พุธ",
+                               "topic":  "Tax Planning Ep.1 — RMF: ลดภาษีที่คนส่วนใหญ่ทำผิดวิธี",
+                               "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\learning-brief-01jul2026.md"
+                           },
+                           {
+                               "label":  "28 มิ.ย.",
+                               "day":  "อาทิตย์",
+                               "topic":  "English Lesson — Excel Pivot Table (Phase 1 / Week 1)",
+                               "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\sunday-lesson-2026-06-28.md"
+                           },
+                           {
+                               "label":  "23 มิ.ย.",
+                               "day":  "อังคาร",
+                               "topic":  "SpaceX IPO — IPO Process + VC Structure + US Tech Valuation",
+                               "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\brief-23jun-spacex-ipo.md"
+                           },
+                           {
+                               "label":  "22 มิ.ย.",
+                               "day":  "จันทร์",
+                               "topic":  "Options Non-Directional System + Quiz",
+                               "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\brief-22jun-options-nondirectional.md"
+                           },
+                           {
+                               "label":  "22 มิ.ย.",
+                               "day":  "จันทร์",
+                               "topic":  "Finance Brief — Fed, BTC, บาท, SET",
+                               "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\brief-22jun-finance-news.md"
+                           },
+                           {
+                               "label":  "19 มิ.ย.",
+                               "day":  "พฤหัส",
+                               "topic":  "RMF + Thai ESG ลดภาษีหลักหมื่น",
+                               "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\brief-19jun-rmf-ssf-tax.md"
+                           },
+                           {
+                               "label":  "18 มิ.ย.",
+                               "day":  "พุธ",
+                               "topic":  "BTC จะแทนเงินได้จริงไหม",
+                               "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\brief-18jun-btc-money.md"
+                           },
+                           {
+                               "label":  "17 มิ.ย.",
+                               "day":  "อังคาร",
+                               "topic":  "ทำไมเทรด Forex แทนซื้อหุ้น",
+                               "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\brief-17jun-forex-vs-stocks.md"
+                           }
+                       ],
+    "contentDrafts":  [
+                          {
+                              "label":  "10 ส.ค.",
+                              "day":  "จันทร์",
+                              "topic":  "โพสต์ 1 — SpaceX IPO",
+                              "type":  "โพสต์",
+                              "cat":  "การเงิน",
+                              "path":  "content/posts/post-spacex-ipo.md"
+                          },
+                          {
+                              "label":  "10 ส.ค.",
+                              "day":  "จันทร์",
+                              "topic":  "โพสต์ 2 — Smart Money สะสม BTC",
+                              "type":  "โพสต์",
+                              "cat":  "การเงิน",
+                              "path":  "content/posts/post-btc-smart-money.md"
+                          },
+                          {
+                              "label":  "10 ส.ค.",
+                              "day":  "จันทร์",
+                              "topic":  "📱 Post — ศุกร์ 20 มิ.ย. 2026",
+                              "type":  "โพสต์",
+                              "cat":  "การเงิน",
+                              "path":  "content/posts/post-20jun-rmf-thaiesg.md"
+                          },
+                          {
+                              "label":  "10 ส.ค.",
+                              "day":  "จันทร์",
+                              "topic":  "📱 Post — พุธ 18 มิ.ย. 2026",
+                              "type":  "โพสต์",
+                              "cat":  "การเงิน",
+                              "path":  "content/posts/post-18jun-btc-money.md"
+                          },
+                          {
+                              "label":  "10 ส.ค.",
+                              "day":  "จันทร์",
+                              "topic":  "📱 Post — จันทร์ 16 มิ.ย. 2026",
+                              "type":  "โพสต์",
+                              "cat":  "การเงิน",
+                              "path":  "content/posts/post-16jun-forex-vs-stocks.md"
+                          },
+                          {
+                              "label":  "12 ก.ค.",
+                              "day":  "อาทิตย์",
+                              "topic":  "ลงทุน S\u0026P500 ได้จากที่ไหนบ้าง และต่างกันยังไง?",
+                              "type":  "Reels",
+                              "cat":  "กองทุน",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\THE-MONEY-NESS\\reels-scripts\\reels-sp500-where-to-buy.md"
+                          },
+                          {
+                              "label":  "10 ก.ค.",
+                              "day":  "ศุกร์",
+                              "topic":  "ความยากในการลงทุน ไม่ได้อยู่ที่การอ่านหนังสือ",
+                              "type":  "Reels",
+                              "cat":  "หุ้น",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\THE-MONEY-NESS\\reels-scripts\\reels-patience-volatility.md"
+                          },
+                          {
+                              "label":  "10 ก.ค.",
+                              "day":  "ศุกร์",
+                              "topic":  "ยุคแห่งเศรษฐกิจความสนใจ (Attention Economy) — เราโดนขายปีละ 2,000 บาท",
+                              "type":  "Reels",
+                              "cat":  "Mindset",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\THE-MONEY-NESS\\reels-scripts\\reels-attention-economy.md"
+                          },
+                          {
+                              "label":  "9 ก.ค.",
+                              "day":  "พฤหัส",
+                              "topic":  "ความยากที่แท้จริงของการลงทุน — ควบคุมอารมณ์ระหว่างรอ",
+                              "type":  "โพสต์",
+                              "cat":  "Mindset",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\THE-MONEY-NESS\\drafts\\post-patience-investing.md"
+                          },
+                          {
+                              "label":  "1 ก.ค.",
+                              "day":  "พุธ",
+                              "topic":  "DCA กองทุน S\u0026P500 — Reels Script",
+                              "type":  "Reels",
+                              "cat":  "กองทุน",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\THE-MONEY-NESS\\reels-scripts\\reels-dca-sp500.md"
+                          },
+                          {
+                              "label":  "1 ก.ค.",
+                              "day":  "พุธ",
+                              "topic":  "DCA มีหลายแบบ คุณรู้แค่แบบเดียวเหรอ?",
+                              "type":  "Reels",
+                              "cat":  "กองทุน",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\THE-MONEY-NESS\\reels-scripts\\reels-dca-3-styles.md"
+                          },
+                          {
+                              "label":  "27 มิ.ย.",
+                              "day":  "เสาร์",
+                              "topic":  "5 วัน 5 เรื่อง — Week Recap",
+                              "type":  "โพสต์",
+                              "cat":  "หุ้น",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\post-week-recap.md"
+                          },
+                          {
+                              "label":  "26 มิ.ย.",
+                              "day":  "ศุกร์",
+                              "topic":  "กฎหมาย Forex ไทย + ข้อกำหนด Finfluencer",
+                              "type":  "โพสต์",
+                              "cat":  "Forex",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\THE-MONEY-NESS\\drafts\\week-23jun\\post-forex-law-26jun2026.md"
+                          },
+                          {
+                              "label":  "24 มิ.ย.",
+                              "day":  "พุธ",
+                              "topic":  "กองทุนน้ำมัน vs ETF — ลงทุนยังไงในช่วงน้ำมันลง",
+                              "type":  "โพสต์",
+                              "cat":  "กองทุน",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\post-oil-fund-24jun.md"
+                          },
+                          {
+                              "label":  "24 มิ.ย.",
+                              "day":  "พุธ",
+                              "topic":  "Fed ลดดอกเบี้ย ≠ หุ้นขึ้นเสมอ",
+                              "type":  "Reels",
+                              "cat":  "หุ้น",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\reel-fed-rate-cut-24jun.md"
+                          },
+                          {
+                              "label":  "23 มิ.ย.",
+                              "day":  "อังคาร",
+                              "topic":  "SpaceX IPO — คุณรู้จักมันแค่ไหน?",
+                              "type":  "โพสต์",
+                              "cat":  "หุ้น",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\post-spacex-ipo-23jun.md"
+                          },
+                          {
+                              "label":  "23 มิ.ย.",
+                              "day":  "อังคาร",
+                              "topic":  "ทำไมคนไทย FOMO Forex แต่กลับขาดทุน",
+                              "type":  "โพสต์",
+                              "cat":  "Forex",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\post-forex-fomo.md"
+                          },
+                          {
+                              "label":  "23 มิ.ย.",
+                              "day":  "อังคาร",
+                              "topic":  "S\u0026P 500 โต 10% ต่อปี — มุมมองของผม",
+                              "type":  "Reels",
+                              "cat":  "หุ้น",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\reel-sp500-10pct-returns.md"
+                          },
+                          {
+                              "label":  "4 ก.ย.",
+                              "day":  "ศุกร์",
+                              "topic":  "หุ้นบางตัว วิ่งเพราะเรื่องเล่า ไม่ใช่งบการเงิน — High Conviction กับ Narrative-Driven Investing",
+                              "type":  "โพสต์",
+                              "cat":  "Mindset",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\post-2026-09-04-high-conviction-narrative-investing.md"
+                          },
+                          {
+                              "label":  "4 ก.ย.",
+                              "day":  "ศุกร์",
+                              "topic":  "All-in คือโง่ที่สุดจริงไหม? — บทเรียนจาก NFT ของผมเอง",
+                              "type":  "Reels",
+                              "cat":  "Mindset",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\THE-MONEY-NESS\\reels-scripts\\reels-all-in-high-conviction.md"
+                          },
+                          {
+                              "label":  "4 ก.ย.",
+                              "day":  "ศุกร์",
+                              "topic":  "หุ้นวิ่งด้วยเรื่องเล่า ก่อนตัวเลขจะตามทัน — Narrative-Driven Investing",
+                              "type":  "Reels",
+                              "cat":  "Mindset",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\THE-MONEY-NESS\\reels-scripts\\reels-narrative-driven-distribution.md"
+                          },
+                          {
+                              "label":  "4 ก.ย.",
+                              "day":  "ศุกร์",
+                              "topic":  "เชื่อถูกก็ยังพังได้ ถ้าไม่รู้จุดออก — บทเรียนจาก Solana",
+                              "type":  "Reels",
+                              "cat":  "Mindset",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\THE-MONEY-NESS\\reels-scripts\\reels-exit-discipline-solana.md"
+                          },
+                          {
+                              "label":  "4 ก.ย.",
+                              "day":  "ศุกร์",
+                              "topic":  "ทำไมนักลงทุนที่รวยที่สุด ถือหุ้นน้อยตัวกว่าที่คิด — Barbell Strategy",
+                              "type":  "Reels",
+                              "cat":  "Mindset",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\THE-MONEY-NESS\\reels-scripts\\reels-barbell-concentrated-portfolio.md"
+                          },
+                          {
+                              "label":  "8 ก.ย.",
+                              "day":  "อังคาร",
+                              "topic":  "การใช้ชีวิตทุกวันนี้ยากขึ้นจริง หรือ แค่ความรู้สึก",
+                              "type":  "โพสต์",
+                              "cat":  "Mindset",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\post-2026-09-08-life-harder-real-or-feeling.md"
+                          },
+                          {
+                              "label":  "19 ก.ย.",
+                              "day":  "เสาร์",
+                              "topic":  "AI ส่งผลต่อตลาดงานยังไง คนตกงานเยอะขึ้นจริงเพราะ AI จริงไหม ทำไมบริษัทยังใช้ AI ทั้งที่เสี่ยงเศรษฐกิจพัง",
+                              "type":  "โพสต์",
+                              "cat":  "Mindset",
+                              "path":  "C:\\Users\\NP\\Desktop\\Claude Workspace\\FINANCE-LEARNING\\market-research\\post-2026-09-19-ai-job-market-impact.md"
+                          }
+                      ]
+}

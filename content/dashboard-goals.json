@@ -1,0 +1,49 @@
+{
+  "updated": "2026-12-10",
+  "ea": {
+    "phase": "Live Dual-Track · 24/7 Mini PC",
+    "pct": 85,
+    "subtitle": "XAU/USD · EXNESS 1 (The5ers Exam) + EXNESS 2 (Cent Grid Dual)",
+    "bar_left": "0%",
+    "bar_right": "100% = Funded Payout",
+    "status_label": "LIVE + SAFE PAUSE",
+    "details": [
+      "ZZ_Master_Elliott_v25.2 — The5ers Exam Speedrun 6/6 PASS (100%, 0 halts, median 15d)",
+      "ZZ_Grid_Elliott_Dual_v1.2 — Buy+Sell 1-chart HUD + Wave/Trigger Overlays",
+      "NP-MINI-PC 24/7 Self-Healing + 2-min Gold Decision Watcher (3,870 / 4,217 / 3,427 / 3,138)"
+    ],
+    "next_focus": "ทำ Blind Replay มี.ค.–เม.ย. 2026 ต่อให้จบ แล้วรอ Trigger ตลาดจริงเข้าโซน"
+  },
+  "portfolio": {
+    "layers": [
+      { "name": "🟢 Safe & Stable", "pct": 50, "cls": "stable" },
+      { "name": "🟡 Growth (US Stocks / ETF / BTC)", "pct": 35, "cls": "growth" },
+      { "name": "🔴 High-risk (Gold EA / Futures)", "pct": 15, "cls": "risk" }
+    ],
+    "note_left": "วินัยเติมพอร์ตสม่ำเสมอ + รักษาสัดส่วน 50/35/15",
+    "note_right": "เป้าใหญ่ระยะ 5 ปี · อิสรภาพทางการเงิน"
+  },
+  "monthly_targets": [
+    { "id": "save", "name": "💰 ออม/เติมพอร์ต", "target": 50000, "unit": "฿", "format_number": true, "auto_source": null },
+    { "id": "posts", "name": "🚀 Content ที่โพสต์ (Auto-Sync)", "target": 12, "unit": "โพสต์", "format_number": false, "auto_source": "os_published_month" },
+    { "id": "ielts_sessions", "name": "🇬🇧 ฝึก IELTS สัปดาห์ละ 5 วัน", "target": 20, "unit": "วัน", "format_number": false, "auto_source": null }
+  ],
+  "milestones": [
+    { "key": "m_minipc_247", "name": "NP-MINI-PC 24/7 Self-Healing + Discord HQ Bot", "tag": "ธ.ค. 2026", "cls": "ym-q4", "default_done": true },
+    { "key": "m_autopost_4", "name": "Social Auto-Post 4/4 (FB / IG / YT / TikTok) + Vox Carousel", "tag": "ธ.ค. 2026", "cls": "ym-q4", "default_done": true },
+    { "key": "m_ea_live2", "name": "EA Live 2 พอร์ต (Dual v1.2 Cent + Master v25.2 Exam)", "tag": "ธ.ค. 2026", "cls": "ym-q4", "default_done": true },
+    { "key": "m_ielts_7", "name": "สอบ IELTS Academic Overall 7.0+ (ทุกพาร์ท ≥ 6.5)", "tag": "ก.พ. 2027", "cls": "ym-q2", "default_done": false },
+    { "key": "m_the5ers", "name": "ผ่าน Prop Firm Challenge (The5ers) รับ Funded Account", "tag": "Q1 2027", "cls": "ym-q3", "default_done": false },
+    { "key": "m_seoul_2027", "name": "ทริป Seoul + Pre-Wedding 2027 (Flight Watcher ≤ 10,000 ฿)", "tag": "ม.ค.–มี.ค. 2027", "cls": "ym-q3", "default_done": false },
+    { "key": "m_tmn_5k", "name": "The Money Ness — เติบโตต่อเนื่องสู่ 5,000 followers", "tag": "ต่อเนื่อง", "cls": "ym-ongoing", "default_done": false }
+  ],
+  "system_tasks": [
+    { "name": "NP-MiniPC-DiscordBot", "schedule": "24/7 · 7 Watchers (MT5 · Gold · BTC · US Stocks · Flights · Auto-Post · Quote Card)", "status": "active" },
+    { "name": "NP-MiniPC-HQ-Dashboard", "schedule": "24/7 · Private Command Center (:4180 · Localhost & Tailscale)", "status": "active" },
+    { "name": "ClaudeWorkspace-PushDashboards", "schedule": "ทุก 30 นาที · Auto-Sync JSON + Push GitHub Pages (Mini PC เท่านั้น)", "status": "active" },
+    { "name": "morning-study-brief", "schedule": "จ–ศ 08:33 · Daily Orientation + IELTS", "status": "active" },
+    { "name": "weekly-finance-news", "schedule": "เสาร์ 09:01 · สรุปข่าว + content angles", "status": "active" },
+    { "name": "weekly-project-report", "schedule": "อาทิตย์ 20:00 · local-first report", "status": "active" },
+    { "name": "daily-content-pipeline", "schedule": "แทนที่ด้วย Content OS + Social Auto-Post Engine แล้ว", "status": "off" }
+  ]
+}

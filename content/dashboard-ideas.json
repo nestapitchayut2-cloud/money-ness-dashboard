@@ -1,0 +1,72 @@
+{
+  "updated": "2026-12-10",
+  "ideaBank": [
+    {
+      "num": "004",
+      "topic": "One Person Business — ธุรกิจคนเดียวทำได้จริงแค่ไหน?",
+      "cat": "Mindset",
+      "tags": [],
+      "status": "todo",
+      "date": "9 ก.ค. 2569",
+      "angles": [
+        "เทรนด์ One Person Business กำลังมา — ทำไมตอนนี้?",
+        "เหมาะกับใคร ไม่เหมาะกับใคร?",
+        "มี Business Model แบบไหนบ้าง?",
+        "มุม Ness: มนุษย์เงินเดือนที่มี side business (เพจ/IB/EA) คือ One Person Business อยู่แล้ว"
+      ],
+      "image": "(ยังไม่กำหนด)",
+      "fit": "The Money Ness — Lifestyle / Side Income (ที่มา: youtube.com/watch?v=0E4qpMb3s3Q)"
+    },
+    {
+      "num": "003",
+      "topic": "Fabrinet — \"TSMC แห่งวงการแสง\" โรงงานใหญ่สุดในโลก อยู่ที่ไทย",
+      "cat": "Tech",
+      "tags": [
+        "หุ้น"
+      ],
+      "status": "todo",
+      "date": "16 มิ.ย. 2569",
+      "angles": [
+        "หุ้น (NYSE: FN) ที่คนไม่ค่อยรู้จักแต่ทำ Supply ให้ Tech โลก",
+        "\"โรงงานที่ใหญ่สุดในโลกอยู่ที่ไทย แต่คนไทยไม่รู้จัก\"",
+        "AI Boom → ความต้องการ Fiber Optic → Fabrinet ได้ประโยชน์",
+        "คนไทยควรรู้จักหุ้นนี้ก่อนใคร"
+      ],
+      "image": "ภาพ Laser/Photonics บน Chip สไตล์ Tech Cinematic",
+      "fit": "The Money Ness — Stock / Tech ในไทย / Hidden Gem"
+    },
+    {
+      "num": "002",
+      "topic": "วอร์เรน บัฟเฟตต์ขาย TSMC 600,000 ล้านบาท",
+      "cat": "หุ้น",
+      "tags": [
+        "Mindset"
+      ],
+      "status": "todo",
+      "date": "16 มิ.ย. 2569",
+      "angles": [
+        "ทำไมบัฟเฟตต์ถึงขายหุ้น TSMC หลังซื้อไม่นาน?",
+        "แม้แต่นักลงทุนอันดับ 1 โลกยังเปลี่ยนใจได้",
+        "\"Cut Loss ไม่ใช่ความพ่ายแพ้ — บัฟเฟตต์ก็ทำ\"",
+        "เชื่อมกับ Risk Management และ Position Sizing"
+      ],
+      "image": "บัฟเฟตต์กอดหมูทำด้วยธนบัตร มี TSMC Chip วางอยู่ด้านหน้า",
+      "fit": "The Money Ness — Stock / นักลงทุนชื่อดัง / Mindset"
+    },
+    {
+      "num": "001",
+      "topic": "Data Center ในอวกาศ ทำได้จริงแค่ไหน?",
+      "cat": "Tech",
+      "tags": [],
+      "status": "todo",
+      "date": "16 มิ.ย. 2569",
+      "angles": [
+        "บริษัทไหนกำลังทำเรื่องนี้อยู่? ลงทุนได้ไหม?",
+        "เชื่อมกับ Tech Stock / Megatrend อวกาศ",
+        "\"อนาคตของ Cloud ไม่ได้อยู่บนโลก\""
+      ],
+      "image": "ดาวเทียมและโลก สไตล์ Cinematic อวกาศ ตัวอักษรบนพื้นดำล่าง",
+      "fit": "The Money Ness — Megatrend / Tech Investment"
+    }
+  ]
+}

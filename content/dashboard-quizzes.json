@@ -1,0 +1,185 @@
+{
+  "updated": "2026-12-10",
+  "quizData": [
+    {
+      "topic": "BTC & Crypto (Halving / On-chain / 50-35-15)",
+      "date": "26 ก.ค. 2569",
+      "score": 5,
+      "total": 5,
+      "passed": true,
+      "weak": "ไม่มีข้อผิด — จุดที่ควรระวังคือยังตอบแบบยกกฎมาตรง 2 จุด: 4-year cycle (รอบหลัง ETF ทำ pattern เพี้ยน) และ Exchange inflow (ตีความทางเดียวว่าเตรียมขาย)",
+      "qa": [
+        {
+          "q": "Halving คืออะไร และตามสถิติรอบก่อนๆ ราคามัก peak ประมาณกี่เดือนหลัง halving?",
+          "answered": "supply ใหม่ลด 50% → demand เท่าเดิม/เพิ่ม → ราคาขึ้นแรงใน 12-18 เดือน → ATH → correction → cycle ใหม่",
+          "explanation": "ถูกต้อง — เสริม: pattern 12-18 เดือนมาจาก sample แค่ 3 รอบ และรอบล่าสุดมี ETF flow เข้ามาเปลี่ยน demand จาก retail-driven เป็น institutional-driven ใช้เป็น context ได้ แต่ใช้เป็นตัวตั้งเวลาขายไม่ได้",
+          "correct": true
+        },
+        {
+          "q": "ถ้าเห็น Exchange inflow เพิ่มขึ้นผิดปกติ มักตีความว่าอะไร?",
+          "answered": "นักลงทุนเตรียมนำเหรียญเข้ากระดานเทรดเพื่อขายทำกำไรหรือตัดขาดทุน → แรงกดดันราคาลงระยะสั้น",
+          "explanation": "ถูกต้อง — เสริม: ต้องเช็คด้วยว่าเข้า spot exchange หรือ derivatives exchange ถ้าเข้า derivatives อาจเป็นการวาง collateral ไม่ใช่จะขาย และ inflow ก้อนใหญ่ก้อนเดียวบางทีเป็นแค่การย้าย custody ไม่ใช่ sentiment",
+          "correct": true
+        },
+        {
+          "q": "MVRV สูงมากบอกอะไรเรา และควรระวังอะไร?",
+          "answered": "ราคาตลาดสูงกว่าต้นทุนเฉลี่ยของคนทั้งตลาดมาก ผู้ถือส่วนใหญ่มีกำไรสะสมสูง = สัญญาณเตือนว่าตลาดอยู่โซนร้อนแรงหรือใกล้จุดสูงสุดของรอบ",
+          "explanation": "ถูกต้อง — เสริม: MVRV ค้างอยู่โซนสูงได้หลายเดือน ไม่ใช่ timing tool ใช้ MVRV Z-score จะอ่านง่ายกว่า และเทียบ threshold ข้ามรอบตรงๆ ไม่ได้เพราะฐานผู้ถือเปลี่ยนไป",
+          "correct": true
+        },
+        {
+          "q": "ทำไม BTC ยังไม่เหมาะเป็น \"เงิน\" ใช้จ่ายรายวัน (อย่างน้อย 2 เหตุผล)?",
+          "answered": "Medium of Exchange — ทำได้แต่ไม่ mainstream Lightning ยังเล็ก / Unit of Account — ยังไม่ใช่ ร้านค้าตั้งราคาเป็น fiat เพราะ BTC ผันผวนเกินไป",
+          "explanation": "ถูกและลึกเกินระดับ quiz — แยก Medium of Exchange กับ Unit of Account ออกจากกันได้เอง เสริมเหตุผลข้อ 3 ที่สำคัญกับคนไทยโดยเฉพาะ: จ่ายด้วย BTC ในไทยนับเป็นการจำหน่ายจ่ายโอน = เกิดภาระภาษีทุกครั้งที่ใช้ซื้อของ ต้นทุนจริงสูงกว่าที่เห็น",
+          "correct": true
+        },
+        {
+          "q": "DCA BTC ระยะยาวควรอยู่เลเยอร์ไหนของพอร์ต 50/35/15 เพราะอะไร?",
+          "answered": "35% Growth — upside สูงระยะยาวจาก 4-year cycle, ใช้ Crisis Dip Playbook ซื้อเพิ่มตอน correction, ถือยาวข้ามรอบ Halving แล้วขายบางส่วนเมื่อ cycle สูงสุด",
+          "explanation": "ถูกต้อง ตรงกับ goal-framework.md เป๊ะ — 35% Growth layer = BTC / US Stocks / Macro เป้าผลตอบแทน 15-25%/ปี",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "topic": "Index Funds / DCA / Tax Optimization",
+      "date": "20 มิ.ย. 2569",
+      "score": 3,
+      "total": 4,
+      "passed": true,
+      "weak": "Sequence of Returns Risk — ตอบว่า D (วิธีแก้) แทนที่จะตอบ B (ผลที่เกิด)",
+      "qa": [
+        {
+          "q": "DCA $100/เดือนใน S&P500 นาน 20 ปี เทียบกับฝากธนาคาร 1.5%/ปี ต่างกันเท่าไหร่?",
+          "answered": "B",
+          "explanation": "S&P500 DCA 20 ปี ≈ $60,000+ vs ฝากธนาคาร ≈ $28,000 — ต่างกันเกือบ 2x เพราะทบต้นที่ return สูงกว่า",
+          "correct": true
+        },
+        {
+          "q": "ซื้อ LTF ปลายปี ลดหย่อนได้ไหม?",
+          "answered": "A (ได้)",
+          "explanation": "SSF/LTF หมดสิทธิ์แล้ว ซื้อ LTF ใหม่ไม่ได้ลดหย่อน ที่ซื้อไว้ก่อนหน้ายังได้สิทธิ์เดิม",
+          "correct": true
+        },
+        {
+          "q": "Sequence of Returns Risk คืออะไร?",
+          "answered": "D (วิธีแก้ปัญหา)",
+          "explanation": "คือความเสี่ยงที่ผลตอบแทนลบมาช่วงต้นของการถอนเงิน ทำให้พอร์ตหมดเร็วกว่าที่คาด — ตอบ B ถูก",
+          "correct": false
+        },
+        {
+          "q": "กองทุนไทยถูกหัก Dividend WHT เท่าไหร่?",
+          "answered": "B (15%)",
+          "explanation": "15% ตาม Tax Treaty — ไม่ใช่ 30% แบบที่เข้าใจกัน",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "topic": "Options Trading (Iron Condor / Wheel / Non-Directional)",
+      "date": "22 มิ.ย. 2026",
+      "score": 3,
+      "total": 4,
+      "passed": true,
+      "weak": "ข้อ 2 — Iron Condor หลัง Earnings: ประเมิน IV Crush ช่วยได้มากเกินจริง ทั้งที่ Delta loss > Vega gain",
+      "qa": [
+        {
+          "q": "SPY = $500, VIX = 28, พรุ่งนี้ Fed Meeting — เพื่อนบอกให้ขาย Iron Condor เลย คุณจะทำอะไร?",
+          "answered": "รอก่อน",
+          "explanation": "VIX = 28 สูงเกิน + Fed พรุ่งนี้ → IV จะพุ่งอีก Iron Condor มี Vega ลบ = ขาดทุนทันที รอหลัง Fed ผ่านแล้วค่อย entry ตอน VIX < 22",
+          "correct": true
+        },
+        {
+          "q": "ขาย AAPL Iron Condor DTE 20 วัน AAPL พุ่งหลัง Earnings + IV Crush — position เป็นยังไง?",
+          "answered": "กำไรเพราะ IV Crush",
+          "explanation": "Delta loss (ราคาทะลุ Short Call) > Vega gain (IV ลด) → ยังขาดทุน ต้อง Roll Call ขึ้นหรือปิด Call spread",
+          "correct": false
+        },
+        {
+          "q": "MSFT Wheel Cost Basis $376 ราคา $365 มีข่าว Antitrust — Wheel ต่อไหม? Strike CC อยู่ที่ไหน?",
+          "answered": "ถูกทั้งคู่",
+          "explanation": "ก) Fundamental เปลี่ยน = พิจารณาตัดขาดทุน net $500 ดีกว่าถือต่อ ข) ถ้า Wheel ต่อ → Strike $368–370 Delta ~0.40",
+          "correct": true
+        },
+        {
+          "q": "เพื่อนมี $15,000 เวลา 15 นาที/วัน ชอบ NVDA แต่กลัว Volatile ต้องการ income ทุกเดือน ไม่เคยทำ Options",
+          "answered": "CSP บน SPY/QQQ",
+          "explanation": "CSP บน SPY/QQQ ดีกว่า NVDA เพราะ Beta ต่ำกว่า ได้ ~$150–200/เดือน ไม่แนะนำ Iron Condor (ซับซ้อนเกิน)",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "topic": "Options (Greeks + กลยุทธ์พื้นฐาน)",
+      "date": "22 ก.ค. 2569",
+      "score": 4,
+      "total": 5,
+      "passed": true,
+      "weak": "Covered Call — บอกว่าเหมาะกับตลาดขาขึ้น (ที่จริง sideways/mildly bullish เหมาะกว่า) และอธิบายความเสี่ยงหลักไม่ตรงจุด",
+      "qa": [
+        {
+          "q": "Delta 0.30 ของ call option บอกอะไรเรา 2 อย่าง?",
+          "answered": "Price sensitivity (หุ้น±1 บาท → Call ขยับ ~0.30) + โอกาส ITM ตอนหมดอายุ ~30%",
+          "explanation": "ถูกทั้งสองข้อ — Delta คือทั้ง price sensitivity และตัวประมาณ probability of expiring ITM",
+          "correct": true
+        },
+        {
+          "q": "Theta เข้าข้างคนซื้อหรือคนขาย option? เพราะอะไร?",
+          "answered": "เข้าข้างคนขาย เพราะ Theta กัดกินมูลค่า option ทุกวัน",
+          "explanation": "ถูกต้อง — time decay ทำให้มูลค่า option ลดลงเรื่อยๆ เป็นประโยชน์กับฝั่งขาย",
+          "correct": true
+        },
+        {
+          "q": "Covered Call เหมาะกับตลาดแบบไหน และความเสี่ยงหลักคืออะไร?",
+          "answered": "เหมาะตลาดขาขึ้น เพื่อเอา cash flow จากพรีเมี่ยม ความเสี่ยงคือต้องซื้อของแพงกว่าตลาด",
+          "explanation": "เฉลย: เหมาะกับ Sideways/ขึ้นช้าๆ (Neutral-to-mildly-bullish) มากกว่า — ถ้าหุ้นพุ่งแรงจริง กำไรโดน cap ที่ strike (เสียโอกาส) ความเสี่ยงหลักคือยังถือความเสี่ยงขาลงของหุ้นเต็มๆ แค่มี premium ช่วยลดทุนนิดหน่อย",
+          "correct": false
+        },
+        {
+          "q": "Protective Put ต่างจากการตั้ง stop loss ตรงไหน?",
+          "answered": "Protective Put เสียเงินซื้อสิทธิ์ล่วงหน้าแต่ถือหุ้นต่อได้ / Stop Loss ไม่มีค่าใช้จ่ายแต่สั่งขายทิ้งอัตโนมัติ",
+          "explanation": "ถูกต้อง — เสริม: Protective Put การันตีราคาขายแน่นอนแม้ราคา gap ข้ามคืน ส่วน Stop Loss อาจโดน slippage ตอนตลาดวิ่งเร็ว",
+          "correct": true
+        },
+        {
+          "q": "ก่อนข่าวใหญ่ IV มักพุ่ง — ถ้าซื้อ option ตอนนั้น เสี่ยงเจออะไรหลังข่าวออก?",
+          "answered": "IV Crush — ราคา option ร่วงแรงแม้ทายทิศทางถูก",
+          "explanation": "ถูกต้อง — นี่คือ IV Crush",
+          "correct": true
+        }
+      ]
+    }
+  ],
+  "pendingQuizzes": [
+    {
+      "id": "tax",
+      "title": "Quiz #1 — Tax Planning (RMF + Thai ESG)",
+      "ready": true,
+      "note": "เรียน Ep.1–2 ครบแล้ว พร้อมตอบเลย",
+      "questions": [
+        "Thai ESG กับ RMF ใช้วงเงินลดหย่อนร่วมกันหรือแยกกัน? เพดานแต่ละกลุ่มเท่าไหร่?",
+        "ซื้อ Thai ESG วันที่ 15 พ.ย. 2569 จะขายได้โดยไม่ผิดเงื่อนไขเร็วสุดเมื่อไหร่?",
+        "ฐานภาษี 20% ซื้อ Thai ESG 150,000 บาท ได้ภาษีคืนกี่บาท คิดเป็นผลตอบแทนทันทีกี่ %?",
+        "ทำไมปี 2569 ถึงสำคัญเป็นพิเศษกับ Ness เรื่อง Thai ESG (2 เหตุผล)?",
+        "ขาย Thai ESG ก่อนครบ 5 ปี จะเกิดอะไรขึ้นบ้าง?"
+      ]
+    },
+    {
+      "id": "mf",
+      "title": "Quiz #6 — Mutual Funds (กองทุนรวมไทย)",
+      "ready": true,
+      "note": "🔓 ปลดล็อกแล้ว — อ่านบทเรียน \"กองทุนรวมไทย 18 มิ.ย.\" + ฉบับ DEEP ในแท็บบทเรียนก่อน",
+      "questions": [
+        "TER คืออะไร และทำไมค่าธรรมเนียมต่างกัน 1%/ปี ถึงสำคัญมากในระยะ 20 ปี?",
+        "Tracking Error ต่างจากค่าธรรมเนียมยังไง — ทำไมกองทุน S&P500 ไทยถึงได้ผลตอบแทนต่ำกว่า S&P500 มากกว่าค่าธรรมเนียมที่ระบุ?",
+        "Active Fund vs Index Fund — สถิติระยะยาวบอกอะไร และควรเลือกแบบไหนสำหรับ 50% Stable layer?",
+        "DCA ที่ทำ \"ถูกต้อง\" ต่างจากที่คนทั่วไปทำยังไง?",
+        "ก่อนซื้อกองทุนไทยสักกอง ต้องเช็คอะไรบ้างอย่างน้อย 3 อย่าง?"
+      ]
+    }
+  ],
+  "skippedIds": [
+    "tax",
+    "mf"
+  ]
+}
