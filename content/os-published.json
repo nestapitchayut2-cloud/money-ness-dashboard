@@ -1,6 +1,29 @@
 {
-  "updated": "2026-12-10 12:47",
+  "updated": "2026-12-10 12:55",
   "posts": [
+    {
+      "id": "w5-carousel",
+      "title": "🔧 คู่มือการเงินมนุษย์เงินเดือน — บทที่ 6: ลดหย่อนภาษีก่อนสิ้นปี · Carousel 7 สไลด์",
+      "kind": "carousel",
+      "published_at": "2026-12-10 12:55",
+      "date": "2026-12-10",
+      "platforms": {
+        "fb": {
+          "platform": "fb",
+          "post_id": "100488735895510_1154899690464744",
+          "slides": 7,
+          "url": "https://www.facebook.com/100488735895510_1154899690464744"
+        },
+        "ig": {
+          "platform": "ig",
+          "post_id": "17962601859268465",
+          "slides": 7,
+          "url": "https://www.instagram.com/p/Dgwc3VyCaLm/"
+        }
+      },
+      "stats": {},
+      "notes": ""
+    },
     {
       "id": "quote-w7-11",
       "title": "💬 การ์ดคำคม #11 — การเปรียบเทียบกับคนอื่น (ใหม่ ยังไม่เคยโพสต์)",

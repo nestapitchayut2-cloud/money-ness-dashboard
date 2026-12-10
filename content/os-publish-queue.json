@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10 12:47",
+  "updated": "2026-12-10 12:55",
   "platforms": {
     "fb": {
       "name": "Facebook Page",
@@ -139,25 +139,45 @@
         "ig",
         "tt"
       ],
-      "status": "ready",
-      "approved": false,
+      "status": "published",
+      "approved": true,
       "scheduled_at": "",
       "created_at": "2026-12-10 01:08",
-      "updated_at": "2026-12-10 01:08",
-      "published_at": "",
+      "updated_at": "2026-12-10 12:55",
+      "published_at": "2026-12-10 12:55",
       "slide_count": 7,
       "previews": [
+        "media-outbox/w5-carousel/slide-01-ig.jpg",
         "media-outbox/w5-carousel/slide-01.png",
+        "media-outbox/w5-carousel/slide-02-ig.jpg",
         "media-outbox/w5-carousel/slide-02.png",
+        "media-outbox/w5-carousel/slide-03-ig.jpg",
         "media-outbox/w5-carousel/slide-03.png",
+        "media-outbox/w5-carousel/slide-04-ig.jpg",
         "media-outbox/w5-carousel/slide-04.png",
+        "media-outbox/w5-carousel/slide-05-ig.jpg",
         "media-outbox/w5-carousel/slide-05.png",
+        "media-outbox/w5-carousel/slide-06-ig.jpg",
         "media-outbox/w5-carousel/slide-06.png",
+        "media-outbox/w5-carousel/slide-07-ig.jpg",
         "media-outbox/w5-carousel/slide-07.png"
       ],
       "caption_fb": "หลายคนคิดว่าเงินคืนภาษีคือโบนัสจากรัฐ จริงๆ มันคือเงินของเราเองที่จ่ายเกินไปทั้งปี\nบทที่ 6 ของคู่มือการเงินมนุษย์เงินเดือน — ลองคำนวณก่อนว่าซื้อ Thai ESG 30,000 ประหยัดได้จริงเท่าไหร่ (สปอยล์: เงินเดือน 30,000 ได้คืนราว 1,500 ไม่ใช่ 30,000)\nคำนวณก่อน ค่อยซื้อ ไม่ต้องรีบเพราะกลัวเสียสิทธิ์ 👉 เลื่อนดูครบ 7 สไลด์ แล้วเซฟไว้ใช้ตอนยื่นภาษีเดือน ม.ค.\n\n#TheMoneyNess #คู่มือการเงินมนุษย์เงินเดือน #ลดหย่อนภาษี #ภาษี2569 #ThaiESG #RMF #วางแผนภาษี #มนุษย์เงินเดือน #การเงิน #ลงทุน #ยื่นภาษี",
       "caption_ig": "ลดหย่อน 30,000\n≠ ได้เงินคืน 30,000 😅\n\nได้คืนจริง = ยอดลดหย่อน × ขั้นภาษีของเรา\nเงินเดือน 30k → คืน ~1,500\nเงินเดือน 60k → คืน ~4,500\n\nคำนวณก่อน ค่อยซื้อ 🧮\nเซฟไว้เปิดตอนยื่นภาษี ม.ค. 📌\n\n#TheMoneyNess #คู่มือการเงินมนุษย์เงินเดือน #ลดหย่อนภาษี #ภาษี2569 #ThaiESG #RMF #วางแผนภาษี #มนุษย์เงินเดือน #การเงิน #ลงทุน #ยื่นภาษี",
-      "results": {}
+      "results": {
+        "fb": {
+          "platform": "fb",
+          "post_id": "100488735895510_1154899690464744",
+          "slides": 7,
+          "url": "https://www.facebook.com/100488735895510_1154899690464744"
+        },
+        "ig": {
+          "platform": "ig",
+          "post_id": "17962601859268465",
+          "slides": 7,
+          "url": "https://www.instagram.com/p/Dgwc3VyCaLm/"
+        }
+      }
     }
   ]
 }
