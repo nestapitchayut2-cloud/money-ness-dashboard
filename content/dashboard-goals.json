@@ -38,12 +38,14 @@
     { "key": "m_tmn_5k", "name": "The Money Ness — เติบโตต่อเนื่องสู่ 5,000 followers", "tag": "ต่อเนื่อง", "cls": "ym-ongoing", "default_done": false }
   ],
   "system_tasks": [
-    { "name": "NP-MiniPC-DiscordBot", "schedule": "24/7 · 7 Watchers (MT5 · Gold · BTC · US Stocks · Flights · Auto-Post · Quote Card)", "status": "active" },
+    { "name": "NP-MiniPC-DiscordBot", "schedule": "24/7 · 7 Watchers + !habit 2-Way Sync + !hq + Auto-Post", "status": "active" },
     { "name": "NP-MiniPC-HQ-Dashboard", "schedule": "24/7 · Private Command Center (:4180 · Localhost & Tailscale)", "status": "active" },
-    { "name": "ClaudeWorkspace-PushDashboards", "schedule": "ทุก 30 นาที · Auto-Sync JSON + Push GitHub Pages (Mini PC เท่านั้น)", "status": "active" },
-    { "name": "morning-study-brief", "schedule": "จ–ศ 08:33 · Daily Orientation + IELTS", "status": "active" },
-    { "name": "weekly-finance-news", "schedule": "เสาร์ 09:01 · สรุปข่าว + content angles", "status": "active" },
-    { "name": "weekly-project-report", "schedule": "อาทิตย์ 20:00 · local-first report", "status": "active" },
+    { "name": "ClaudeWorkspace-PushDashboards", "schedule": "ทุก 30 นาที · Auto-Sync JSON + Push GitHub Pages (Mini PC)", "status": "active" },
+    { "name": "NP-Agy-MorningBrief", "schedule": "จ–ศ 08:33 · Antigravity Runner → IELTS + Discord", "status": "active" },
+    { "name": "NP-Agy-ContentKickoff", "schedule": "จันทร์ 07:30 · Antigravity Runner → W1–W4 Scripts + Content OS", "status": "active" },
+    { "name": "NP-Agy-WeeklyFinanceNews", "schedule": "เสาร์ 09:00 · Antigravity Runner → os-inbox.json + Discord", "status": "active" },
+    { "name": "NP-Agy-SundayIELTS", "schedule": "อาทิตย์ 10:00 · Antigravity Runner → IELTS Mock + Theme", "status": "active" },
+    { "name": "NP-Agy-WeeklyReport", "schedule": "อาทิตย์ 20:00 · Antigravity Runner → Weekly Report", "status": "active" },
     { "name": "daily-content-pipeline", "schedule": "แทนที่ด้วย Content OS + Social Auto-Post Engine แล้ว", "status": "off" }
   ]
 }

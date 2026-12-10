@@ -387,10 +387,13 @@
 
   <section class="view" data-v="autopost">
     <div class="panel">
-      <div class="panel-h">🔌 สถานะการเชื่อมต่อ 4 แพลตฟอร์ม (NP-Mini-PC 24/7)</div>
+      <div class="panel-h">🔌 สถานะการเชื่อมต่อ 4 แพลตฟอร์ม (NP-Mini-PC 24/7) <span id="apHqBadge" class="pill st" style="margin-left:8px">⚪ Local / GitHub</span></div>
       <div class="ap-grid" id="apPlats"></div>
-      <div style="font-size:11.5px;color:var(--muted)">
-        สั่งโพสต์หรือตั้งเวลาจากมือถือได้ทันทีใน Discord <code>#ideas-content</code> (เช่น <code>!post w5-carousel</code> · <code>!schedule w5-carousel 2026-12-11 19:00</code>) · ตั้งค่า OAuth ที่ <code>Tools/social-publisher/auth_wizard.py</code>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:6px">
+        <button class="btn sm primary" id="apBtnRenderW5" type="button">🎨 Render W5 Carousel</button>
+        <button class="btn sm primary" id="apBtnRenderW7" type="button">🎨 Render W7 Carousel</button>
+        <button class="btn sm" id="apBtnRefresh" type="button">🔄 รีเฟรชคิว</button>
+        <span style="font-size:11.5px;color:var(--muted)">สั่งจากมือถือได้ตลอดผ่าน Discord <code>#auto-post</code> (<code>!post</code>, <code>!render W7</code>) หรือกดตรงนี้เมื่อเชื่อม Mini PC HQ</span>
       </div>
     </div>
     <div class="panel">
@@ -1293,7 +1296,53 @@ var FRESH_START="2026-11-18";
     r.readAsText(f);e.target.value="";
   };
 
+  function hqBase(){
+    try{
+      var u=(localStorage.getItem("mnd_hq_url")||"").trim().replace(/\/+$/,"");
+      if(!u&&(location.hostname==="localhost"||location.hostname==="127.0.0.1"))return "http://localhost:4180";
+      return u;
+    }catch(e){return "";}
+  }
+  function hqHeaders(){
+    var h={"Content-Type":"application/json"};
+    try{var t=(localStorage.getItem("mnd_hq_token")||"").trim();if(t)h["X-HQ-Token"]=t;}catch(e){}
+    return h;
+  }
+  var hqOnline=false;
+  function probeHq(){
+    var u=hqBase(), badge=document.getElementById("apHqBadge");
+    if(!u){hqOnline=false;if(badge){badge.textContent="⚪ GitHub Mode (Copy Discord)";badge.className="pill st";}return;}
+    fetch(u+"/api/health",{headers:hqHeaders()}).then(function(r){return r.ok?r.json():null;}).then(function(d){
+      hqOnline=!!(d&&d.ok);
+      if(badge){
+        badge.textContent=hqOnline?"🟢 Mini PC HQ Connected (1-Click Live)":"⚪ HQ Offline";
+        badge.className="pill st"+(hqOnline?" published":"");
+      }
+      if(view==="autopost")renderAutoPost();
+    }).catch(function(){
+      hqOnline=false;
+      if(badge){badge.textContent="⚪ HQ Offline (Copy Discord)";badge.className="pill st";}
+    });
+  }
+  function hqAction(endpoint,payload,btn,doneLabel){
+    var u=hqBase();
+    if(!u||!hqOnline){alert("ยังไม่ได้เชื่อม Mini PC Private HQ — เปิดแท็บ คู่มือ & ระบบ ในหน้าหลักเพื่อใส่ URL ก่อน หรือก๊อปคำสั่งวางใน Discord");return Promise.reject();}
+    var orig=btn?btn.textContent:"";
+    if(btn){btn.disabled=true;btn.textContent="⏳ กำลังทำงาน…";}
+    return fetch(u+endpoint,{method:"POST",headers:hqHeaders(),body:JSON.stringify(payload||{})})
+      .then(function(r){return r.json().then(function(d){if(!r.ok||d.error)throw new Error(d.error||("HTTP "+r.status));return d;});})
+      .then(function(d){
+        if(btn){btn.textContent=doneLabel||"✅ เสร็จแล้ว";setTimeout(function(){btn.disabled=false;btn.textContent=orig;},1800);}
+        loadPublishQueue();
+        return d;
+      }).catch(function(err){
+        if(btn){btn.disabled=false;btn.textContent=orig;}
+        alert("ไม่สำเร็จ: "+err.message);
+      });
+  }
+
   function loadPublishQueue(){
+    probeHq();
     try{
       fetch("content/os-publish-queue.json?"+Date.now()).then(function(r){return r.ok?r.json():null;}).then(function(d){
         if(d){pubQueueData=d;if(view==="autopost")renderAutoPost();}
@@ -1303,6 +1352,10 @@ var FRESH_START="2026-11-18";
       }).catch(function(){});
     }catch(e){}
   }
+  var rW5=document.getElementById("apBtnRenderW5"), rW7=document.getElementById("apBtnRenderW7"), rRef=document.getElementById("apBtnRefresh");
+  if(rW5)rW5.onclick=function(){hqAction("/api/social/render",{target:"W5"},rW5,"✅ Rendered W5");};
+  if(rW7)rW7.onclick=function(){hqAction("/api/social/render",{target:"W7"},rW7,"✅ Rendered W7");};
+  if(rRef)rRef.onclick=function(){loadPublishQueue();};
 
   function copyTxt(txt,btn){
     if(navigator.clipboard&&navigator.clipboard.writeText){
@@ -1357,13 +1410,25 @@ var FRESH_START="2026-11-18";
             '<b>📘 Facebook:</b><div class="ap-cap">'+esc(j.caption_fb)+'</div>'+
             '<b style="display:block;margin-top:8px">📷 Instagram:</b><div class="ap-cap">'+esc(j.caption_ig||"")+'</div></div></details>':'')+
           '<div class="ap-ops">'+
-            '<button class="btn sm primary ap-cmd" data-cmd="!post '+esc(j.id)+'">📋 ก๊อปคำสั่ง !post</button>'+
-            '<button class="btn sm ap-cmd" data-cmd="!schedule '+esc(j.id)+' '+today()+' 19:00">⏰ ก๊อปคำสั่งตั้งเวลา</button>'+
+            (hqOnline&&j.status!=="published"?'<button class="btn sm primary ap-livepost" data-id="'+esc(j.id)+'">🚀 โพสต์เลย (Live)</button>':'')+
+            (hqOnline?'<button class="btn sm ap-dryrun" data-id="'+esc(j.id)+'">🧪 Dry-Run</button>':'')+
+            (hqOnline&&j.status!=="published"?'<button class="btn sm ap-sched19" data-id="'+esc(j.id)+'">⏰ ตั้ง 19:00 วันนี้</button>':'')+
+            '<button class="btn sm '+(hqOnline?'':'primary ')+'ap-cmd" data-cmd="!post '+esc(j.id)+'">📋 ก๊อปคำสั่ง !post</button>'+
+            '<button class="btn sm ap-cmd" data-cmd="!schedule '+esc(j.id)+' '+today()+' 19:00">⏰ ก๊อปตั้งเวลา</button>'+
             (j.caption_fb?'<button class="btn sm ap-capbtn" data-idx="'+idx+'" data-k="caption_fb">📘 ก๊อปแคปชั่น FB</button>':'')+
             (j.caption_ig?'<button class="btn sm ap-capbtn" data-idx="'+idx+'" data-k="caption_ig">📷 ก๊อปแคปชั่น IG</button>':'')+
             links+
           '</div></div>';
       }).join("");
+      qEl.querySelectorAll(".ap-livepost").forEach(function(b){
+        b.onclick=function(){if(confirm("ยืนยันโพสต์จริง "+b.dataset.id+" ทุกแพลตฟอร์มที่ตั้งไว้?"))hqAction("/api/social/post",{job_id:b.dataset.id,dry_run:false},b,"✅ โพสต์แล้ว");};
+      });
+      qEl.querySelectorAll(".ap-dryrun").forEach(function(b){
+        b.onclick=function(){hqAction("/api/social/post",{job_id:b.dataset.id,dry_run:true},b,"✅ Dry-Run OK");};
+      });
+      qEl.querySelectorAll(".ap-sched19").forEach(function(b){
+        b.onclick=function(){hqAction("/api/social/schedule",{job_id:b.dataset.id,when:today()+" 19:00"},b,"⏰ ตั้งเวลาแล้ว");};
+      });
       qEl.querySelectorAll(".ap-cmd").forEach(function(b){
         b.onclick=function(){copyTxt(b.dataset.cmd,b);};
       });
