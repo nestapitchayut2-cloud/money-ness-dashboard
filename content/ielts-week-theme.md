@@ -24,7 +24,7 @@
 | อังคาร (Listening) | Listening **S1** ตามรอบ (S4 ทำแล้ว 1 ธ.ค. = ครบรอบที่ 2) — form completion เข้ากับธีมแบบฟอร์มเคลม/สมัครประกัน + warm-up คลิปใหม่เรื่องประกัน/ความเสี่ยง — **หมุนสำเนียงไป American หรือ Australian** (3 สัปดาห์หลังใช้ British) |
 | พุธ (Writing T1) | **Line graph** (รอบหมุนถึงคิว): เบี้ยประกันรับ vs เคลมที่จ่าย (และ/หรือ float สะสม) ของบริษัทประกันสมมติ 2015–2025 — ตัวเลขสมมติ ต้องบอกในโจทย์ · ต้อง ≥150 คำ + overview "Overall, ..." (ออกโจทย์แล้ว 9 ธ.ค. — การ์ด `i1209` · บริษัทสมมติ Harbourline) |
 | พฤหัส (Speaking) | Cue card: Describe something you did to protect yourself or your family against a risk + P3: ทำไมคนจำนวนมากไม่ซื้อประกัน / รัฐควรบังคับประกันสุขภาพไหม / ประกันทำให้คนประมาทขึ้นไหม (moral hazard) (ออกโจทย์แล้ว 10 ธ.ค. — การ์ด `i1210`) |
-| ศุกร์ (Writing T2) | **Advantages/Disadvantages** (รอบหมุนถึงคิว): In some countries, people are required by law to buy certain types of insurance, such as health or car insurance. Do the advantages of this outweigh the disadvantages? |
+| ศุกร์ (Writing T2) | **Advantages/Disadvantages** (รอบหมุนถึงคิว): In some countries, people are required by law to buy certain types of insurance, such as health or car insurance. Do the advantages of this outweigh the disadvantages? (ออกโจทย์แล้ว 11 ธ.ค. — การ์ด `i1211`) |
 
 **Vocab เป้าหมายของสัปดาห์:** premium · claim · underwriting · float · combined ratio · risk pooling · payout
 
@@ -40,7 +40,7 @@
   https://www.fool.com/investing/2026/06/13/how-insurance-companies-turn-their-premiums-into-b
   ข้อมูลในบทความ: float = เงินที่เก็บไว้จ่ายเคลม · Progressive investment income Q1 2026 = $917m (annualised ~$3.7B vs ~$3.58B ปี 2025) · Markel + Brookfield เลียนแบบโมเดล Berkshire · **ไม่มี combined ratio และไม่มีตัวเลข float ของ Berkshire** — ถ้าวันพุธต้องใช้ ต้องหาจากแหล่งจริงเพิ่ม
 
-**Backlog:** งานค้างตรวจ 54 การ์ด (10 ธ.ค.: รวม i1210 · 9 ธ.ค.: รวม i1209 · อังคาร 8 ธ.ค. ไม่มี brief → Listening S1 ยังไม่ได้ออก) · Shared Mock #3 ยังไม่ยืนยันว่าทำแล้ว
+**Backlog:** งานค้างตรวจ 55 การ์ด (11 ธ.ค.: รวม i1211 · สัปดาห์นี้ออกโจทย์ 4/5 · 10 ธ.ค.: รวม i1210 · 9 ธ.ค.: รวม i1209 · อังคาร 8 ธ.ค. ไม่มี brief → Listening S1 ยังไม่ได้ออก) · Shared Mock #3 ยังไม่ยืนยันว่าทำแล้ว
 
 ---
 

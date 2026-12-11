@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10 14:00",
+  "updated": "2026-12-11 08:47",
   "platforms": {
     "fb": {
       "name": "Facebook Page",
@@ -28,6 +28,30 @@
     }
   },
   "jobs": [
+    {
+      "id": "quote-card_15_wisdom-1211",
+      "title": "การ์ดคำคมวันนี้ (2026-12-11) — card_15_wisdom",
+      "kind": "quote",
+      "media_kind": "image",
+      "platforms": [
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "status": "ready",
+      "approved": false,
+      "scheduled_at": "",
+      "created_at": "2026-12-11 08:47",
+      "updated_at": "2026-12-11 08:47",
+      "published_at": "",
+      "slide_count": 1,
+      "previews": [
+        "media-outbox/quote-card_15_wisdom-1211/card_15_wisdom.png"
+      ],
+      "caption_fb": "การ์ดคำคมวันนี้ (2026-12-11) — card_15_wisdom\n\n#TheMoneyNess #การเงิน #ข้อคิด #มนุษย์เงินเดือน",
+      "caption_ig": "การ์ดคำคมวันนี้ (2026-12-11) — card_15_wisdom\n\n#TheMoneyNess #การเงิน #ข้อคิด #มนุษย์เงินเดือน",
+      "results": {}
+    },
     {
       "id": "en-gold-vs-btc",
       "title": "🇬🇧 Gold Went Up. Bitcoin Crashed. Is \"Digital Gold\" Actually Gold? · English Carousel (7 Slides)",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "ieltsInfo": {
     "goal": "IELTS Academic · เป้า Overall 7.0+ (ไม่มีพาร์ทต่ำกว่า 6.5) · สอบ ~ก.พ. 2027",
     "theme": "Insurance float — ทำไมบริษัทประกันได้เงินก่อนจ่ายทีหลัง (7–11 ธ.ค.)"
@@ -27,6 +27,28 @@
     }
   ],
   "ieltsTasks": [
+    {
+      "id": "i1211",
+      "date": "11 ธ.ค.",
+      "day": "ศุกร์",
+      "part": "Writing Task 2",
+      "title": "Adv/Disadv essay (outweigh) — compulsory insurance (health/car) required by law (250+ คำ / 40 นาที) + Vocab review 5 ข้อ",
+      "brief": "morning-brief-11dec2026.md",
+      "url": "",
+      "warmup": {
+        "mode": "ถอดเทป 1 นาทีแรก (ปิด transcript)",
+        "clip": "What is insurance? — Marketplace, Million Bazillion S4 E2 (Ryan Perez & Bridget Bodnar · American) · ใช้แค่ 0:00–1:00 วันนี้",
+        "url": "https://www.marketplace.org/episode/2023/02/14/what-is-insurance",
+        "steps": [
+          "ปิด transcript แล้วฟัง 0:00–1:00 — ฟังซ้ำกี่รอบก็ได้",
+          "เขียนตามให้ครบทุกคำเท่าที่ทำได้ (เดาสะกดไว้ก่อน)",
+          "เปิด transcript ในหน้า (กด Read Episode Transcript) เทียบทีละบรรทัด มาร์กคำที่พลาด",
+          "จด 3 คำที่พลาดบ่อยสุดลง vocab-list.md แล้วลองใช้ในเรียงความวันนี้"
+        ]
+      },
+      "questions": "**Writing Task 2 — เรียงความ 250+ คำ / จับเวลา 40 นาที**\n\n**ประเภท: Advantages/Disadvantages (outweigh)**\n\nIn some countries, people are required by law to buy certain types of insurance, such as health insurance or car insurance.\n\n**Do the advantages of this outweigh the disadvantages?**\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.\n\n⚠️ โจทย์แบบ outweigh = ถามความเห็น ต้องบอกจุดยืน (ข้อดีมากกว่า / ข้อเสียมากกว่า) ตั้งแต่บทนำ และบทสรุปต้องตรงกัน · เขียนเรื่อง \"การบังคับโดยกฎหมาย\" ไม่ใช่ประกันทั่วไป\n\n**Checklist — โครง 4 ย่อหน้า**\n\n1. Introduction — paraphrase โจทย์ + บอกจุดยืนชัดๆ\n2. Body 1 — ฝั่งที่น้อยกว่า: ข้อเสีย 2 ข้อ + ตัวอย่าง (ภาระค่าเบี้ยคนรายได้น้อย / เสรีภาพในการเลือก / บริษัทประกันขึ้นเบี้ยได้ง่าย)\n3. Body 2 — ฝั่งที่มากกว่า: ข้อดี 2 ข้อ + ตัวอย่าง + อธิบายว่าทำไมหนักกว่า (risk pooling / ผู้ประสบอุบัติเหตุได้ชดเชย / รัฐไม่ต้องแบกค่ารักษาคนเดียว)\n4. Conclusion — ย้ำจุดยืนด้วยคำใหม่ + เงื่อนไขที่ทำให้ระบบดีขึ้น\n\n💡 ประโยคเปิดตัวอย่าง: In a number of countries, the law obliges citizens to hold certain kinds of insurance, most commonly for their health and their vehicles. / Although this policy places a financial burden on some households, I believe its benefits clearly outweigh its drawbacks.\n\n💡 วลี: Admittedly, … · A further drawback is … · Nevertheless, … · The most significant benefit is that … · On balance, …\n\n🔁 จุดพลาดเดิม: 3 นาทีท้าย = นับคำ + proofread สะกด (insurance, compulsory, premium, government, accident, responsibility, disadvantage, individual) · บทสรุปต้อง paraphrase ใหม่ ห้ามพูดซ้ำ\n\n**Questions — Vocab Review (เติมคำ: surge · plateau · retention rate · retained · predatory)**\n\n1. After the government made car insurance compulsory, the number of insured drivers began to ______, rising by almost 40% in two years.\n2. Health insurance premiums rose quickly for a decade but have recently reached a ______ at around 8% of household income.\n3. Insurers with a high customer ______ do not need to spend as much on advertising to win new clients.\n4. Most of the premiums are ______ by the insurer as float and invested until claims have to be paid.\n5. Consumer groups warned that some lenders were using ______ tactics to sell expensive insurance to borrowers who did not need it.\n\n📤 ส่ง: เรียงความเต็ม + เวลาที่ใช้ + จำนวนคำ + คำตอบ vocab 5 ข้อ (+ ถอดเทป warm-up 1 นาที ถ้าทำ)",
+      "answerKey": "Vocab Review: 1. surge · 2. plateau · 3. retention rate · 4. retained · 5. predatory\n\nModel essay (~300 คำ) และเหตุผลทีละข้ออยู่ท้ายไฟล์ morning-brief-11dec2026.md — เรียงความไม่มีคำตอบตายตัว Claude จะให้ band 4 เกณฑ์ (TR/CC/LR/GRA) เมื่อส่งมา"
+    },
     {
       "id": "i1210",
       "date": "10 ธ.ค.",
