@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-12 20:12",
+  "updated": "2026-12-12 20:17",
   "posts": [
     {
       "id": "en-gold-vs-btc",
       "title": "🇬🇧 Gold Went Up. Bitcoin Crashed. Is \"Digital Gold\" Actually Gold? · Bilingual English Journal Carousel (7 Slides)",
       "kind": "carousel",
-      "published_at": "2026-12-12 19:33",
+      "published_at": "2026-12-12 20:17",
       "date": "2026-12-12",
       "platforms": {
         "fb": {
@@ -19,6 +19,14 @@
           "post_id": "18111696362528826",
           "slides": 7,
           "url": "https://www.instagram.com/p/Dg2T_lIgSQd/"
+        },
+        "tt": {
+          "platform": "tt",
+          "post_id": "p_inbox_url~v2.7718405780063488020",
+          "mode": "photo_inbox",
+          "slides": 7,
+          "status": "SEND_TO_USER_INBOX",
+          "url": "เปิดแอป TikTok หลัก → Inbox (กล่องข้อความ) → System notifications เพื่อเลือกเพลงแล้วโพสต์!"
         }
       },
       "stats": {},

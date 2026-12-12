@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12 20:12",
+  "updated": "2026-12-12 20:17",
   "platforms": {
     "fb": {
       "name": "Facebook Page",
@@ -38,12 +38,12 @@
         "ig",
         "tt"
       ],
-      "status": "partial",
+      "status": "published",
       "approved": true,
       "scheduled_at": "2026-12-12 19:30",
       "created_at": "2026-12-12 18:52",
-      "updated_at": "2026-12-12 20:12",
-      "published_at": "2026-12-12 19:33",
+      "updated_at": "2026-12-12 20:17",
+      "published_at": "2026-12-12 20:17",
       "slide_count": 7,
       "previews": [
         "media-outbox/en-gold-vs-btc/slide-01-ig.jpg",
@@ -75,6 +75,14 @@
           "post_id": "18111696362528826",
           "slides": 7,
           "url": "https://www.instagram.com/p/Dg2T_lIgSQd/"
+        },
+        "tt": {
+          "platform": "tt",
+          "post_id": "p_inbox_url~v2.7718405780063488020",
+          "mode": "photo_inbox",
+          "slides": 7,
+          "status": "SEND_TO_USER_INBOX",
+          "url": "เปิดแอป TikTok หลัก → Inbox (กล่องข้อความ) → System notifications เพื่อเลือกเพลงแล้วโพสต์!"
         }
       }
     },
