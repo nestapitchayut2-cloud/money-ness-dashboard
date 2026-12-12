@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12 08:47",
+  "updated": "2026-12-12 18:52",
   "platforms": {
     "fb": {
       "name": "Facebook Page",
@@ -29,56 +29,8 @@
   },
   "jobs": [
     {
-      "id": "quote-card_04_money-1212",
-      "title": "การ์ดคำคมวันนี้ (2026-12-12) — card_04_money",
-      "kind": "quote",
-      "media_kind": "image",
-      "platforms": [
-        "fb",
-        "ig",
-        "tt"
-      ],
-      "status": "ready",
-      "approved": false,
-      "scheduled_at": "",
-      "created_at": "2026-12-12 08:47",
-      "updated_at": "2026-12-12 08:47",
-      "published_at": "",
-      "slide_count": 1,
-      "previews": [
-        "media-outbox/quote-card_04_money-1212/card_04_money.png"
-      ],
-      "caption_fb": "การ์ดคำคมวันนี้ (2026-12-12) — card_04_money\n\n#TheMoneyNess #การเงิน #ข้อคิด #มนุษย์เงินเดือน",
-      "caption_ig": "การ์ดคำคมวันนี้ (2026-12-12) — card_04_money\n\n#TheMoneyNess #การเงิน #ข้อคิด #มนุษย์เงินเดือน",
-      "results": {}
-    },
-    {
-      "id": "quote-card_15_wisdom-1211",
-      "title": "การ์ดคำคมวันนี้ (2026-12-11) — card_15_wisdom",
-      "kind": "quote",
-      "media_kind": "image",
-      "platforms": [
-        "fb",
-        "ig",
-        "tt"
-      ],
-      "status": "ready",
-      "approved": false,
-      "scheduled_at": "",
-      "created_at": "2026-12-11 08:47",
-      "updated_at": "2026-12-11 08:47",
-      "published_at": "",
-      "slide_count": 1,
-      "previews": [
-        "media-outbox/quote-card_15_wisdom-1211/card_15_wisdom.png"
-      ],
-      "caption_fb": "การ์ดคำคมวันนี้ (2026-12-11) — card_15_wisdom\n\n#TheMoneyNess #การเงิน #ข้อคิด #มนุษย์เงินเดือน",
-      "caption_ig": "การ์ดคำคมวันนี้ (2026-12-11) — card_15_wisdom\n\n#TheMoneyNess #การเงิน #ข้อคิด #มนุษย์เงินเดือน",
-      "results": {}
-    },
-    {
       "id": "en-gold-vs-btc",
-      "title": "🇬🇧 Gold Went Up. Bitcoin Crashed. Is \"Digital Gold\" Actually Gold? · English Carousel (7 Slides)",
+      "title": "🇬🇧 Gold Went Up. Bitcoin Crashed. Is \"Digital Gold\" Actually Gold? · Bilingual English Journal Carousel (7 Slides)",
       "kind": "carousel",
       "media_kind": "image",
       "platforms": [
@@ -86,11 +38,11 @@
         "ig",
         "tt"
       ],
-      "status": "ready",
-      "approved": false,
-      "scheduled_at": "",
-      "created_at": "2026-12-10 14:00",
-      "updated_at": "2026-12-10 14:00",
+      "status": "scheduled",
+      "approved": true,
+      "scheduled_at": "2026-12-12 19:30",
+      "created_at": "2026-12-12 18:52",
+      "updated_at": "2026-12-12 18:52",
       "published_at": "",
       "slide_count": 7,
       "previews": [
@@ -102,8 +54,56 @@
         "media-outbox/en-gold-vs-btc/slide-06.png",
         "media-outbox/en-gold-vs-btc/slide-07.png"
       ],
-      "caption_fb": "ทุกครั้งที่ตลาดเริ่มกลัว เรามักได้ยินคำถามเดิมกลับมาเสมอ: \"ไหนบอกว่า Bitcoin คือทองคำดิจิทัล แล้วทำไมสัปดาห์ที่ทองขึ้น ~5% บิทคอยน์กลับร่วงหนัก?\"\n\nผมเองเทรดและถือทั้งทองทั้ง BTC — สิ่งที่เรียนรู้จากหน้างานจริงคือ ทั้งคู่ไม่ได้แย่ แต่ \"หน้าที่ในพอร์ต\" มันคนละอย่างกันเลยครับ ทองทำหน้าที่เป็นเข็มขัดนิรภัย ส่วนบิทคอยน์ในระยะสั้นยังทำงานเหมือนสินทรัพย์เสี่ยงสูง + ตู้ ATM 24 ชั่วโมงเวลาตลาดตื่นตระหนก\n\nรอบนี้ลองเขียนสไลด์เป็นภาษาอังกฤษ (English Journal ฝึก IELTS ไปด้วยกัน) อ่านง่าย ๆ 7 สไลด์จบครับ 👉 เลื่อนดูให้ครบ แล้วลองคอมเมนต์บอกหน่อยว่าพอร์ตคุณถือทอง ถือ BTC หรือถือทั้งคู่?\n\n*ไม่ใช่คำแนะนำการลงทุน*\n\n#TheMoneyNess #EnglishJournal #Bitcoin #Gold #Investing #Finance #Portfolio #การเงิน #ลงทุน #บิทคอยน์ #ทองคำ",
-      "caption_ig": "Gold went up. Bitcoin crashed.\nSame week. Same fear. Opposite reactions. 📉📈\n\nWhy? Because they have DIFFERENT jobs:\n🛡️ Gold = Seatbelt (protection)\n🚀 Bitcoin = Engine (high-volatility growth)\n\n❌ The trap: expecting your engine to act like a seatbelt.\n\nSwipe all 7 slides 👉 (English Journal · 1-min read)\n💬 Gold, BTC, or both? Drop your mix below!\n\n#TheMoneyNess #EnglishJournal #Bitcoin #Gold #Investing #Finance #Portfolio #การเงิน #ลงทุน #บิทคอยน์ #ทองคำ",
+      "caption_fb": "ทุกครั้งที่ตลาดเริ่มกลัว เรามักได้ยินคำถามเดิมกลับมาเสมอ: \"ไหนบอกว่า Bitcoin คือทองคำดิจิทัล แล้วทำไมสัปดาห์ที่ทองขึ้น ~5% บิทคอยน์กลับร่วงหนัก?\"\n\nผมเองเทรดและถือทั้งทองทั้ง BTC — สิ่งที่เรียนรู้จากหน้างานจริงคือ ทั้งคู่ไม่ได้แย่ แต่ \"หน้าที่ในพอร์ต\" มันคนละอย่างกันเลยครับ ทองทำหน้าที่เป็นเข็มขัดนิรภัย ส่วนบิทคอยน์ในระยะสั้นยังทำงานเหมือนสินทรัพย์เสี่ยงสูง + ตู้ ATM 24 ชั่วโมงเวลาตลาดตื่นตระหนก\n\nรอบนี้ตั้งใจทำสไลด์เป็น **English Journal** (ภาษาอังกฤษเป็นหลัก + แปลไทยเล็ก ๆ ไว้ในภาพ) จะได้ฝึกอ่านภาษาอังกฤษเรื่องการเงินไปพร้อมกัน 7 สไลด์จบครับ 👉 เลื่อนดูให้ครบ แล้วลองคอมเมนต์บอกหน่อยว่าพอร์ตคุณถือทอง ถือ BTC หรือถือทั้งคู่?\n\n*ไม่ใช่คำแนะนำการลงทุน · การลงทุนมีความเสี่ยง*\n\n#TheMoneyNess #EnglishJournal #Bitcoin #Gold #Investing #Finance #Portfolio #การเงิน #ลงทุน #บิทคอยน์ #ทองคำ",
+      "caption_ig": "Gold went up. Bitcoin crashed.\nSame week. Same fear. Opposite reactions. 📉📈\n(ทองขึ้น แต่บิทคอยน์ร่วง — เพราะ \"หน้าที่\" ในพอร์ตมันคนละอย่างกัน)\n\n🛡️ Gold = Seatbelt (เข็มขัดนิรภัย)\n🚀 Bitcoin = Engine (เครื่องยนต์เติบโต)\n\n❌ The trap: expecting your engine to act like a seatbelt.\n\nSwipe all 7 slides 👉 English Journal + แปลไทยในภาพ (1-min read)\n💬 Gold, BTC, or both? Drop your mix below!\n\n#TheMoneyNess #EnglishJournal #Bitcoin #Gold #Investing #Finance #Portfolio #การเงิน #ลงทุน #บิทคอยน์ #ทองคำ",
+      "results": {}
+    },
+    {
+      "id": "quote-card_04_money-1212",
+      "title": "💬 การ์ดคำคม #4 — ออมก่อนใช้",
+      "kind": "quote",
+      "media_kind": "image",
+      "platforms": [
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "status": "ready",
+      "approved": false,
+      "scheduled_at": "",
+      "created_at": "2026-12-12 18:51",
+      "updated_at": "2026-12-12 18:51",
+      "published_at": "",
+      "slide_count": 1,
+      "previews": [
+        "media-outbox/quote-card_04_money-1212/card_04_money.png"
+      ],
+      "caption_fb": "\"เหลือเท่าไหร่ค่อยเก็บ\" มักแปลว่าไม่เหลือ\nกลับลำดับใหม่ — พอเงินเข้า หักเข้าเงินเก็บทันที แล้วค่อยใช้ส่วนที่เหลือ\n\n#การเงิน #ออมเงิน #payyourselffirst #วางแผนการเงิน #คำคม #ข้อคิด #คำคมสอนใจ #พัฒนาตัวเอง #themoneyness",
+      "caption_ig": "\"เหลือเท่าไหร่ค่อยเก็บ\" มักแปลว่าไม่เหลือ\nกลับลำดับใหม่ — พอเงินเข้า หักเข้าเงินเก็บทันที แล้วค่อยใช้ส่วนที่เหลือ\n\n#การเงิน #ออมเงิน #payyourselffirst #วางแผนการเงิน #คำคม #ข้อคิด #คำคมสอนใจ #พัฒนาตัวเอง #themoneyness",
+      "results": {}
+    },
+    {
+      "id": "quote-card_15_wisdom-1211",
+      "title": "💬 การ์ดคำคม #15 — ความเงียบก็เป็นคำตอบ",
+      "kind": "quote",
+      "media_kind": "image",
+      "platforms": [
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "status": "ready",
+      "approved": false,
+      "scheduled_at": "",
+      "created_at": "2026-12-12 18:51",
+      "updated_at": "2026-12-12 18:51",
+      "published_at": "",
+      "slide_count": 1,
+      "previews": [
+        "media-outbox/quote-card_15_wisdom-1211/card_15_wisdom.png"
+      ],
+      "caption_fb": "ไม่ใช่ทุกคำถามที่ต้องตอบ ไม่ใช่ทุกดราม่าที่ต้องลงไปเล่น\nบางที การนิ่ง คือคำตอบที่ชัดที่สุด\n\n#คติสอนใจ #ปล่อยวาง #ใจเย็น #ข้อคิด #คำคม #ข้อคิด #คำคมสอนใจ #พัฒนาตัวเอง #themoneyness",
+      "caption_ig": "ไม่ใช่ทุกคำถามที่ต้องตอบ ไม่ใช่ทุกดราม่าที่ต้องลงไปเล่น\nบางที การนิ่ง คือคำตอบที่ชัดที่สุด\n\n#คติสอนใจ #ปล่อยวาง #ใจเย็น #ข้อคิด #คำคม #ข้อคิด #คำคมสอนใจ #พัฒนาตัวเอง #themoneyness",
       "results": {}
     },
     {
