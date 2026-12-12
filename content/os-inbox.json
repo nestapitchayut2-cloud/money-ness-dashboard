@@ -2,36 +2,6 @@
   "updated": "2026-12-12",
   "ideas": [
     {
-      "id": "mobile-20261212-200121",
-      "week": "2026-12-12",
-      "grade": "yellow",
-      "flavor": "กลไก",
-      "stream": "flagship",
-      "title": "ทำไมกดโพสไม่ได้ ส่งโพสมาให้ใหม่หน่อย !do",
-      "why": "ไอเดียจากมือถือ (Discord #ideas-content)",
-      "source": "Discord #ideas-content"
-    },
-    {
-      "id": "mobile-20261212-200018",
-      "week": "2026-12-12",
-      "grade": "yellow",
-      "flavor": "กลไก",
-      "stream": "flagship",
-      "title": "ทำไมกดโพสไม่ได้ ส่งโพสมาให้ใหม่หน่อย",
-      "why": "ไอเดียจากมือถือ (Discord #ideas-content)",
-      "source": "Discord #ideas-content"
-    },
-    {
-      "id": "mobile-20261212-193718",
-      "week": "2026-12-12",
-      "grade": "yellow",
-      "flavor": "กลไก",
-      "stream": "flagship",
-      "title": "ทำไมกดโพสไม่ได้",
-      "why": "ไอเดียจากมือถือ (Discord #ideas-content)",
-      "source": "Discord #ideas-content"
-    },
-    {
       "id": "news-2026-12-05-01",
       "week": "2026-12-05",
       "grade": "red",

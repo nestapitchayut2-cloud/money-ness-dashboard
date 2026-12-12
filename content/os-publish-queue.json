@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12 23:21",
+  "updated": "2026-12-12 23:30",
   "platforms": {
     "fb": {
       "name": "Facebook Page",
@@ -28,64 +28,6 @@
     }
   },
   "jobs": [
-    {
-      "id": "en-gold-vs-btc",
-      "title": "🇬🇧 Gold Went Up. Bitcoin Crashed. Is \"Digital Gold\" Actually Gold? · Bilingual English Journal Carousel (7 Slides)",
-      "kind": "carousel",
-      "media_kind": "image",
-      "platforms": [
-        "fb",
-        "ig",
-        "tt"
-      ],
-      "status": "published",
-      "approved": true,
-      "scheduled_at": "2026-12-12 19:30",
-      "created_at": "2026-12-12 18:52",
-      "updated_at": "2026-12-12 23:21",
-      "published_at": "2026-12-12 20:17",
-      "slide_count": 7,
-      "previews": [
-        "media-outbox/en-gold-vs-btc/slide-01-ig.jpg",
-        "media-outbox/en-gold-vs-btc/slide-01.png",
-        "media-outbox/en-gold-vs-btc/slide-02-ig.jpg",
-        "media-outbox/en-gold-vs-btc/slide-02.png",
-        "media-outbox/en-gold-vs-btc/slide-03-ig.jpg",
-        "media-outbox/en-gold-vs-btc/slide-03.png",
-        "media-outbox/en-gold-vs-btc/slide-04-ig.jpg",
-        "media-outbox/en-gold-vs-btc/slide-04.png",
-        "media-outbox/en-gold-vs-btc/slide-05-ig.jpg",
-        "media-outbox/en-gold-vs-btc/slide-05.png",
-        "media-outbox/en-gold-vs-btc/slide-06-ig.jpg",
-        "media-outbox/en-gold-vs-btc/slide-06.png",
-        "media-outbox/en-gold-vs-btc/slide-07-ig.jpg",
-        "media-outbox/en-gold-vs-btc/slide-07.png"
-      ],
-      "caption_fb": "ทุกครั้งที่ตลาดเริ่มกลัว เรามักได้ยินคำถามเดิมกลับมาเสมอ: \"ไหนบอกว่า Bitcoin คือทองคำดิจิทัล แล้วทำไมสัปดาห์ที่ทองขึ้น ~5% บิทคอยน์กลับร่วงหนัก?\"\n\nผมเองเทรดและถือทั้งทองทั้ง BTC — สิ่งที่เรียนรู้จากหน้างานจริงคือ ทั้งคู่ไม่ได้แย่ แต่ \"หน้าที่ในพอร์ต\" มันคนละอย่างกันเลยครับ ทองทำหน้าที่เป็นเข็มขัดนิรภัย ส่วนบิทคอยน์ในระยะสั้นยังทำงานเหมือนสินทรัพย์เสี่ยงสูง + ตู้ ATM 24 ชั่วโมงเวลาตลาดตื่นตระหนก\n\nรอบนี้ตั้งใจทำสไลด์เป็น **English Journal** (ภาษาอังกฤษเป็นหลัก + แปลไทยเล็ก ๆ ไว้ในภาพ) จะได้ฝึกอ่านภาษาอังกฤษเรื่องการเงินไปพร้อมกัน 7 สไลด์จบครับ 👉 เลื่อนดูให้ครบ แล้วลองคอมเมนต์บอกหน่อยว่าพอร์ตคุณถือทอง ถือ BTC หรือถือทั้งคู่?\n\n*ไม่ใช่คำแนะนำการลงทุน · การลงทุนมีความเสี่ยง*\n\n#TheMoneyNess #EnglishJournal #Bitcoin #Gold #Investing #Finance #Portfolio #การเงิน #ลงทุน #บิทคอยน์ #ทองคำ",
-      "caption_ig": "Gold went up. Bitcoin crashed.\nSame week. Same fear. Opposite reactions. 📉📈\n(ทองขึ้น แต่บิทคอยน์ร่วง — เพราะ \"หน้าที่\" ในพอร์ตมันคนละอย่างกัน)\n\n🛡️ Gold = Seatbelt (เข็มขัดนิรภัย)\n🚀 Bitcoin = Engine (เครื่องยนต์เติบโต)\n\n❌ The trap: expecting your engine to act like a seatbelt.\n\nSwipe all 7 slides 👉 English Journal + แปลไทยในภาพ (1-min read)\n💬 Gold, BTC, or both? Drop your mix below!\n\n#TheMoneyNess #EnglishJournal #Bitcoin #Gold #Investing #Finance #Portfolio #การเงิน #ลงทุน #บิทคอยน์ #ทองคำ",
-      "results": {
-        "fb": {
-          "platform": "fb",
-          "post_id": "100488735895510_1157623566859023",
-          "slides": 7,
-          "url": "https://www.facebook.com/100488735895510_1157623566859023"
-        },
-        "ig": {
-          "platform": "ig",
-          "post_id": "18111696362528826",
-          "slides": 7,
-          "url": "https://www.instagram.com/p/Dg2T_lIgSQd/"
-        },
-        "tt": {
-          "platform": "tt",
-          "post_id": "p_inbox_url~v2.7718405780063488020",
-          "mode": "photo_inbox",
-          "slides": 7,
-          "status": "SEND_TO_USER_INBOX",
-          "url": "เปิดแอป TikTok หลัก → Inbox (กล่องข้อความ) → System notifications เพื่อเลือกเพลงแล้วโพสต์!"
-        }
-      }
-    },
     {
       "id": "quote-card_04_money-1212",
       "title": "💬 การ์ดคำคม #4 — ออมก่อนใช้",
@@ -135,77 +77,6 @@
       "results": {}
     },
     {
-      "id": "quote-w7-11",
-      "title": "💬 การ์ดคำคม #11 — การเปรียบเทียบกับคนอื่น (ใหม่ ยังไม่เคยโพสต์)",
-      "kind": "quote",
-      "media_kind": "image",
-      "platforms": [
-        "fb",
-        "ig",
-        "tt"
-      ],
-      "status": "published",
-      "approved": true,
-      "scheduled_at": "",
-      "created_at": "2026-12-10 11:59",
-      "updated_at": "2026-12-10 12:47",
-      "published_at": "2026-12-10 12:47",
-      "slide_count": 1,
-      "previews": [
-        "media-outbox/quote-w7-11/card_11_life-ig.jpg",
-        "media-outbox/quote-w7-11/card_11_life.png"
-      ],
-      "caption_fb": "การเปรียบเทียบกับคนอื่น\nคือการหยิบยืมความทุกข์มาใช้ล่วงหน้า\n\n(Comparison is borrowing misery\nyou were never meant to carry.)\n\nแข่งกับตัวเองเมื่อวานก็พอแล้ว\n\nโซเชียลทำให้เราเทียบชีวิตตัวเองกับ \"ช่วงที่ดีที่สุด\" ของคนอื่นตลอดเวลา\nเกณฑ์เดียวที่แฟร์คือ วันนี้ดีกว่าตัวเองเมื่อวานไหม\n\n#ปรัชญาชีวิต #พัฒนาตัวเอง #mindset #selflove #คำคม #ข้อคิด #คำคมสอนใจ #themoneyness",
-      "caption_ig": "การเปรียบเทียบกับคนอื่น\nคือการหยิบยืมความทุกข์มาใช้ล่วงหน้า\n\n(Comparison is borrowing misery\nyou were never meant to carry.)\n\nแข่งกับตัวเองเมื่อวานก็พอแล้ว\n\nโซเชียลทำให้เราเทียบชีวิตตัวเองกับ \"ช่วงที่ดีที่สุด\" ของคนอื่นตลอดเวลา\nเกณฑ์เดียวที่แฟร์คือ วันนี้ดีกว่าตัวเองเมื่อวานไหม\n\n#ปรัชญาชีวิต #พัฒนาตัวเอง #mindset #selflove #คำคม #ข้อคิด #คำคมสอนใจ #themoneyness",
-      "results": {
-        "tt": {
-          "platform": "tt",
-          "post_id": "p_inbox_url~v2.7717547335810713652",
-          "mode": "photo_inbox",
-          "slides": 1,
-          "status": "SEND_TO_USER_INBOX",
-          "url": "เปิดแอป TikTok หลัก → Inbox (กล่องข้อความ) → System notifications เพื่อเลือกเพลงแล้วโพสต์!"
-        }
-      }
-    },
-    {
-      "id": "quote-w7-02",
-      "title": "💬 การ์ดคำคม #2 — เงินเดือนขึ้น แต่เก็บเท่าเดิม (W7)",
-      "kind": "quote",
-      "media_kind": "image",
-      "platforms": [
-        "fb",
-        "ig",
-        "tt"
-      ],
-      "status": "published",
-      "approved": true,
-      "scheduled_at": "",
-      "created_at": "2026-12-10 11:34",
-      "updated_at": "2026-12-10 11:49",
-      "published_at": "2026-12-10 11:49",
-      "slide_count": 1,
-      "previews": [
-        "media-outbox/quote-w7-02/card_02_money-ig.jpg",
-        "media-outbox/quote-w7-02/card_02_money.png"
-      ],
-      "caption_fb": "เงินเดือนขึ้น แต่เก็บเท่าเดิม\nไม่ได้แปลว่าคุณรวยขึ้น\nแปลว่าคุณใช้ชีวิตแพงขึ้น\n\n(A bigger paycheck you don't save\nis just a more expensive life.)\n\nความมั่งคั่งไม่ได้วัดที่รายได้ แต่วัดที่ \"ส่วนต่าง\"\n\nเงินเดือนขึ้นทีไร ค่าใช้จ่ายก็ขึ้นตามแบบเงียบๆ ทุกที\nลองกันส่วนที่ขึ้นมาครึ่งหนึ่งไปออมอัตโนมัติก่อนจะเคยชิน — อีกครึ่งค่อยให้รางวัลตัวเอง\n\n#การเงิน #ออมเงิน #มนุษย์เงินเดือน #วางแผนการเงิน #คำคม #ข้อคิด #คำคมสอนใจ #พัฒนาตัวเอง #themoneyness",
-      "caption_ig": "เงินเดือนขึ้น แต่เก็บเท่าเดิม\nไม่ได้แปลว่าคุณรวยขึ้น\nแปลว่าคุณใช้ชีวิตแพงขึ้น\n\n(A bigger paycheck you don't save\nis just a more expensive life.)\n\nความมั่งคั่งไม่ได้วัดที่รายได้ แต่วัดที่ \"ส่วนต่าง\"\n\nเงินเดือนขึ้นทีไร ค่าใช้จ่ายก็ขึ้นตามแบบเงียบๆ ทุกที\nลองกันส่วนที่ขึ้นมาครึ่งหนึ่งไปออมอัตโนมัติก่อนจะเคยชิน — อีกครึ่งค่อยให้รางวัลตัวเอง\n\n#การเงิน #ออมเงิน #มนุษย์เงินเดือน #วางแผนการเงิน #คำคม #ข้อคิด #คำคมสอนใจ #พัฒนาตัวเอง #themoneyness",
-      "results": {
-        "fb": {
-          "platform": "fb",
-          "post_id": "100488735895510_1154856453802401",
-          "url": "https://www.facebook.com/100488735895510_1154856453802401"
-        },
-        "ig": {
-          "platform": "ig",
-          "post_id": "18103895987437707",
-          "slides": 1,
-          "url": "https://www.instagram.com/p/DgwVVc0iX_t/"
-        }
-      }
-    },
-    {
       "id": "w7-carousel",
       "title": "🔴 Bitcoin หลุด 50,000 เพราะ \"คำเตือนควอนตัม\" — ข่าวที่ไม่ได้เอ่ยชื่อ Bitcoin ทำตลาดร่วงได้ยังไง · Carousel 7 สไลด์",
       "kind": "carousel",
@@ -234,56 +105,6 @@
       "caption_fb": "สัปดาห์ที่แล้ว Bitcoin หลุด 50,000 ดอลลาร์เป็นครั้งแรกตั้งแต่ปี 2024 — ต้นเหตุที่ถูกพูดถึงมากที่สุดคือ \"คำเตือนเรื่องควอนตัม\" ที่… ไม่ได้เอ่ยชื่อ Bitcoin เลยสักคำ\nผมเลยอยากชวนดู *กลไก* มากกว่าราคา: ทำไมข่าวที่ยังไม่มีหลักฐานถึงทำให้ตลาดร่วงได้ขนาดนี้ อะไรคือสิ่งที่ยืนยันแล้ว อะไรที่ยังเป็นแค่ความกลัว [...ถ้าถือ BTC อยู่ เล่า 1 ประโยคว่าตอนเห็นพอร์ตรู้สึกยังไง / ถ้าไม่ถือ ตัดวงเล็บนี้ออก]\n👉 เลื่อนดูครบ 7 สไลด์ — สไลด์ 6 คือ 3 คำถามที่ผมจะใช้ทุกครั้งก่อนกดขายเพราะข่าว\n*ไม่ใช่คำแนะนำซื้อขาย*\n\n#TheMoneyNess #Bitcoin #บิทคอยน์ #คริปโต #ควอนตัม #กลไกตลาด #ข่าวการเงิน #ลงทุน #การเงิน #มนุษย์เงินเดือน #บริหารความเสี่ยง",
       "caption_ig": "Bitcoin ร่วงหนัก\nเพราะคำเตือนที่ไม่มีชื่อ Bitcoin 🤯\n\n🧩 ข่าวคลุมเครือ → คนเติมกรณีแย่สุดเอง\n🔥 ตลาดเปราะ + เงินกู้ → บังคับขายต่อกันเป็นทอด\n✅ ความเสี่ยงควอนตัม = ของจริง แต่ระยะยาว\n❌ ยังไม่มีหลักฐานว่าเจาะได้วันนี้\n\nก่อนกดขาย ถาม 3 ข้อ 👉 สไลด์ 6\nเซฟไว้ 📌 ข่าวแบบนี้มาอีกแน่\n\n#TheMoneyNess #Bitcoin #บิทคอยน์ #คริปโต #ควอนตัม #กลไกตลาด #ข่าวการเงิน #ลงทุน #การเงิน #มนุษย์เงินเดือน #บริหารความเสี่ยง",
       "results": {}
-    },
-    {
-      "id": "w5-carousel",
-      "title": "🔧 คู่มือการเงินมนุษย์เงินเดือน — บทที่ 6: ลดหย่อนภาษีก่อนสิ้นปี · Carousel 7 สไลด์",
-      "kind": "carousel",
-      "media_kind": "image",
-      "platforms": [
-        "fb",
-        "ig",
-        "tt"
-      ],
-      "status": "published",
-      "approved": true,
-      "scheduled_at": "",
-      "created_at": "2026-12-10 01:08",
-      "updated_at": "2026-12-10 12:55",
-      "published_at": "2026-12-10 12:55",
-      "slide_count": 7,
-      "previews": [
-        "media-outbox/w5-carousel/slide-01-ig.jpg",
-        "media-outbox/w5-carousel/slide-01.png",
-        "media-outbox/w5-carousel/slide-02-ig.jpg",
-        "media-outbox/w5-carousel/slide-02.png",
-        "media-outbox/w5-carousel/slide-03-ig.jpg",
-        "media-outbox/w5-carousel/slide-03.png",
-        "media-outbox/w5-carousel/slide-04-ig.jpg",
-        "media-outbox/w5-carousel/slide-04.png",
-        "media-outbox/w5-carousel/slide-05-ig.jpg",
-        "media-outbox/w5-carousel/slide-05.png",
-        "media-outbox/w5-carousel/slide-06-ig.jpg",
-        "media-outbox/w5-carousel/slide-06.png",
-        "media-outbox/w5-carousel/slide-07-ig.jpg",
-        "media-outbox/w5-carousel/slide-07.png"
-      ],
-      "caption_fb": "หลายคนคิดว่าเงินคืนภาษีคือโบนัสจากรัฐ จริงๆ มันคือเงินของเราเองที่จ่ายเกินไปทั้งปี\nบทที่ 6 ของคู่มือการเงินมนุษย์เงินเดือน — ลองคำนวณก่อนว่าซื้อ Thai ESG 30,000 ประหยัดได้จริงเท่าไหร่ (สปอยล์: เงินเดือน 30,000 ได้คืนราว 1,500 ไม่ใช่ 30,000)\nคำนวณก่อน ค่อยซื้อ ไม่ต้องรีบเพราะกลัวเสียสิทธิ์ 👉 เลื่อนดูครบ 7 สไลด์ แล้วเซฟไว้ใช้ตอนยื่นภาษีเดือน ม.ค.\n\n#TheMoneyNess #คู่มือการเงินมนุษย์เงินเดือน #ลดหย่อนภาษี #ภาษี2569 #ThaiESG #RMF #วางแผนภาษี #มนุษย์เงินเดือน #การเงิน #ลงทุน #ยื่นภาษี",
-      "caption_ig": "ลดหย่อน 30,000\n≠ ได้เงินคืน 30,000 😅\n\nได้คืนจริง = ยอดลดหย่อน × ขั้นภาษีของเรา\nเงินเดือน 30k → คืน ~1,500\nเงินเดือน 60k → คืน ~4,500\n\nคำนวณก่อน ค่อยซื้อ 🧮\nเซฟไว้เปิดตอนยื่นภาษี ม.ค. 📌\n\n#TheMoneyNess #คู่มือการเงินมนุษย์เงินเดือน #ลดหย่อนภาษี #ภาษี2569 #ThaiESG #RMF #วางแผนภาษี #มนุษย์เงินเดือน #การเงิน #ลงทุน #ยื่นภาษี",
-      "results": {
-        "fb": {
-          "platform": "fb",
-          "post_id": "100488735895510_1154899690464744",
-          "slides": 7,
-          "url": "https://www.facebook.com/100488735895510_1154899690464744"
-        },
-        "ig": {
-          "platform": "ig",
-          "post_id": "17962601859268465",
-          "slides": 7,
-          "url": "https://www.instagram.com/p/Dgwc3VyCaLm/"
-        }
-      }
     }
   ]
 }
