@@ -1,6 +1,29 @@
 {
-  "updated": "2026-12-12 18:52",
+  "updated": "2026-12-12 19:33",
   "posts": [
+    {
+      "id": "en-gold-vs-btc",
+      "title": "🇬🇧 Gold Went Up. Bitcoin Crashed. Is \"Digital Gold\" Actually Gold? · Bilingual English Journal Carousel (7 Slides)",
+      "kind": "carousel",
+      "published_at": "2026-12-12 19:33",
+      "date": "2026-12-12",
+      "platforms": {
+        "fb": {
+          "platform": "fb",
+          "post_id": "100488735895510_1157623566859023",
+          "slides": 7,
+          "url": "https://www.facebook.com/100488735895510_1157623566859023"
+        },
+        "ig": {
+          "platform": "ig",
+          "post_id": "18111696362528826",
+          "slides": 7,
+          "url": "https://www.instagram.com/p/Dg2T_lIgSQd/"
+        }
+      },
+      "stats": {},
+      "notes": ""
+    },
     {
       "id": "w5-carousel",
       "title": "🔧 คู่มือการเงินมนุษย์เงินเดือน — บทที่ 6: ลดหย่อนภาษีก่อนสิ้นปี · Carousel 7 สไลด์",
