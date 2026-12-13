@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-11",
+    "updated":  "2026-12-13",
     "morningBriefs":  [
                           {
                               "label":  "11 ธ.ค.",
@@ -555,6 +555,12 @@
                           }
                       ],
     "learningBriefs":  [
+                           {
+                               "label":  "13 ธ.ค.",
+                               "day":  "อาทิตย์",
+                               "topic":  "☀️ IELTS Mock + Review Day — อาทิตย์ 13 ธ.ค. 2026",
+                               "path":  "content/briefs/sunday-lesson-2026-12-13.md"
+                           },
                            {
                                "label":  "6 ก.ย.",
                                "day":  "อาทิตย์",

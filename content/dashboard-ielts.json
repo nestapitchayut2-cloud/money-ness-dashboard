@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-13",
   "ieltsInfo": {
     "goal": "IELTS Academic · เป้า Overall 7.0+ (ไม่มีพาร์ทต่ำกว่า 6.5) · สอบ ~ก.พ. 2027",
-    "theme": "Insurance float — ทำไมบริษัทประกันได้เงินก่อนจ่ายทีหลัง (7–11 ธ.ค.)"
+    "theme": "ค่าธรรมเนียม interchange บัตรเครดิต 1–3% ใครได้เงินบ้าง (14–18 ธ.ค.)"
   },
   "ieltsGuides": [
     {
@@ -27,6 +27,128 @@
     }
   ],
   "ieltsTasks": [
+    {
+      "id": "i1213mock",
+      "date": "13 ธ.ค.",
+      "day": "อาทิตย์",
+      "part": "Reading",
+      "title": "🧪 Sunday Mock — Reading เต็มชุด 3 passages · 40 ข้อ · 60 นาทีเป๊ะ (โจทย์ที่สร้างขึ้น)",
+      "brief": "sunday-lesson-2026-12-13.md",
+      "url": "",
+      "warmup": {
+        "mode": "—",
+        "clip": "ไม่มี warm-up (วันนี้คือวันสอบซ้อม)",
+        "url": "",
+        "steps": [
+          "Mock day ไม่มี warm-up — เตรียมนาฬิกาจับเวลา 60 นาทีเป๊ะ แล้วเริ่มเลย"
+        ]
+      },
+      "sections": [
+        {
+          "key": "m0",
+          "type": "text",
+          "label": "⚠️ กติกา — อ่านก่อนเริ่ม",
+          "note": "สัปดาห์ที่ 2 ของเดือน = Reading เต็มชุด · ชุดนี้สร้างขึ้นตามรูปแบบข้อสอบจริง (ไม่ใช่ official)",
+          "text": "• จับเวลา **60 นาทีเป๊ะ** รวมการโอนคำตอบ (Academic Reading ไม่มีเวลาโอนเพิ่ม) ถึงเวลาแล้ววางปากกาทันที ต่อให้ยังไม่เสร็จ\n• ห้าม dict / Google / AI / แปลภาษา ระหว่างทำ\n• ทำในที่เงียบ ปิดแจ้งเตือนมือถือ\n• แนะนำแบ่งเวลา: Passage 1 ~17 นาที · Passage 2 ~20 นาที · Passage 3 ~23 นาที\n• สะกดผิด = ผิดทั้งข้อ · คำตอบเกินจำนวนคำที่กำหนด = ผิด\n• ห้ามกดดูเฉลยจนกว่าจะทำครบ 40 ข้อ",
+          "placeholder": ""
+        },
+        {
+          "key": "p1",
+          "type": "text",
+          "label": "READING PASSAGE 1 — Urban Heat Islands: Cooling the Concrete City",
+          "note": "ใช้เวลาประมาณ 17 นาที สำหรับข้อ 1–13",
+          "text": "Large cities are often noticeably warmer than the countryside that surrounds them, sometimes by several degrees Celsius. This phenomenon, known as the urban heat island effect, is usually most pronounced not at midday but after sunset. The primary explanation lies in surface materials. Dark asphalt roads, brick walls and concrete roofs absorb solar radiation throughout the day and release that stored heat slowly into the night air, whereas soil, grass and trees in rural areas cool down far more rapidly once the sun goes down.\n\nSurface materials are only part of the story. In densely built districts, tall buildings standing close together form narrow \"urban canyons\" that trap outgoing heat and block cooling winds from sweeping through the streets. Human activity adds a further layer of warmth. Vehicle engines, industrial machinery and especially air-conditioning units discharge waste heat directly into street-level air. During hot spells, this creates a self-reinforcing cycle: higher outdoor temperatures push residents and offices to run their air conditioners harder, which in turn pumps even more waste heat outside.\n\nThe consequences extend well beyond mild discomfort. During summer heatwaves, elevated night-time temperatures pose a serious health risk because the human body does not get a chance to cool down and recover before the next hot day begins. Elderly residents, outdoor manual workers and people living in poorly insulated top-floor flats are particularly vulnerable. Sustained heat also puts heavy strain on electricity grids during peak afternoon demand, increasing the risk of blackouts. At the same time, warmer urban air accelerates chemical reactions between sunlight and vehicle exhaust, raising levels of ground-level ozone and worsening local air quality.\n\nOne of the simplest ways to counter urban heat is to change how buildings and roads interact with sunlight. Reflective surface treatments—often referred to as \"cool roofs\"—use white or light-coloured coatings to bounce a larger proportion of solar energy back into the atmosphere rather than absorbing it. Trials in several hot cities have shown that applying reflective coatings to flat roofs can lower indoor temperatures on upper floors by several degrees without using any electricity. Reflective road paints have also been tested in an effort to cool streets, although some researchers caution that overly bright pavements can reflect heat onto pedestrians walking nearby if they are installed without overhead shade.\n\nNatural features offer a complementary strategy, often described as \"blue-green\" infrastructure. Urban trees lower temperatures in two distinct ways: by casting direct shade across walls and pavements, and through evapotranspiration, the process by which plants release moisture into the air as water vapour. Parks, shaded corridors and open bodies of water can create measurable cool zones within dense neighbourhoods. Yet adding greenery to crowded cities is rarely effortless. Underground pipes and cables restrict the space available for tree roots, and newly planted saplings require reliable watering during dry summers before they are established enough to survive on their own.\n\nIncreasingly, urban planners treat cooling as a system rather than a single technical fix. Orienting new streets to capture prevailing breezes, protecting open waterfronts from unbroken walls of high-rises, and encouraging commercial developers to combine light-coloured roofs with planted terraces are becoming standard tools in city climate plans. Because urban heat islands are driven primarily by local surfaces and building layout rather than global emissions alone, city authorities do not have to wait for international treaties to make their neighbourhoods meaningfully cooler.",
+          "placeholder": "เวลาที่ใช้กับ Passage 1 (ไม่บังคับ)"
+        },
+        {
+          "key": "a1",
+          "type": "tfng",
+          "label": "Questions 1–6 · TRUE / FALSE / NOT GIVEN",
+          "note": "TRUE = ตรงกับบทความ · FALSE = ขัดแย้ง · NOT GIVEN = บทความไม่ได้บอก",
+          "items": [
+            "The temperature gap between cities and surrounding rural areas is often clearest after dark.",
+            "Running air conditioners during hot weather helps reduce outdoor street-level temperatures.",
+            "Ground-level ozone causes more hospital admissions than elevated night-time temperatures.",
+            "Cool roofs need a small amount of electricity in order to lower indoor temperatures.",
+            "Reflective pavements can sometimes direct extra heat towards people walking on them.",
+            "Maintenance costs for planted terraces are generally higher than those for reflective roof coatings."
+          ]
+        },
+        {
+          "key": "a2",
+          "type": "text",
+          "label": "Questions 7–13 · Note completion",
+          "note": "ONE WORD ONLY จาก passage",
+          "text": "Questions 7–13 · Complete the notes below. Choose **ONE WORD ONLY** from the passage for each answer.\n\n**Causes of urban heat**\n• Asphalt and concrete absorb solar **(7) ______** during the day and release it slowly at night.\n• Tall buildings placed close together trap heat and block cooling **(8) ______**.\n\n**Impacts on cities**\n• High afternoon demand on electricity grids increases the danger of **(9) ______**.\n• Warmer air speeds up reactions that produce ground-level **(10) ______**, harming air quality.\n\n**Cooling strategies and constraints**\n• Trees cool surroundings by providing shade and releasing **(11) ______** into the air.\n• In crowded cities, underground pipes and **(12) ______** limit space for tree roots.\n• Local governments can cool cities without waiting for international **(13) ______**.",
+          "placeholder": "7. \n8. \n9. \n10. \n11. \n12. \n13. "
+        },
+        {
+          "key": "p2",
+          "type": "text",
+          "label": "READING PASSAGE 2 — The Architecture of Sleep and Memory",
+          "note": "ใช้เวลาประมาณ 20 นาที สำหรับข้อ 14–26",
+          "text": "**A** For generations, students facing important exams have sacrificed sleep to squeeze in a few extra hours of revision. Yet several decades of neuroscience research point firmly in the opposite direction. Sleep is not a passive shutdown of mental activity, as was once widely assumed, but an active biological phase during which the brain sorts, stabilises and integrates information gathered while awake. Without adequate rest, a surprising share of the effort spent studying simply fails to stick.\n\n**B** Sleep itself is far from uniform. Throughout a typical night, the brain cycles roughly once every ninety minutes through distinct stages, the most extensively studied being slow-wave (deep) sleep and rapid eye movement (REM) sleep. Dr Miriam Okafor and her colleagues investigated how these phases support different forms of learning. In her experiments, participants who studied lists of unfamiliar vocabulary words recalled considerably more after a period dominated by slow-wave sleep, whereas those asked to spot subtle underlying rules in visual puzzles performed better after REM-rich sleep. Okafor argues that deep sleep works largely like a filing clerk for discrete facts, while REM sleep helps weave new material into broader networks of existing knowledge.\n\n**C** Exactly how deep sleep strengthens newly acquired memories has been explored by Professor Kenji Sato. Using high-resolution brain recordings, Sato monitored neural firing patterns during slow-wave sleep and observed that sequences first triggered during a daytime learning task were replayed repeatedly—at far higher speeds—between the hippocampus, a region associated with short-term storage, and the outer cortex, where long-term memories reside. When his team subtly disrupted those replay bursts with faint sounds that did not wake the sleepers, participants forgot almost twice as much material the next morning. Sato compares this process to copying temporary notes into a permanent archive.\n\n**D** A contrasting line of inquiry focuses less on strengthening individual memories and more on clearing away mental clutter. Dr Claire Lindholm proposes that throughout the day, countless trivial impressions—such as where we parked or the colour of a stranger's coat—strengthen neural connections indiscriminately, leaving the brain noisy and energy-hungry by evening. According to Lindholm's research, sleep allows the brain to trim back weak connections across the board so that only the strongest, most useful pathways remain intact. In her view, selective forgetting is not a weakness of the brain but an essential housekeeping mechanism that resets neural capacity for the next day's learning.\n\n**E** Daytime naps can reproduce some, though not all, of these effects. Studies consistently indicate that a brief twenty-minute nap improves alertness and reaction time, while a longer nap of around an hour—long enough to enter slow-wave sleep—can measurably boost factual recall. Even so, Sato cautions that napping late in the afternoon weakens the natural build-up of sleep pressure, making it harder to fall asleep at night and ultimately reducing total deep sleep. Okafor similarly points out that findings from laboratory studies on healthy young volunteers do not always apply neatly to older adults or shift workers, whose sleep cycles are often fragmented.\n\n**F** Taken together, the evidence undermines the widespread habit of \"cramming\" through the night before a test. Even when sleep-deprived learners manage to recite facts immediately afterwards, those memories decay far more rapidly over the following week than memories consolidated by a full night's rest. In practical terms, dividing revision into shorter sessions spread across several days—ensuring at least one normal night of sleep between rounds of review—yields a measurable advantage without requiring a single extra hour at the desk.\n\n*(The researchers named in this passage are fictional.)*",
+          "placeholder": "เวลาที่ใช้กับ Passage 2 (ไม่บังคับ)"
+        },
+        {
+          "key": "a3",
+          "type": "text",
+          "label": "Questions 14–19 · Matching headings",
+          "note": "ตอบเป็นเลขโรมัน i–ix",
+          "text": "Questions 14–19 · Reading Passage 2 has six paragraphs, **A–F**. Choose the correct heading for each paragraph from the list below. Write the correct number, **i–ix**.\n\n**List of Headings**\ni. Replaying daytime activity to build permanent memories\nii. The role of selective forgetting in resetting the brain\niii. Different sleep stages handle different kinds of learning\niv. Challenging the view of sleep as mental inactivity\nv. Why adults need fewer hours of sleep than teenagers\nvi. Potential benefits and limits of daytime naps and lab studies\nvii. Practical lessons for scheduling revision\nviii. A new medication designed to extend REM sleep\nix. Proof that short naps can completely replace night-time sleep\n\n14. Paragraph A\n15. Paragraph B\n16. Paragraph C\n17. Paragraph D\n18. Paragraph E\n19. Paragraph F",
+          "placeholder": "14. \n15. \n16. \n17. \n18. \n19. "
+        },
+        {
+          "key": "a4",
+          "type": "text",
+          "label": "Questions 20–23 · Matching features",
+          "note": "ตอบ A, B หรือ C · ใช้ซ้ำได้",
+          "text": "Questions 20–23 · Match each finding or warning with the correct researcher, **A, B or C**. You may use any letter more than once.\n\n**A** Miriam Okafor · **B** Kenji Sato · **C** Claire Lindholm\n\n20. Interfering with brain replay during deep sleep sharply increased forgetting the next day.\n21. Trimming away unimportant neural connections prepares the brain to learn again the following day.\n22. Results from healthy young volunteers in laboratories may not translate neatly to shift workers.\n23. Napping late in the afternoon can reduce the amount of deep sleep achieved at night.",
+          "placeholder": "20. \n21. \n22. \n23. "
+        },
+        {
+          "key": "a5",
+          "type": "text",
+          "label": "Questions 24–26 · Sentence completion",
+          "note": "NO MORE THAN TWO WORDS",
+          "text": "Questions 24–26 · Complete the sentences below. Choose **NO MORE THAN TWO WORDS** from the passage for each answer.\n\n24. During a typical night, the brain moves through its sleep stages roughly once every ______.\n25. In slow-wave sleep, learning sequences are replayed between the hippocampus and the ______.\n26. A twenty-minute nap improves both alertness and ______.",
+          "placeholder": "24. \n25. \n26. "
+        },
+        {
+          "key": "p3",
+          "type": "text",
+          "label": "READING PASSAGE 3 — The Economics of Trust: How Payment Networks Built Scale",
+          "note": "ใช้เวลาประมาณ 23 นาที สำหรับข้อ 27–40",
+          "text": "Paying for a meal or a flight with a tap of a card feels effortless, yet behind that one-second transaction sits one of the most intricate coordination problems in modern commerce. Before electronic card networks existed, consumer credit was largely a local affair: a shopkeeper lent to neighbours whose reputation was already known, or major department stores issued metal charge plates valid only within their own branches. Expanding credit across thousands of unrelated businesses required overcoming a classic \"chicken-and-egg\" dilemma: shoppers saw little reason to carry a card accepted at only a handful of stores, while merchants saw little reason to accept a card carried by only a handful of shoppers.\n\nAn early breakthrough arrived in 1950 with the launch of the Diners Club card in New York. Instead of tying a customer to a single retailer, the company recruited a cluster of restaurants and issued cardboard charge cards to business diners, earning revenue from an annual membership fee and a commission deducted from each restaurant bill. Although modest in scale, the arrangement showed that an intermediary could act as a guarantor of trust between strangers. Later in the decade, major banks entered the business and began mailing unsolicited cards to thousands of households at once—a risky, initially loss-making tactic that rapidly built the user base needed to persuade merchants to join.\n\nAs card usage expanded nationwide and then internationally, most major schemes evolved into \"four-party\" networks. Rather than a single firm handling both sides, one bank—the issuer—provides the card to the consumer, another bank—the acquirer—serves the merchant, and a central network establishes the technical standards and routes transaction messages between them. Because every additional cardholder makes the network more attractive to merchants, and every additional merchant makes it more useful to cardholders, these platforms display powerful two-sided network effects. Once a network reaches critical mass, smaller rivals find it exceedingly difficult to catch up.\n\nBalancing the two sides of such a network relies heavily on a controversial mechanism known as the interchange fee: a small percentage of each sale paid by the merchant's bank to the cardholder's bank. Economists who study two-sided markets note that card networks rarely charge both sides equally. Consumers are frequently subsidised with interest-free grace periods, fraud protection and cashback rewards, while merchants shoulder most of the cost through processing fees. Defenders of this pricing structure argue that without rewards and buyer protections, shoppers would stick to cash and overall retail sales would suffer. Critics, particularly small shopkeepers, reply that once cards become dominant, merchants have no practical choice but to accept them, allowing fees to climb well above the actual cost of routing a digital message.\n\nThat tension has attracted sustained scrutiny from regulators around the world. Several jurisdictions—including the European Union and Australia—have introduced statutory caps on interchange fees in an effort to lower costs for retailers and prevent prices from being pushed up for cash-paying shoppers who receive no card rewards. In practice, the outcome of these caps has been mixed. Retailers have generally saved money on card acceptance, yet banks in capped markets have frequently responded by scaling back reward schemes or raising annual card fees, leaving economists divided over how much of the saving ultimately reaches ordinary shoppers.\n\nBeyond fee structures, modern card networks invest heavily in data infrastructure. Every authorisation request passes through automated risk-scoring models in milliseconds, comparing the transaction's location, amount and timing against historical spending patterns to flag potential fraud. Building and maintaining this global reliability requires substantial investment, which helps explain why card networks operate with high fixed costs and a very low marginal cost—each extra transaction costs almost nothing to route once the system is in place.\n\nToday, however, the dominance of traditional card rails faces its most serious challenge in decades. Instant account-to-account payment systems—many of them backed or mandated by central banks, such as India's UPI, Brazil's Pix and Thailand's PromptPay—allow funds to move directly between bank accounts via mobile phones at a fraction of the cost of card processing. Yet it would be premature to predict the rapid disappearance of cards. Credit lines, dispute resolution and cross-border acceptance remain areas where established networks hold deep advantages. The future of retail payments is therefore less likely to be a winner-takes-all replacement than an uneasy coexistence between low-cost domestic bank rails and global card networks.",
+          "placeholder": "เวลาที่ใช้กับ Passage 3 (ไม่บังคับ)"
+        },
+        {
+          "key": "a6",
+          "type": "text",
+          "label": "Questions 27–30 · Multiple choice",
+          "note": "ตอบ A, B, C หรือ D",
+          "text": "Questions 27–30 · Choose the correct letter, **A, B, C or D**.\n\n27. What problem did early payment cards have to overcome in order to expand across many businesses?\nA. Banks were legally forbidden from lending to shoppers.\nB. Neither shoppers nor merchants wanted to join unless the other group was already large.\nC. Department stores refused to accept cash from new customers.\nD. Electronic terminals were too slow to process restaurant bills.\n\n28. Why did some banks in the 1950s mail unsolicited cards to thousands of households?\nA. To test whether cardboard cards were durable enough for daily use.\nB. To replace annual membership fees with government subsidies.\nC. To build a large enough user base quickly so that merchants would sign up.\nD. To avoid paying commissions to restaurants in New York.\n\n29. In a four-party network, what is the role of the central network?\nA. Lending money directly to consumers each month.\nB. Collecting annual fees from small shopkeepers.\nC. Establishing technical standards and routing transaction messages between banks.\nD. Setting retail prices for goods sold in participating stores.\n\n30. What has been one common reaction by banks in markets where regulators capped interchange fees?\nA. Exiting retail banking altogether.\nB. Lowering interest rates on all consumer loans.\nC. Reducing card reward schemes or raising annual fees.\nD. Stopping merchants from accepting debit cards.",
+          "placeholder": "27. \n28. \n29. \n30. "
+        },
+        {
+          "key": "a7",
+          "type": "text",
+          "label": "Questions 31–35 · YES / NO / NOT GIVEN",
+          "note": "ถามความเห็นของผู้เขียน (ไม่ใช่ข้อเท็จจริง) — พิมพ์ YES / NO / NOT GIVEN",
+          "text": "Questions 31–35 · Do the following statements agree with the views of the writer? Write **YES** if the statement agrees with the views of the writer, **NO** if it contradicts the views of the writer, **NOT GIVEN** if it is impossible to say what the writer thinks about this.\n\n31. Before card networks emerged, consumer credit depended largely on personal familiarity or store-specific arrangements.\n32. Two-sided network effects make it relatively easy for small new rivals to overtake established card networks.\n33. Economists generally agree that capping interchange fees has clearly lowered retail prices for ordinary shoppers.\n34. Automated risk-scoring models have eliminated almost all card fraud worldwide.\n35. Established card networks still hold meaningful advantages in areas such as dispute resolution and cross-border payments.",
+          "placeholder": "31. \n32. \n33. \n34. \n35. "
+        },
+        {
+          "key": "a8",
+          "type": "text",
+          "label": "Questions 36–40 · Summary completion",
+          "note": "ตอบเป็นตัวอักษร A–J",
+          "text": "Questions 36–40 · Complete the summary using the list of words, **A–J**, below.\n\nCard networks often balance their two sides by offering consumers benefits such as **(36) ______**, while merchants pay most of the processing costs through the **(37) ______**. Once the underlying infrastructure is built, routing each additional transaction carries a very low **(38) ______**. Although instant bank-to-bank platforms are much cheaper for domestic transfers, the writer expects an **(39) ______** between these systems and traditional cards, partly because cards retain strengths in areas like **(40) ______**.\n\nA. marginal cost · B. interchange fee · C. annual profit · D. cashback rewards · E. uneasy coexistence · F. dispute resolution · G. total replacement · H. fixed cost · I. retail tax · J. paper billing",
+          "placeholder": "36. \n37. \n38. \n39. \n40. "
+        }
+      ],
+      "answerKey": "**Passage 1 — Urban Heat Islands: Cooling the Concrete City**\n1. TRUE — \"most pronounced not at midday but after sunset\" (after sunset = after dark)\n2. FALSE — แอร์ปล่อยความร้อนทิ้งออกสู่ถนน (\"discharge waste heat directly into street-level air\") ไม่ได้ช่วยลดอุณหภูมิข้างนอก\n3. NOT GIVEN — บทความพูดทั้งเรื่องอันตรายจากความร้อนกลางคืนและ ground-level ozone แต่ไม่เคยเทียบจำนวนผู้ป่วยเข้าโรงพยาบาลระหว่างสองอย่าง\n4. FALSE — cool roofs ลดอุณหภูมิในอาคาร \"without using any electricity\"\n5. TRUE — \"overly bright pavements can reflect heat onto pedestrians walking nearby if they are installed without overhead shade\"\n6. NOT GIVEN — บทความไม่ได้เปรียบเทียบค่าบำรุงรักษาของ planted terraces กับ reflective coatings เลย\n7. radiation\n8. winds\n9. blackouts\n10. ozone\n11. moisture\n12. cables\n13. treaties\n\n**Passage 2 — The Architecture of Sleep and Memory**\n14. iv — หักล้างความเชื่อเดิมว่า sleep เป็น passive shutdown\n15. iii — slow-wave sleep (facts/vocab) vs REM sleep (patterns/linking ideas)\n16. i — replay สัญญาณจาก hippocampus → outer cortex เพื่อเก็บถาวร\n17. ii — selective forgetting ตัดการเชื่อมโยงที่อ่อนแอเพื่อรีเซ็ตสมอง\n18. vi — ประโยชน์และข้อจำกัดของการงีบ + ข้อจำกัดของผลวิจัยในแล็บ (ix เป็นกับดัก: บอกแค่ \"some, though not all\")\n19. vii — แบ่งเวลาอ่านข้ามหลายวันแทนการ cramming ข้ามคืน\n20. B (Kenji Sato)\n21. C (Claire Lindholm)\n22. A (Miriam Okafor)\n23. B (Kenji Sato)\n24. ninety minutes\n25. outer cortex\n26. reaction time\n\n**Passage 3 — The Economics of Trust: How Payment Networks Built Scale**\n27. B — chicken-and-egg dilemma ระหว่างลูกค้ากับร้านค้า\n28. C — เร่งสร้างฐานผู้ถือบัตรให้ใหญ่พอที่จะชวนร้านค้าเข้าร่วม\n29. C — กำหนดมาตรฐานทางเทคนิคและส่งผ่านข้อความธุรกรรมระหว่างธนาคาร\n30. C — ลดโปรแกรมสะสมแต้ม/cashback หรือขึ้นค่าธรรมเนียมรายปี\n31. YES — \"shopkeeper lent to neighbours whose reputation was already known, or major department stores issued metal charge plates valid only within their own branches\"\n32. NO — \"smaller rivals find it exceedingly difficult to catch up\"\n33. NO — \"leaving economists divided over how much of the saving ultimately reaches ordinary shoppers\"\n34. NOT GIVEN — บอกแค่ว่าตรวจจับความเสี่ยง fraud ในเสี้ยววินาที แต่ไม่ได้บอกว่ากำจัด fraud เกือบหมดทั่วโลกแล้ว\n35. YES — \"Credit lines, dispute resolution and cross-border acceptance remain areas where established networks hold deep advantages\"\n36. D (cashback rewards)\n37. B (interchange fee)\n38. A (marginal cost)\n39. E (uneasy coexistence)\n40. F (dispute resolution)\n\n**แปลง raw → band (Academic Reading โดยประมาณ)**\n39–40 = 9.0 · 37–38 = 8.5 · 35–36 = 8.0 · 33–34 = 7.5 · 30–32 = 7.0 · 27–29 = 6.5 · 23–26 = 6.0 · 19–22 = 5.5 · 15–18 = 5.0 · 13–14 = 4.5"
+    },
     {
       "id": "i1211",
       "date": "11 ธ.ค.",

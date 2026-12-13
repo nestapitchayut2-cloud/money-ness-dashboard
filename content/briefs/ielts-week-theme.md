@@ -5,7 +5,38 @@
 
 ---
 
-## สัปดาห์ปัจจุบัน: 7 – 11 ธ.ค. 2026
+## สัปดาห์ปัจจุบัน: 14 – 18 ธ.ค. 2026
+
+✅ **เลือกโดย `sunday-english-lesson` อาทิตย์ 13 ธ.ค.** — ใช้ธีมนี้จันทร์ 14 ธ.ค. – ศุกร์ 18 ธ.ค.
+ℹ️ เสาร์-อาทิตย์ 19–20 ธ.ค. ไม่ใช่รอบ Shared Mock (อาทิตย์ 20 ธ.ค. = สัปดาห์ที่ 3 ของ ธ.ค. → Writing เต็มชุด) · **รอบถัดไป Shared Mock #4 = 2–3 ม.ค. 2027** (รอบตัดสินใจจองสอบของ Ness) → **ต้องสร้างชุดใน task วันอาทิตย์ 27 ธ.ค. (อีก 2 สัปดาห์)**
+📖 Sunday Mock 13 ธ.ค. = Reading เต็มชุด 3 passages / 40 ข้อ / 60 นาที (การ์ด `i1213mock` · โจทย์ที่สร้างขึ้น) — ถ้า Ness ส่งกลับมา จะได้ band Reading แรกก่อนเข้า ม.ค.
+
+**5 คำจาก vocab-list ที่ต้องใช้ให้ได้สัปดาห์นี้:** taken out of · waivers · reimbursements · remained constant · gradually
+**1 เรื่องที่ต้องแก้สัปดาห์นี้:** Writing Task 1 ต้องเก็บข้อมูลให้ครบทุกหมวดก่อนเริ่มเขียน (3 นาทีแรกติ๊ก checklist ทุกหมวด/ทุกแท่ง — ข้อผิดพลาดซ้ำ: พูดไม่ครบ 3 บริษัท และตก 2/4 หมวดรายได้) · พร้อมคง 3 นิสัยเดิม: ≥150 คำ + overview "Overall, ..." + proofread การสะกด 3 นาทีท้าย
+
+**ธีม:** ค่าธรรมเนียม interchange ของบัตรเครดิต 1–3% ใครได้เงินบ้าง — โครงสร้างเครือข่าย 4 ฝ่าย (issuer / acquirer / card network / merchant) และใครเป็นคนจ่ายค่า cashback จริงๆ
+**ทำไมธีมนี้:** ต่อยอดตรงจาก Reading Passage 3 วันอาทิตย์ (payment networks) และต่อสาย "ตัวกลางการเงินหาเงินยังไง" (broker → Nasdaq → rating agency → insurance float → card rails) · เข้ากับชีวิตประจำวันคนไทยและคอนเทนต์ The Money Ness (ค่ารูดบัตร / cashback / PromptPay) · ตรงรอบหมุน **T1 = bar chart**, **T2 = Two-part**, และ **Listening = S1** (เคลียร์คิวที่ตกไป 8 ธ.ค.)
+
+**Angle รายวัน:**
+| วัน | ใช้ธีมยังไง |
+|---|---|
+| จันทร์ (Reading) | บทความเรื่อง 4-party card network (issuing bank / acquiring bank / Visa-Mastercard / merchant): ค่าธรรมเนียม 1–3% แบ่งให้ใครเท่าไหร่ และทำไมบัตร rewards แพงกว่าบัตรเดบิต — morning brief ต้องหาบทความจริงที่เข้าถึงฟรีเอง ห้ามแต่ง URL |
+| อังคาร (Listening) | **เคลียร์คิว Listening S1** ตามรอบ (จบ S4 วันที่ 1 ธ.ค. → เริ่มรอบใหม่ที่ S1; อังคาร 8 ธ.ค. ไม่มี brief) + warm-up คลิปใหม่เรื่องบัตรเครดิต/การจ่ายเงินไร้เงินสด — **หมุนสำเนียงกลับ British หรือ Australian** (สัปดาห์ก่อนใช้ American) |
+| พุธ (Writing T1) | **Bar chart** (รอบหมุนถัดจาก line graph 9 ธ.ค.): เปรียบเทียบโครงสร้างค่าธรรมเนียมรับชำระเงิน หรือส่วนแบ่งวิธีชำระเงินตามกลุ่มอายุ/ประเทศ — ตัวเลขสมมติ ต้องบอกในโจทย์ · เน้นติ๊กครบทุกหมวด + ≥150 คำ + overview "Overall, ..." |
+| พฤหัส (Speaking) | Cue card (ชีวิตประจำวัน): Describe a purchase you made recently that you felt was good (or poor) value for money + P3: เงินสด vs บัตร/QR ใครได้ประโยชน์ใครเสียเปรียบ / ร้านค้าควรบวกค่ารูดบัตรกับลูกค้าไหม / การจ่ายแบบไร้เงินสดทำให้คนใช้จ่ายเกินตัวไหม (เน้นฝึก P3 ต่อเนื่อง 4–5 นาที ตาม milestone ธ.ค.) |
+| ศุกร์ (Writing T2) | **Two-part question** (จบรอบหมุนที่ 2 ครบ 5 แบบ): In many countries, card and mobile payments are rapidly replacing cash, yet small businesses complain about transaction fees. Why are digital payments becoming so dominant, and should governments cap the fees charged to merchants? |
+
+**Vocab เป้าหมายของสัปดาห์:** interchange fee · merchant · issuer · acquirer · transaction · surcharge · cashless · cap (v./n.)
+
+**ข้อมูลตั้งต้น:** ยังไม่ได้ตรวจตัวเลขอัตรา interchange ล่าสุดรายประเทศ — morning brief ต้องหาจากแหล่งจริงเอง ห้ามแต่งตัวเลข · ถ้าใช้ตัวเลขสมมติใน T1 ต้องบอกตรงๆ
+
+**Listening warm-up ของสัปดาห์นี้:** ยังไม่ได้เลือก — `morning-study-brief` จันทร์ 14 ธ.ค. ต้องเลือกคลิป 3–4 นาที ที่มี transcript จริง (**สำเนียง British หรือ Australian**) แล้วบันทึกลงตรงนี้
+
+**Backlog:** งานค้างตรวจ 56 การ์ด (13 ธ.ค.: รวม `i1213mock` · สัปดาห์ 7–11 ธ.ค. ออกโจทย์ 4/5 ขาด อ. Listening S1 · ส่งกลับตรวจ 0) · Shared Mock #3 ยังไม่ยืนยันว่าทำแล้ว
+
+---
+
+## สัปดาห์ก่อนหน้า: 7 – 11 ธ.ค. 2026 (เก็บไว้อ้างอิง — ออกโจทย์ 4/5 ขาด อ. Listening S1)
 
 ✅ **เลือกโดย `sunday-english-lesson` อาทิตย์ 6 ธ.ค.** — ใช้ธีมนี้จันทร์ 7 ธ.ค. – ศุกร์ 11 ธ.ค.
 ℹ️ เสาร์-อาทิตย์ 12–13 ธ.ค. ไม่ใช่รอบ Shared Mock (รอบ #4 = 2–3 ม.ค. 2570 → **สร้างชุดวันอาทิตย์ 27 ธ.ค.**) · อาทิตย์ 13 ธ.ค. = สัปดาห์ที่ 2 ของ ธ.ค. → Reading เต็มชุด
@@ -23,8 +54,8 @@
 | จันทร์ (Reading) | บทความว่าบริษัทประกันหาเงิน 2 ทาง: underwriting profit (เบี้ย > เคลม+ค่าใช้จ่าย) + ผลตอบแทนจากลงทุนเงิน float · combined ratio คืออะไร — morning brief ต้องหาบทความจริงที่เข้าถึงฟรีเอง ห้ามแต่ง URL |
 | อังคาร (Listening) | Listening **S1** ตามรอบ (S4 ทำแล้ว 1 ธ.ค. = ครบรอบที่ 2) — form completion เข้ากับธีมแบบฟอร์มเคลม/สมัครประกัน + warm-up คลิปใหม่เรื่องประกัน/ความเสี่ยง — **หมุนสำเนียงไป American หรือ Australian** (3 สัปดาห์หลังใช้ British) |
 | พุธ (Writing T1) | **Line graph** (รอบหมุนถึงคิว): เบี้ยประกันรับ vs เคลมที่จ่าย (และ/หรือ float สะสม) ของบริษัทประกันสมมติ 2015–2025 — ตัวเลขสมมติ ต้องบอกในโจทย์ · ต้อง ≥150 คำ + overview "Overall, ..." (ออกโจทย์แล้ว 9 ธ.ค. — การ์ด `i1209` · บริษัทสมมติ Harbourline) |
-| พฤหัส (Speaking) | Cue card: Describe something you did to protect yourself or your family against a risk + P3: ทำไมคนจำนวนมากไม่ซื้อประกัน / รัฐควรบังคับประกันสุขภาพไหม / ประกันทำให้คนประมาทขึ้นไหม (moral hazard) |
-| ศุกร์ (Writing T2) | **Advantages/Disadvantages** (รอบหมุนถึงคิว): In some countries, people are required by law to buy certain types of insurance, such as health or car insurance. Do the advantages of this outweigh the disadvantages? |
+| พฤหัส (Speaking) | Cue card: Describe something you did to protect yourself or your family against a risk + P3: ทำไมคนจำนวนมากไม่ซื้อประกัน / รัฐควรบังคับประกันสุขภาพไหม / ประกันทำให้คนประมาทขึ้นไหม (moral hazard) (ออกโจทย์แล้ว 10 ธ.ค. — การ์ด `i1210`) |
+| ศุกร์ (Writing T2) | **Advantages/Disadvantages** (รอบหมุนถึงคิว): In some countries, people are required by law to buy certain types of insurance, such as health or car insurance. Do the advantages of this outweigh the disadvantages? (ออกโจทย์แล้ว 11 ธ.ค. — การ์ด `i1211`) |
 
 **Vocab เป้าหมายของสัปดาห์:** premium · claim · underwriting · float · combined ratio · risk pooling · payout
 
@@ -40,7 +71,7 @@
   https://www.fool.com/investing/2026/06/13/how-insurance-companies-turn-their-premiums-into-b
   ข้อมูลในบทความ: float = เงินที่เก็บไว้จ่ายเคลม · Progressive investment income Q1 2026 = $917m (annualised ~$3.7B vs ~$3.58B ปี 2025) · Markel + Brookfield เลียนแบบโมเดล Berkshire · **ไม่มี combined ratio และไม่มีตัวเลข float ของ Berkshire** — ถ้าวันพุธต้องใช้ ต้องหาจากแหล่งจริงเพิ่ม
 
-**Backlog:** งานค้างตรวจ 53 การ์ด (9 ธ.ค.: รวม i1209 · อังคาร 8 ธ.ค. ไม่มี brief → Listening S1 ยังไม่ได้ออก) · Shared Mock #3 ยังไม่ยืนยันว่าทำแล้ว
+**Backlog:** งานค้างตรวจ 55 การ์ด (11 ธ.ค.: รวม i1211 · สัปดาห์นี้ออกโจทย์ 4/5 · 10 ธ.ค.: รวม i1210 · 9 ธ.ค.: รวม i1209 · อังคาร 8 ธ.ค. ไม่มี brief → Listening S1 ยังไม่ได้ออก) · Shared Mock #3 ยังไม่ยืนยันว่าทำแล้ว
 
 ---
 
@@ -243,7 +274,6 @@
 - ทำไมหุ้น dividend กับหุ้น growth ถึงเหมาะกับนักลงทุนคนละแบบ
 - Buy now, pay later (BNPL) หาเงินจากใคร — ร้านค้าหรือผู้ซื้อ
 - ผู้ออก stablecoin หาเงินจากดอกเบี้ยพันธบัตรที่ค้ำเหรียญ
-- ค่าธรรมเนียม interchange ของบัตรเครดิต 1–3% ใครได้เงินบ้าง
 - โปรแกรมสะสมไมล์ของสายการบิน — ขายไมล์ทำเงินมากกว่าขายตั๋ว?
 - Take rate ของแพลตฟอร์ม ride-hailing / food delivery (เช่น Grab)
 
@@ -262,4 +292,5 @@
 - ต้นทุนไฟฟ้าของ AI data center (16–20 พ.ย. 2026 — ออกโจทย์ครบ 5/5)
 - Nasdaq หารายได้จากอะไรบ้าง (23–27 พ.ย. 2026 — ออกโจทย์ครบ 5/5)
 - Credit rating agency (S&P, Moody's, Fitch) หากินยังไงและมีอำนาจแค่ไหน (30 พ.ย.–4 ธ.ค. 2026 — ออกโจทย์ครบ 5/5)
-- ทำไม insurance ถึงเป็นธุรกิจ "เงินลอยตัว" (float) (7–11 ธ.ค. 2026 — สัปดาห์ปัจจุบัน)
+- ทำไม insurance ถึงเป็นธุรกิจ "เงินลอยตัว" (float) (7–11 ธ.ค. 2026 — ออกโจทย์ 4/5 ขาด อ. Listening S1)
+- ค่าธรรมเนียม interchange ของบัตรเครดิต 1–3% ใครได้เงินบ้าง (14–18 ธ.ค. 2026 — สัปดาห์ปัจจุบัน)
