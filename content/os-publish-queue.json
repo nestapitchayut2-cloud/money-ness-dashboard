@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13 09:05",
+  "updated": "2026-12-13 17:47",
   "platforms": {
     "fb": {
       "name": "Facebook Page",
@@ -38,19 +38,29 @@
         "ig",
         "tt"
       ],
-      "status": "ready",
-      "approved": false,
+      "status": "published",
+      "approved": true,
       "scheduled_at": "",
       "created_at": "2026-12-13 09:05",
-      "updated_at": "2026-12-13 09:05",
-      "published_at": "",
+      "updated_at": "2026-12-13 17:47",
+      "published_at": "2026-12-13 17:47",
       "slide_count": 1,
       "previews": [
+        "media-outbox/quote-card_04_money-1213/card_04_money-ig.jpg",
         "media-outbox/quote-card_04_money-1213/card_04_money.png"
       ],
       "caption_fb": "\"เหลือเท่าไหร่ค่อยเก็บ\" มักแปลว่าไม่เหลือ\nกลับลำดับใหม่ — พอเงินเข้า หักเข้าเงินเก็บทันที แล้วค่อยใช้ส่วนที่เหลือ\n\n#การเงิน #ออมเงิน #payyourselffirst #วางแผนการเงิน #คำคม #ข้อคิด #คำคมสอนใจ #พัฒนาตัวเอง #themoneyness",
       "caption_ig": "\"เหลือเท่าไหร่ค่อยเก็บ\" มักแปลว่าไม่เหลือ\nกลับลำดับใหม่ — พอเงินเข้า หักเข้าเงินเก็บทันที แล้วค่อยใช้ส่วนที่เหลือ\n\n#การเงิน #ออมเงิน #payyourselffirst #วางแผนการเงิน #คำคม #ข้อคิด #คำคมสอนใจ #พัฒนาตัวเอง #themoneyness",
-      "results": {}
+      "results": {
+        "tt": {
+          "platform": "tt",
+          "post_id": "p_inbox_url~v2.7718738017841825793",
+          "mode": "photo_inbox",
+          "slides": 1,
+          "status": "SEND_TO_USER_INBOX",
+          "url": "เปิดแอป TikTok หลัก → Inbox (กล่องข้อความ) → System notifications เพื่อเลือกเพลงแล้วโพสต์!"
+        }
+      }
     },
     {
       "id": "quote-card_04_money-1212",
