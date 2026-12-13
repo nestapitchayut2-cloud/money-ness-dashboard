@@ -52,13 +52,16 @@
       "caption_fb": "\"เหลือเท่าไหร่ค่อยเก็บ\" มักแปลว่าไม่เหลือ\nกลับลำดับใหม่ — พอเงินเข้า หักเข้าเงินเก็บทันที แล้วค่อยใช้ส่วนที่เหลือ\n\n#การเงิน #ออมเงิน #payyourselffirst #วางแผนการเงิน #คำคม #ข้อคิด #คำคมสอนใจ #พัฒนาตัวเอง #themoneyness",
       "caption_ig": "\"เหลือเท่าไหร่ค่อยเก็บ\" มักแปลว่าไม่เหลือ\nกลับลำดับใหม่ — พอเงินเข้า หักเข้าเงินเก็บทันที แล้วค่อยใช้ส่วนที่เหลือ\n\n#การเงิน #ออมเงิน #payyourselffirst #วางแผนการเงิน #คำคม #ข้อคิด #คำคมสอนใจ #พัฒนาตัวเอง #themoneyness",
       "results": {
-        "tt": {
-          "platform": "tt",
-          "post_id": "p_inbox_url~v2.7718738017841825793",
-          "mode": "photo_inbox",
+        "fb": {
+          "platform": "fb",
+          "post_id": "100488735895510_1158647433423303",
+          "url": "https://www.facebook.com/100488735895510_1158647433423303"
+        },
+        "ig": {
+          "platform": "ig",
+          "post_id": "18133059874842372",
           "slides": 1,
-          "status": "SEND_TO_USER_INBOX",
-          "url": "เปิดแอป TikTok หลัก → Inbox (กล่องข้อความ) → System notifications เพื่อเลือกเพลงแล้วโพสต์!"
+          "url": "https://www.instagram.com/p/Dg4svYkAUMo/"
         }
       }
     },
@@ -96,11 +99,11 @@
         "ig",
         "tt"
       ],
-      "status": "scheduled",
-      "approved": true,
-      "scheduled_at": "2026-12-13 19:00",
+      "status": "ready",
+      "approved": false,
+      "scheduled_at": "",
       "created_at": "2026-12-12 18:51",
-      "updated_at": "2026-12-13 17:47",
+      "updated_at": "2026-12-12 18:51",
       "published_at": "",
       "slide_count": 1,
       "previews": [
