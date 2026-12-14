@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-14 08:39",
+  "updated": "2026-12-14 08:40",
   "posts": [
+    {
+      "id": "quote-card_05_biz-1214",
+      "title": "💬 การ์ดคำคม #5 — แก้ปัญหาเดียวให้ดีกว่าใคร",
+      "kind": "quote",
+      "published_at": "2026-12-14 08:40",
+      "date": "2026-12-14",
+      "platforms": {
+        "tt": {
+          "platform": "tt",
+          "post_id": "p_inbox_url~v2.7718968343046277172",
+          "mode": "photo_inbox",
+          "slides": 1,
+          "status": "SEND_TO_USER_INBOX",
+          "url": "เปิดแอป TikTok หลัก → Inbox (กล่องข้อความ) → System notifications เพื่อเลือกเพลงแล้วโพสต์!"
+        }
+      },
+      "stats": {},
+      "notes": ""
+    },
     {
       "id": "quote-card_04_money-1213",
       "title": "💬 การ์ดคำคม #4 — ออมก่อนใช้",
