@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-15 22:31",
+  "updated": "2026-12-15 22:55",
   "posts": [
+    {
+      "id": "w6-story-silent",
+      "title": "🎹 [Story · วิธี 2] Build the Umbrella Before It Rains · Journal Entry #03",
+      "kind": "video",
+      "published_at": "2026-12-15 22:55",
+      "date": "2026-12-15",
+      "platforms": {
+        "yt": {
+          "platform": "yt",
+          "post_id": "gu17qsgcE_s",
+          "privacy": "unlisted",
+          "thumbnail_set": true,
+          "url": "https://youtu.be/gu17qsgcE_s"
+        }
+      },
+      "stats": {},
+      "notes": ""
+    },
     {
       "id": "w6-carousel",
       "title": "🇬🇧 Before Investing, Fix These \"2 Leaks\" First · English Journal (7 Slides)",
