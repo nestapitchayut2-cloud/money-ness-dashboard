@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-15 22:03",
+  "updated": "2026-12-15 22:08",
   "posts": [
+    {
+      "id": "w6-carousel",
+      "title": "🇬🇧 Before Investing, Fix These \"2 Leaks\" First · English Journal (7 Slides)",
+      "kind": "carousel",
+      "published_at": "2026-12-15 22:08",
+      "date": "2026-12-15",
+      "platforms": {
+        "tt": {
+          "platform": "tt",
+          "post_id": "p_inbox_url~v2.7719547116290951188",
+          "mode": "photo_inbox",
+          "slides": 7,
+          "status": "PROCESSING_DOWNLOAD",
+          "url": "เปิดแอป TikTok หลัก → Inbox (กล่องข้อความ) → System notifications เพื่อเลือกเพลงแล้วโพสต์!"
+        }
+      },
+      "stats": {},
+      "notes": ""
+    },
     {
       "id": "quote-card_06_biz-1215",
       "title": "💬 การ์ดคำคม #6 — ลูกค้าจ่ายให้ตัวเองที่ดีขึ้น",
