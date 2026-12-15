@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15 22:57",
+  "updated": "2026-12-15 23:20",
   "platforms": {
     "fb": {
       "name": "Facebook Page",
@@ -28,6 +28,49 @@
     }
   },
   "jobs": [
+    {
+      "id": "w6-story-35mm",
+      "title": "🎞️ [Style 2 · 35mm Film] Build the Umbrella Before It Rains · 35mm Film Cut (30s)",
+      "kind": "video",
+      "media_kind": "video",
+      "platforms": [
+        "fb",
+        "ig",
+        "tt",
+        "yt"
+      ],
+      "status": "ready",
+      "approved": false,
+      "scheduled_at": "",
+      "created_at": "2026-12-15 23:20",
+      "updated_at": "2026-12-15 23:20",
+      "published_at": "",
+      "slide_count": 1,
+      "previews": [
+        "media-outbox/w6-story-35mm/frame-1.png"
+      ],
+      "caption_fb": "เคยสงสัยไหมครับว่าทำไมหลายคนตั้งใจลงทุนแทบตาย แต่พอร์ตไม่เคยโตสักที?\n\nเรื่องสั้น 30 วินาทีนี้เล่าแทนคำตอบครับ — ก่อนวิ่งหาผลตอบแทนสูงๆ ลองเช็คก่อนว่าเรามี \"ร่มกันชน\" หรือยัง (เงินสำรองฉุกเฉิน + ปิดหนี้ดอก 16–25%)\n\nเพราะวันไหนฝนตก รถเสีย หรือมีเหตุฉุกเฉิน ถ้าไม่มีเงินสำรอง เราก็จะถูกบังคับให้รูดบัตรหรือจำใจขายพอร์ตตอนขาดทุนอยู่ดี\n\nสร้างร่มไว้ก่อนวันที่ฝนจะตกครับ ☔\n\n📌 Entry #03 · Saved (ตอนหน้า: เงินก้อนแรก 10,000 บาท เก็บไว้ที่ไหนดี? กดติดตามไว้ได้เลยครับ)\n\n#TheMoneyNess #EnglishJournal #PersonalFinance #EmergencyFund #การเงิน\n\n#TheMoneyNess #EnglishJournal #PersonalFinance #EmergencyFund #การเงิน",
+      "caption_ig": "Build the umbrella before it rains. ☔\nสร้างร่ม… ก่อนวันที่ฝนจะตก\n\nBefore chasing returns, fix the 2 quiet leaks:\n1. No emergency buffer (ไม่มีเงินสำรอง)\n2. High-interest debt 16–25% (หนี้ดอกแพง)\n\nQuiet 30-sec 35mm journal story 🎹\n📌 Entry #03 · Saved\n👉 Follow for Entry #04: Where to park your first 10,000 baht.\n\n#TheMoneyNess #EnglishJournal #PersonalFinance #EmergencyFund #การเงิน\n\n#TheMoneyNess #EnglishJournal #PersonalFinance #EmergencyFund #การเงิน",
+      "results": {}
+    },
+    {
+      "id": "style-samples",
+      "title": "🎨 [PREVIEW ONLY] เลือกสไตล์ภาพประกอบ 4 แบบ (Style 1–4)",
+      "kind": "preview",
+      "media_kind": "image",
+      "platforms": [],
+      "status": "ready",
+      "approved": false,
+      "scheduled_at": "",
+      "created_at": "2026-12-15 23:11",
+      "updated_at": "2026-12-15 23:11",
+      "published_at": "",
+      "slide_count": 2,
+      "previews": [],
+      "caption_fb": "ตัวอย่างภาพ 4 สไตล์สำหรับเทียบเลือก (ดูภาพอย่างเดียว ไม่ต้องกดโพสต์ครับ — ชอบเลขไหนพิมพ์บอกได้เลย: 1 / 2 / 3 / 4 หรือ 0 สีน้ำเดิม)",
+      "caption_ig": "Style 1: Minimal Ink | Style 2: 35mm Film | Style 3: Editorial Collage | Style 4: Cozy Lo-Fi Comic",
+      "results": {}
+    },
     {
       "id": "w6-story-silent",
       "title": "🎹 [Story · วิธี 2] Build the Umbrella Before It Rains · Journal Entry #03",
