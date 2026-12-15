@@ -15,6 +15,18 @@
           "slides": 7,
           "status": "PROCESSING_DOWNLOAD",
           "url": "เปิดแอป TikTok หลัก → Inbox (กล่องข้อความ) → System notifications เพื่อเลือกเพลงแล้วโพสต์!"
+        },
+        "fb": {
+          "platform": "fb",
+          "post_id": "100488735895510_1161056903182356",
+          "slides": 7,
+          "url": "https://www.facebook.com/100488735895510_1161056903182356"
+        },
+        "ig": {
+          "platform": "ig",
+          "post_id": "18136647625749187",
+          "slides": 7,
+          "url": "https://www.instagram.com/p/Dg-UJuHoxJN/"
         }
       },
       "stats": {},
