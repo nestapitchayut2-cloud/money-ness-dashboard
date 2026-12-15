@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "ieltsInfo": {
     "goal": "IELTS Academic · เป้า Overall 7.0+ (ไม่มีพาร์ทต่ำกว่า 6.5) · สอบ ~ก.พ. 2027",
     "theme": "ค่าธรรมเนียม interchange บัตรเครดิต 1–3% ใครได้เงินบ้าง (14–18 ธ.ค.)"
@@ -27,6 +27,53 @@
     }
   ],
   "ieltsTasks": [
+    {
+      "id": "i1215",
+      "date": "15 ธ.ค.",
+      "day": "อังคาร",
+      "part": "Listening",
+      "title": "Section 1 — Birmingham Exhibition (ielts-up.com Sample #14, Note Completion 10 ข้อ + dictation 5 ประโยค)",
+      "brief": "morning-brief-15dec2026.md",
+      "url": "https://ielts-up.com/listening/ielts-listening-sample-14.1.html",
+      "warmup": {
+        "mode": "ฟังซ้ำ + จดคำที่ยังจับไม่ได้",
+        "clip": "How would you like to pay? — BBC Learning English, 6 Minute English EP 160211 (Alice & Neil · สำเนียง British · ~6 นาที · fallback)",
+        "url": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english/ep-160211",
+        "steps": [
+          "ฟังเต็มทั้งคลิปอีกรอบ ยังไม่เปิด transcript (เก็บไว้วันพุธ)",
+          "จดคำ/วลีที่ยังจับไม่ได้อย่างน้อย 5 จุด — เขียนเสียงที่ได้ยินไว้ก่อน แม้ยังสะกดไม่ถูก",
+          "เทียบกับคำที่จดไว้เมื่อวาน — จับรายละเอียดเรื่อง contactless / tap-and-go / fraud ได้ชัดขึ้นไหม และสังเกตคำที่โยงกับธีมสัปดาห์ (transaction / cashless / merchant)",
+          "เก็บโน้ตไว้เช็กกับ transcript พรุ่งนี้ (วันพุธ)"
+        ]
+      },
+      "sections": [
+        {
+          "key": "a1",
+          "type": "text",
+          "label": "Questions 1–10 · NOTE COMPLETION",
+          "note": "เปิดเสียง https://ielts-up.com/listening/14.1.mp3 (หรือกด play จากหน้าโจทย์) ฟังรอบเดียว ห้ามหยุด ห้ามย้อน · Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer · สะกดผิด = ผิดทั้งข้อ",
+          "text": "**BIRMINGHAM EXHIBITION**\n\n- Open in: **(1) ______**\n- Length of exhibition: **(2) ______**\n- A wide range of manufacturers will be showcased.\n- Some cars are available to observe and others are for **(3) ______**.\n- The **(4) ______** is prohibited to take into the museum.\n- Every ticket includes one free photo.\n- Price of the ticket: **(5) ______** £ (in advance)\n- Transfer to Mark **(6) ______** (Box Office Manager)\n- Held in the **(7) ______** Palace this year\n- Not far from **(8) ______**\n- Website: www.**(9) ______**.com\n- Best way to contact: **(10) ______**\n\n💡 ก่อนกด play ใช้ 30 วินาทีอ่านโน้ตให้ครบ เดาชนิดคำทุกช่อง (เดือน / ระยะเวลา / กิจกรรม / สิ่งของ / ตัวเลข / นามสกุล / ชื่อสถานที่ / เว็บไซต์) — จับตาชื่อสกุลที่สะกดให้ฟังในข้อ 6 และ British spelling ในข้อ 8, 10\n\n⚠️ ข้อความในโน้ตเรียบเรียงจากหน้าโจทย์ต้นทาง ถ้าต่างกันให้ยึดหน้า ielts-up.com",
+          "placeholder": "1. \n2. \n3. \n4. \n5. \n6. \n7. \n8. \n9. \n10. "
+        },
+        {
+          "key": "a2",
+          "type": "text",
+          "label": "🎙️ Dictation (5 ประโยค)",
+          "note": "ทำหลังตอบครบ 10 ข้อ · ฟังช่วงครึ่งหลังของคลิป (เนื้อหาข้อ 6–9) ตั้งแต่ Events Coordinator บอกว่าจะโอนสายให้ Box Office Manager (Mark ...) จนถึงคำถามของ Julie เรื่องหาข้อมูลบนอินเทอร์เน็ต · ย้อนฟังได้ไม่จำกัด เขียนครบทุกคำทุกเครื่องหมาย",
+          "text": "💡 ระวังการสะกดชื่อสกุล, renovations, city centre, particularly, และโครงสร้าง neither ... nor ...",
+          "placeholder": "1. \n2. \n3. \n4. \n5. "
+        },
+        {
+          "key": "a3",
+          "type": "text",
+          "label": "🎧 Warm-up — คำที่ยังจับไม่ได้",
+          "note": "จดอย่างน้อย 5 จุดจากคลิป How would you like to pay? (BBC 6 Minute English EP 160211)",
+          "text": "เขียนเสียงที่ได้ยิน + เดาความหมายจากบริบท (ยังไม่เปิด transcript)",
+          "placeholder": "1. \n2. \n3. \n4. \n5. "
+        }
+      ],
+      "answerKey": "**Questions 1–10**\n1. July\n2. three days (รับ 3 days)\n3. test driving — 2 คำพอดี ระวังอย่าตก -ing\n4. camera\n5. 110 — ไม่ต้องเขียน £ ซ้ำเพราะมีอยู่หลังช่องว่างแล้ว\n6. Edgeworth — สะกดให้ฟังทีละตัว E-D-G-E-W-O-R-T-H\n7. Summer — ไม่ต้องเขียน Palace ซ้ำเพราะอยู่ในโน้ตแล้ว\n8. city centre (รับ city center)\n9. directions — ระวังตัว s ท้ายคำ\n10. enquiring online — ระวังสะกด enquiring\n\n**Dictation** (ช่วงข้อ 6–9 · อ้างอิง transcript ชุด Birmingham Exhibition จาก engnovate.com / ieltsonlinetests.com)\n1. Yes, of course, Madam. I'll transfer you to the Box Office Manager, Mark Edgeworth, that's E-D-G-E-W-O-R-T-H, and he will probably need to take your credit card details and some personal details.\n2. Yes, that's fine. Before you transfer me, I just need to ask a few more questions. Will the exhibition be held in the Birmingham Exhibition Centre? I think that's where I went last time.\n3. No, Madam, the Birmingham Exhibition Centre is currently undergoing some renovations, so this year all exhibitions will be held in the Summer Palace.\n4. Well, it's not too far from city centre. Once you're in the centre, you should be able to find signs for the palace. If not, most people in Birmingham will be able to direct you.\n5. Hmm... neither my husband nor I am particularly good with directions. Is there anywhere I can find this information on the Internet?\n\nจุดที่มักพลาด: Edgeworth · credit card details · currently undergoing · renovations · city centre · particularly · neither ... nor ... (nor I am) · directions"
+    },
     {
       "id": "i1214",
       "date": "14 ธ.ค.",
