@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-15",
   "items": [
     {
       "word": "evaluation fee",
@@ -143,6 +143,54 @@
       "word": "paraphrase",
       "meaning": "เขียนใหม่ด้วยคำอื่นแต่ความหมายเดิม (ห้ามพูดประโยคเดิมซ้ำ)",
       "example": "\"The conclusion should paraphrase the thesis, not repeat it word for word\"",
+      "cat": "IELTS"
+    },
+    {
+      "word": "outweigh",
+      "meaning": "มีน้ำหนักมากกว่า / สำคัญกว่า (ใช้ในโจทย์ Advantages/Disadvantages)",
+      "example": "\"For most savers, the low fees of index funds outweigh the lack of downside protection.\"",
+      "cat": "IELTS"
+    },
+    {
+      "word": "outperform",
+      "meaning": "ทำผลงาน/ผลตอบแทนได้ดีกว่า (ชนะตลาดหรือดัชนีอ้างอิง)",
+      "example": "\"Most actively managed funds fail to outperform the market over a ten-year period.\"",
+      "cat": "IELTS"
+    },
+    {
+      "word": "benchmark",
+      "meaning": "ดัชนีอ้างอิง / เกณฑ์มาตรฐานสำหรับวัดผลตอบแทน",
+      "example": "\"An S&P 500 index fund simply tracks its benchmark rather than picking individual stocks.\"",
+      "cat": "IELTS"
+    },
+    {
+      "word": "passive investing",
+      "meaning": "การลงทุนเชิงรับ (ซื้อกองทุนตามดัชนี ถือยาว ไม่เลือกหุ้นแข่งตลาด)",
+      "example": "\"Passive investing allows beginners to grow their savings without paying high management fees.\"",
+      "cat": "IELTS"
+    },
+    {
+      "word": "expense ratio",
+      "meaning": "อัตราส่วนค่าใช้จ่ายรายปีของกองทุน (หักจากผลตอบแทนอัตโนมัติ)",
+      "example": "\"Index funds typically charge a much lower expense ratio than actively managed funds.\"",
+      "cat": "IELTS"
+    },
+    {
+      "word": "downside protection",
+      "meaning": "การป้องกันความเสี่ยงขาลง (ช่วยลดขาดทุนช่วงตลาดตก)",
+      "example": "\"Index funds offer no downside protection during a sudden market crash.\"",
+      "cat": "IELTS"
+    },
+    {
+      "word": "portfolio",
+      "meaning": "พอร์ตการลงทุน (สะกด p-o-r-t-f-o-l-i-o ไม่ใช่ port forio)",
+      "example": "\"Never use your emergency fund to build a long-term investment portfolio.\"",
+      "cat": "IELTS"
+    },
+    {
+      "word": "sustainable",
+      "meaning": "ยั่งยืน / เติบโตได้ต่อเนื่องระยะยาว (adj. สะกด s-u-s-t-a-i-n-a-b-l-e)",
+      "example": "\"Investing in a broad, sustainable market rewards patient investors over time.\"",
       "cat": "IELTS"
     },
     {
