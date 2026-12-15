@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-15 22:55",
+  "updated": "2026-12-15 22:57",
   "posts": [
     {
       "id": "w6-story-silent",
       "title": "🎹 [Story · วิธี 2] Build the Umbrella Before It Rains · Journal Entry #03",
       "kind": "video",
-      "published_at": "2026-12-15 22:55",
+      "published_at": "2026-12-15 22:57",
       "date": "2026-12-15",
       "platforms": {
         "yt": {
@@ -21,6 +21,17 @@
           "mode": "inbox",
           "status": "SEND_TO_USER_INBOX",
           "url": "https://www.tiktok.com/tiktokstudio"
+        },
+        "fb": {
+          "platform": "fb",
+          "post_id": "4723867261267119",
+          "url": "https://www.facebook.com/100488735895510/videos/4723867261267119"
+        },
+        "ig": {
+          "platform": "ig",
+          "post_id": "18132274517511500",
+          "slides": 1,
+          "url": "https://www.instagram.com/reel/Dg-Zrq3NbLS/"
         }
       },
       "stats": {},
