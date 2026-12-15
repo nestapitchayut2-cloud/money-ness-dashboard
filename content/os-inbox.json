@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-15",
   "ideas": [
+    {
+      "id": "mobile-20261215-215744",
+      "week": "2026-12-15",
+      "grade": "yellow",
+      "flavor": "กลไก",
+      "stream": "flagship",
+      "title": "@everyone เหมือนเราคุย Format ในการทำโพสต์ตัว 7 สไลด์ว่าจะต้องเป็นภาษาอังกฤษเป็นหลักและมีคำแปลอธิบายภาษาไทยควบคู่ไม่ใช่หรอ",
+      "why": "ไอเดียจากมือถือ (Discord #ideas-content)",
+      "source": "Discord #ideas-content"
+    },
     {
       "id": "news-2026-12-05-01",
       "week": "2026-12-05",
