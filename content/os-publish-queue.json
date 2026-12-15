@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15 08:39",
+  "updated": "2026-12-15 21:49",
   "platforms": {
     "fb": {
       "name": "Facebook Page",
@@ -38,19 +38,32 @@
         "ig",
         "tt"
       ],
-      "status": "ready",
-      "approved": false,
+      "status": "published",
+      "approved": true,
       "scheduled_at": "",
       "created_at": "2026-12-15 08:39",
-      "updated_at": "2026-12-15 08:39",
-      "published_at": "",
+      "updated_at": "2026-12-15 21:49",
+      "published_at": "2026-12-15 21:49",
       "slide_count": 1,
       "previews": [
+        "media-outbox/quote-card_06_biz-1215/card_06_biz-ig.jpg",
         "media-outbox/quote-card_06_biz-1215/card_06_biz.png"
       ],
       "caption_fb": "คนไม่ได้ซื้อสว่าน เขาซื้อ \"รูบนผนัง\"\nถ้าอธิบายสินค้าได้แต่ฟีเจอร์ ลองเปลี่ยนมาเล่าว่าชีวิตลูกค้าจะเปลี่ยนไปยังไง\n\n#ธุรกิจ #การตลาด #ขายของออนไลน์ #branding #คำคม #ข้อคิด #คำคมสอนใจ #พัฒนาตัวเอง #themoneyness",
       "caption_ig": "คนไม่ได้ซื้อสว่าน เขาซื้อ \"รูบนผนัง\"\nถ้าอธิบายสินค้าได้แต่ฟีเจอร์ ลองเปลี่ยนมาเล่าว่าชีวิตลูกค้าจะเปลี่ยนไปยังไง\n\n#ธุรกิจ #การตลาด #ขายของออนไลน์ #branding #คำคม #ข้อคิด #คำคมสอนใจ #พัฒนาตัวเอง #themoneyness",
-      "results": {}
+      "results": {
+        "fb": {
+          "platform": "fb",
+          "post_id": "100488735895510_1161042006517179",
+          "url": "https://www.facebook.com/100488735895510_1161042006517179"
+        },
+        "ig": {
+          "platform": "ig",
+          "post_id": "17964045078272052",
+          "slides": 1,
+          "url": "https://www.instagram.com/p/Dg-SADno-Lv/"
+        }
+      }
     },
     {
       "id": "quote-card_05_biz-1214",
