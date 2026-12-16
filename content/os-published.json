@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-16 09:27",
+  "updated": "2026-12-16 09:28",
   "posts": [
     {
       "id": "market-btc-1216",
       "title": "📊 [Market Journal] BTC/USDT Wave 2 Test — $45,906 Trigger vs $43,675 Support (4 Slides)",
       "kind": "carousel",
-      "published_at": "2026-12-16 09:27",
+      "published_at": "2026-12-16 09:28",
       "date": "2026-12-16",
       "platforms": {
         "tt": {
@@ -15,6 +15,19 @@
           "slides": 4,
           "status": "SEND_TO_USER_INBOX",
           "url": "เปิดแอป TikTok หลัก → Inbox (กล่องข้อความ) → System notifications เพื่อเลือกเพลงแล้วโพสต์!"
+        },
+        "fb": {
+          "platform": "fb",
+          "post_id": "100488735895510_1161540579800655",
+          "slides": 4,
+          "url": "https://www.facebook.com/100488735895510_1161540579800655"
+        },
+        "ig": {
+          "platform": "ig",
+          "post_id": "18114173261218584",
+          "slides": 4,
+          "thumbnail_set": false,
+          "url": "https://www.instagram.com/p/Dg_h8CKo7Pb/"
         }
       },
       "stats": {},
