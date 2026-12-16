@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16 15:02",
+  "updated": "2026-12-16 15:40",
   "platforms": {
     "fb": {
       "name": "Facebook Page",
@@ -185,8 +185,8 @@
       "approved": true,
       "scheduled_at": "",
       "created_at": "2026-12-16 08:30",
-      "updated_at": "2026-12-16 15:02",
-      "published_at": "2026-12-16 15:02",
+      "updated_at": "2026-12-16 15:40",
+      "published_at": "2026-12-16 15:40",
       "slide_count": 1,
       "previews": [
         "media-outbox/costco-ep01/cover-costco-ep01.png",
@@ -204,10 +204,10 @@
         },
         "ig": {
           "platform": "ig",
-          "post_id": "18149888425601628",
+          "post_id": "17919514941516150",
           "slides": 1,
-          "thumbnail_set": false,
-          "url": "https://www.instagram.com/reel/DhAIET7x2CC/"
+          "thumbnail_set": true,
+          "url": "https://www.instagram.com/reel/DhAMbs2sE83/"
         },
         "tt": {
           "platform": "tt",

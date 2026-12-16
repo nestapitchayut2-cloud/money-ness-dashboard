@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16 15:02",
+  "updated": "2026-12-16 15:40",
   "posts": [
     {
       "id": "market-btc-1216",
@@ -37,7 +37,7 @@
       "id": "costco-ep01",
       "title": "Costco's $5.9B Secret: Why 64% of Profit Comes From a Card (Learn English)",
       "kind": "video",
-      "published_at": "2026-12-16 15:02",
+      "published_at": "2026-12-16 15:40",
       "date": "2026-12-16",
       "platforms": {
         "yt": {
@@ -62,10 +62,10 @@
         },
         "ig": {
           "platform": "ig",
-          "post_id": "18149888425601628",
+          "post_id": "17919514941516150",
           "slides": 1,
-          "thumbnail_set": false,
-          "url": "https://www.instagram.com/reel/DhAIET7x2CC/"
+          "thumbnail_set": true,
+          "url": "https://www.instagram.com/reel/DhAMbs2sE83/"
         }
       },
       "stats": {},
