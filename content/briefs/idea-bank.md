@@ -125,3 +125,24 @@
 - คลิปยาว YouTube: **Life Design EP.1** (`series-life-design/01-มิติชีวิตคืออะไร.md`) ใช้บรรยากาศนั่งริมหน้าต่างถือไมค์จิ๋วแบบนี้เลย
 
 **เหมาะกับ:** The Money Ness (Human Connection / Life Design / English Journal · เติมพลังฝั่งความรู้สึกคู่กับฝั่ง 2D หุ้น/การเงิน)
+
+
+---
+
+### 💡 [2026-12-16 10:59] psych-money-ep02
+**บันทึก:** 2026-12-16 10:59 (Discord) | **Status:** ⏳ รอทำ
+
+psych-money-ep02
+
+
+---
+
+### 💡 #007 — ต่อยอด `quant-trading-math` (`qtmath`): ตรวจสุขภาพ Edge ของ EA/พอร์ต + คอนเทนต์ Quant Finance
+**บันทึก:** 16 ธ.ค. 2569 (Discord `#ideas-content`) | **Status:** ⏳ เก็บไว้อนาคต (ลง MCP `quant-math` ไว้พร้อมใช้แล้ว)
+**Source:** `https://github.com/51bodila/quant-trading-math`
+
+**แผนต่อยอดในอนาคต (Option 2 + ไอเดียของเนส):**
+1. **🪙 Gold EA & Portfolio Edge Audit (Read-Only):** ดึงประวัติเทรด/Backtest CSV ของ EA v67/v68 และพอร์ต BTC มารัน **`qtmath-check`** (`Deflated Sharpe Ratio`, Sharpe Significance, VaR, Fractional Kelly) เช็คว่า Edge เป็นของจริงหรือไม่ + ปรับ Risk/Lot Sizing ด้วยสถิติ
+2. **🎬 The Money Ness Content Series (Quant Math in Plain English):** ย่อยสูตรดังเช่น *Kelly Criterion*, *Volatility Drag*, *Expected Value* เป็นคลิป 2D สั้น / Carousel 2 ภาษา
+3. **🍁 Canada Data Analytics Portfolio:** ทำ Financial Risk & Strategy Validation Report (Python + `qtmath`) ขึ้น GitHub เป็นผลงานสาย Data Analytics
+
