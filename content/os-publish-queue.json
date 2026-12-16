@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16 09:48",
+  "updated": "2026-12-16 10:49",
   "platforms": {
     "fb": {
       "name": "Facebook Page",
@@ -126,11 +126,11 @@
         "ig",
         "tt"
       ],
-      "status": "ready",
-      "approved": false,
-      "scheduled_at": "",
+      "status": "scheduled",
+      "approved": true,
+      "scheduled_at": "2026-12-17 19:00",
       "created_at": "2026-12-16 09:02",
-      "updated_at": "2026-12-16 09:03",
+      "updated_at": "2026-12-16 10:49",
       "published_at": "",
       "slide_count": 7,
       "previews": [
