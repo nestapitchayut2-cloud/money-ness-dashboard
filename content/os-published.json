@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-16 08:40",
+  "updated": "2026-12-16 08:41",
   "posts": [
     {
       "id": "costco-ep01",
       "title": "Costco's $5.9B Secret: Why 64% of Profit Comes From a Card (Learn English)",
       "kind": "video",
-      "published_at": "2026-12-16 08:40",
+      "published_at": "2026-12-16 08:41",
       "date": "2026-12-16",
       "platforms": {
         "yt": {
@@ -21,6 +21,17 @@
           "mode": "inbox",
           "status": "SEND_TO_USER_INBOX",
           "url": "https://www.tiktok.com/tiktokstudio"
+        },
+        "fb": {
+          "platform": "fb",
+          "post_id": "1526389049385406",
+          "url": "https://www.facebook.com/100488735895510/videos/1526389049385406"
+        },
+        "ig": {
+          "platform": "ig",
+          "post_id": "18046672097656899",
+          "slides": 1,
+          "url": "https://www.instagram.com/reel/Dg_cd9cBkED/"
         }
       },
       "stats": {},
