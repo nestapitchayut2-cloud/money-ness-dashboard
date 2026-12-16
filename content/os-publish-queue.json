@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16 15:40",
+  "updated": "2026-12-16 19:07",
   "platforms": {
     "fb": {
       "name": "Facebook Page",
@@ -236,20 +236,49 @@
         "tt",
         "yt"
       ],
-      "status": "scheduled",
+      "status": "published",
       "approved": true,
       "scheduled_at": "2026-12-16 19:00",
       "created_at": "2026-12-16 00:29",
-      "updated_at": "2026-12-16 11:02",
-      "published_at": "",
+      "updated_at": "2026-12-16 19:07",
+      "published_at": "2026-12-16 19:07",
       "slide_count": 1,
       "previews": [
+        "media-outbox/w6-drama-60s/cover-reel.jpg",
         "media-outbox/w6-drama-60s/cover-w6-drama-60s.png",
         "media-outbox/w6-drama-60s/frame-2.png"
       ],
       "caption_fb": "Same 30,000 THB salary — two completely different endings. ☔ (1-Min English Journal · Ben vs Max)\n\nTwo coworkers earn the exact same 30,000 THB/month:\n• Max chased the flashy life — 0% installments on every gadget — and teased Ben for keeping \"boring cash.\"\n• Ben quietly built a 3–6 month liquid buffer and wiped out his 16% debt for one full year.\n\nThen a rainy night brought a sudden 20,000 THB car repair. Max had zero buffer and got trapped in 31 months of 16% credit card debt. Ben paid cash calmly under his umbrella and let his investments keep compounding.\n\nThe person who looks \"slowest\" in Year 1 is often the calmest and strongest in Year 3. 🌿\n\n🇹🇭 สรุปสั้นๆ: เงินเดือน 30,000 เท่ากัน — คนที่ยอมดู \"ช้าและน่าเบื่อ\" เพื่อสร้างเงินสำรองกับปิดหนี้ดอกแพงในปีแรก มักเป็นคนที่นิ่งและมั่นคงที่สุดในปีที่ 3 ครับ\n\n📒 IELTS Vocab: installment (งวดผ่อน) · liquid (สภาพคล่องสูง) · buffer (เงินกันชน) · compound (ทบต้น)\n\n💬 Are you Team Ben 🌿 or Team Max 😎 right now? Drop 1, 2, or 3 below!\n\n#TheMoneyNess #EnglishJournal #LearnEnglish #PersonalFinance #IELTSVocab #EmergencyFund #การเงิน #ฝึกภาษาอังกฤษ",
       "caption_ig": "Same 30,000 THB salary — two completely different endings. ☔\nBen (สายเงียบ) vs Max (สายโชว์) · 1-Min English Journal (Entry #03)\n\n📒 4 IELTS Vocab from this story:\n• installment (n.) = งวดผ่อนชำระ\n• liquid (adj.) = สภาพคล่องสูง ถอนง่าย\n• buffer (n.) = เงินกันชนสำรอง\n• compound (v.) = ทบต้นเติบโต\n\nSlow first. Unstoppable later. 🌿\n💬 Are you Team Ben or Team Max? Drop 1, 2, or 3 below!\n\n#TheMoneyNess #EnglishJournal #LearnEnglish #PersonalFinance #IELTSVocab #EmergencyFund #การเงิน #ฝึกภาษาอังกฤษ",
-      "results": {}
+      "results": {
+        "fb": {
+          "platform": "fb",
+          "post_id": "1176512881898172",
+          "thumbnail_set": true,
+          "url": "https://www.facebook.com/100488735895510/videos/1176512881898172"
+        },
+        "ig": {
+          "platform": "ig",
+          "post_id": "18113960195259910",
+          "slides": 1,
+          "thumbnail_set": true,
+          "url": "https://www.instagram.com/reel/DhAkE9_i64h/"
+        },
+        "tt": {
+          "platform": "tt",
+          "post_id": "v_inbox_file~v2.7719872094322149396",
+          "mode": "inbox",
+          "status": "SEND_TO_USER_INBOX",
+          "url": "https://www.tiktok.com/tiktokstudio"
+        },
+        "yt": {
+          "platform": "yt",
+          "post_id": "UeAaFvx8m7c",
+          "privacy": "unlisted",
+          "thumbnail_set": true,
+          "url": "https://youtu.be/UeAaFvx8m7c"
+        }
+      }
     },
     {
       "id": "w6-toldbyt-60s",

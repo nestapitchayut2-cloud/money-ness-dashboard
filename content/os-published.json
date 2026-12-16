@@ -1,6 +1,44 @@
 {
-  "updated": "2026-12-16 15:40",
+  "updated": "2026-12-16 19:07",
   "posts": [
+    {
+      "id": "w6-drama-60s",
+      "title": "Same 30,000 THB Salary: Team Ben vs Team Max (Learn English + Finance)",
+      "kind": "video",
+      "published_at": "2026-12-16 19:07",
+      "date": "2026-12-16",
+      "platforms": {
+        "fb": {
+          "platform": "fb",
+          "post_id": "1176512881898172",
+          "thumbnail_set": true,
+          "url": "https://www.facebook.com/100488735895510/videos/1176512881898172"
+        },
+        "ig": {
+          "platform": "ig",
+          "post_id": "18113960195259910",
+          "slides": 1,
+          "thumbnail_set": true,
+          "url": "https://www.instagram.com/reel/DhAkE9_i64h/"
+        },
+        "tt": {
+          "platform": "tt",
+          "post_id": "v_inbox_file~v2.7719872094322149396",
+          "mode": "inbox",
+          "status": "SEND_TO_USER_INBOX",
+          "url": "https://www.tiktok.com/tiktokstudio"
+        },
+        "yt": {
+          "platform": "yt",
+          "post_id": "UeAaFvx8m7c",
+          "privacy": "unlisted",
+          "thumbnail_set": true,
+          "url": "https://youtu.be/UeAaFvx8m7c"
+        }
+      },
+      "stats": {},
+      "notes": ""
+    },
     {
       "id": "market-btc-1216",
       "title": "📊 [Market Journal] BTC/USDT Wave 2 Test — $45,906 Trigger vs $43,675 Support (4 Slides)",
