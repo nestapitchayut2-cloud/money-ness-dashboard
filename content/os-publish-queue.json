@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16 08:41",
+  "updated": "2026-12-16 09:03",
   "platforms": {
     "fb": {
       "name": "Facebook Page",
@@ -28,6 +28,54 @@
     }
   },
   "jobs": [
+    {
+      "id": "w8-carousel",
+      "title": "🇬🇧 Stop Tracking Every Baht — Use the \"3-Bucket\" System · English Journal (7 Slides)",
+      "kind": "carousel",
+      "media_kind": "image",
+      "platforms": [
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "status": "ready",
+      "approved": false,
+      "scheduled_at": "",
+      "created_at": "2026-12-16 09:02",
+      "updated_at": "2026-12-16 09:03",
+      "published_at": "",
+      "slide_count": 7,
+      "previews": [
+        "media-outbox/w8-carousel/slide-01.png",
+        "media-outbox/w8-carousel/slide-02.png",
+        "media-outbox/w8-carousel/slide-03.png",
+        "media-outbox/w8-carousel/slide-04.png",
+        "media-outbox/w8-carousel/slide-05.png",
+        "media-outbox/w8-carousel/slide-06.png",
+        "media-outbox/w8-carousel/slide-07.png"
+      ],
+      "caption_fb": "ผมเคยโหลดแอปจดรายรับรายจ่ายมาใช้ไม่ต่ำกว่า 3 รอบครับ รอบแรกขยันมาก ซื้อน้ำเปล่า 10 บาทก็จด แต่พอเข้ากลางเดือนงานเซลส์ยุ่งๆ กลับบ้านดึก ลืมจดไปแค่ 3 วัน สุดท้ายก็รู้สึกผิดแล้วลบแอปทิ้งทุกที\n\nพอทำงานประจำไปเรื่อยๆ ผมเพิ่งเข้าใจว่าปัญหาไม่ใช่เพราะเราไม่มีวินัยครับ แต่เพราะระบบที่บังคับให้เราต้อง **\"ใช้พลังใจ\"** ห้ามตัวเองทุกวัน มันแพ้วันที่เรางานยุ่งเสมอ\n\nโพสต์นี้คือ **คู่มือการเงินมนุษย์เงินเดือน บทที่ 4** (ปิดครบ PART 1 พื้นฐานเงินเดือน!) ในรูปแบบ **English Journal** (ภาษาอังกฤษเป็นหลัก + แปลไทยเล็กๆ ในภาพ อ่านจบใน 1 นาทีครับ) แชร์วิธีทำงบแบบไม่ต้องจดทุกบาทด้วย **\"ระบบบัญชี 3 ก้อน + โอนอัตโนมัติ\"** แยกเงินตั้งแต่วันเงินเดือนออก แล้วใช้เงินในบัญชีใช้ชีวิตได้แบบไม่ต้องรู้สึกผิดเลย\n\n👉 เลื่อนดูให้ครบ 7 สไลด์ (มีตัวอย่างแบ่งเงินเดือน 30,000 บาท + 3 กฎเหล็กที่ทำให้ระบบไม่พัง) แล้วเซฟไว้ตั้งค่าในแอปธนาคารคืนวันเงินเดือนออกนะครับ\n💬 ตอนนี้ใครยังเอาเงินทุกบาทกองไว้บัญชีเดียวอยู่บ้าง หรือแยกกี่บัญชีแล้ว พิมพ์เลขบอกกันหน่อยครับ!\n\n*ข้อมูลเพื่อการศึกษา ไม่ใช่คำแนะนำการลงทุน*\n\n#TheMoneyNess #EnglishJournal #PersonalFinance #Budgeting #PayYourselfFirst #MoneyManual #คู่มือการเงินมนุษย์เงินเดือน #บริหารเงิน #ออมเงิน #วางแผนการเงิน #มนุษย์เงินเดือน",
+      "caption_ig": "Stop tracking every baht.\nUse the \"3-Bucket\" system instead. 💸\n\nBudgeting apps rely on daily willpower — and willpower always loses on a stressful workday.\n\nSplit your salary into 3 real accounts on Day 1:\n🛡️ Future Bucket (10–20%) → auto-transferred first\n✅ Fixed Bills (~50%) → rent, bills, obligations\n🚀 Living Bucket (~30%) → spend guilt-free, zero tracking!\n\nSwipe all 7 slides 👉 30,000 THB real example + 3 rules (English Journal + แปลไทยในภาพ)\n💬 How many accounts do you use right now — 1, 2, or 3+? Comment below!\n\n#TheMoneyNess #EnglishJournal #PersonalFinance #Budgeting #PayYourselfFirst #MoneyManual #คู่มือการเงินมนุษย์เงินเดือน #บริหารเงิน #ออมเงิน #วางแผนการเงิน #มนุษย์เงินเดือน",
+      "results": {}
+    },
+    {
+      "id": "covers-2d-preview",
+      "title": "🖼️ [Preview ปก 9:16] 3 ปกคลิป 2D ล่าสุด (Costco / Ben vs Max / 2 Leaks)",
+      "kind": "preview",
+      "media_kind": "image",
+      "platforms": [],
+      "status": "ready",
+      "approved": false,
+      "scheduled_at": "",
+      "created_at": "2026-12-16 08:57",
+      "updated_at": "2026-12-16 08:57",
+      "published_at": "",
+      "slide_count": 2,
+      "previews": [],
+      "caption_fb": "Preview ปกคลิป 2D ทั้ง 3 เรื่อง (1080x1920 · Safe Zone 3:4 บน 1440px)\n1) cover-costco-ep01.png (แนบไฟล์เต็มให้เซฟไปเปลี่ยนปก IG/TikTok ได้เลย)\n2) cover-w6-drama-60s.png\n3) cover-w6-toldbyt-60s.png\n(สำหรับดูและเซฟปก — ไม่ต้องกดโพสต์งานนี้)",
+      "caption_ig": "Preview only",
+      "results": {}
+    },
     {
       "id": "quote-card_21_dhamma-1216",
       "title": "💬 การ์ดคำคม #21 — ทุกข์เพราะอยากให้เป็นอย่างอื่น",
@@ -71,6 +119,7 @@
       "published_at": "2026-12-16 08:41",
       "slide_count": 1,
       "previews": [
+        "media-outbox/costco-ep01/cover-costco-ep01.png",
         "media-outbox/costco-ep01/frame-1.png"
       ],
       "caption_fb": "จ่ายปีละ $65 (~2,200 บาท) เพื่อขอสิทธิ์ “เดินเข้าไปซื้อของ” ในร้าน… ฟังดูแปลกใช่ไหมครับ? 🛒\nแต่คนทั่วโลกกว่า 84.1 ล้านคนยอมจ่ายเต็มใจ — และเกือบ 9 ใน 10 (92.3% ในสหรัฐฯ/แคนาดา) ต่ออายุซ้ำทุกปี!\n\nคลิปนี้คือ Episode นำร่องของซีรีส์แกะโมเดลธุรกิจ + ฝึกภาษาอังกฤษ (Business Dissection · English Journal Entry #10) ลองมาแกะงบจริงปี FY2026 ของ Costco (NASDAQ: COST) กันครับ:\n\n• ยอดขายรวม (Net Sales): $297.2 พันล้าน\n• กำไรสุทธิ (Net Income): $9.2 พันล้าน\n• ค่าสมาชิกล้วนๆ (Membership Fees): $5.9 พันล้าน\n\nแปลว่า **64% ของกำไรทั้งบริษัท มาจากบัตรสมาชิกในกระเป๋าคุณ!**\nส่วนตัวสินค้าจริง Costco ขายแทบเท่าทุน (อัตรากำไรขั้นต้นแค่ ~11%) แม้แต่ชุดฮอทดอก + น้ำอัดลม $1.50 ก็ไม่ยอมขึ้นราคามา 40 ปี แม้ Wall Street จะกดดันแค่ไหนก็ตาม\n\nเพราะเขารู้ดีว่า Costco ไม่ใช่ซูเปอร์มาร์เก็ต — แต่คือ “คลับแห่งความเชื่อใจ”\nราคาถูกจริง → ลูกค้าไว้ใจ → ต่ออายุ 92.3% → ได้เงินสดค่าสมาชิก $5.9B มารอไว้ทุกปี → เอาไปกดราคาสินค้าให้ถูกยิ่งกว่าคู่แข่ง (Flywheel)\n\nแต่ทุกวงล้อก็หมุนกลับได้ครับ: ถ้าวันหนึ่งราคาไม่ถูกจริง ความเชื่อใจพัง หุ้นที่ valuation สูงๆ ก็แทบไม่เหลือพื้นที่ให้พลาดเลย — และเรื่องนี้ยังทำให้ผมหันกลับมามองกระเป๋าตัวเองเหมือนกันว่า ค่าสมาชิกรายเดือนที่เราจ่ายอยู่ทุกเดือน (Streaming / ฟิตเนส / แอปต่างๆ) เราจ่ายเพราะได้ความคุ้มค่าจริง… หรือแค่ “ลืมยกเลิก”?\n\n📒 4 คำศัพท์ Business English (B2 → IELTS 7) จากคลิปนี้:\n1. gross margin (n.) = อัตรากำไรขั้นต้น\n   → \"Costco keeps its gross margin razor-thin at around eleven percent.\"\n2. recurring revenue (n.) = รายได้ประจำที่เข้ามาต่อเนื่องซ้ำๆ\n   → \"Membership renewals give Costco billions in predictable recurring revenue.\"\n3. moat (n.) = คูเมืองทางธุรกิจ (จุดแข็งที่คู่แข่งเลียนแบบยาก)\n   → \"Costco's true moat isn't its 939 warehouses — it's member trust.\"\n4. valuation (n.) = มูลค่าความถูก-แพงของหุ้น\n   → \"At a high valuation, investors leave almost zero room for mistakes.\"\n\n⚠️ เพื่อการศึกษาและฝึกภาษาอังกฤษเท่านั้น ไม่ใช่คำแนะนำในการซื้อ/ขายหุ้น\n\n💬 ตอนต่อไปอยากให้แกะบริษัทไหนดีครับ?\nTSMC · Visa · Netflix · หรือ CPALL — คอมเมนต์โหวตไว้ด้านล่างได้เลยครับ! 👇\n\n#TheMoneyNess #EnglishJournal #LearnEnglish #BusinessModel #Costco #IELTSVocab #ลงทุน #แกะงบ",
@@ -108,6 +157,7 @@
       "published_at": "",
       "slide_count": 1,
       "previews": [
+        "media-outbox/w6-drama-60s/cover-w6-drama-60s.png",
         "media-outbox/w6-drama-60s/frame-2.png"
       ],
       "caption_fb": "Same 30,000 THB salary — two completely different endings. ☔\n(นิทานการเงิน + ฝึกภาษาอังกฤษ 1 นาที · Ben vs Max · Entry #03)\n\nเพื่อน 2 คนทำงานออฟฟิศเดียวกัน เงินเดือน 30,000 บาทเท่ากันเป๊ะ\n• Max สายโชว์ รูดผ่อน 0% ครบทุกอย่าง แซว Ben ที่เก็บเงินสดน่าเบื่อว่า \"เดี๋ยวเงินเฟ้อกินหมด!\"\n• Ben สายเงียบ อดทนสร้างกันชน 3–6 เดือน + ปิดหนี้ดอก 16% เงียบๆ อยู่ 1 ปีเต็ม\n\nจนเย็นวันฝนตกที่รถเสีย 20,000 บาทพร้อมกัน — Max ไม่มีเงินสำรอง ต้องรูดบัตรดอก 16% ติดหล่มยาว 31 เดือน ส่วน Ben กางร่มจ่ายสดชิลๆ และปล่อยให้พอร์ตทบต้นต่อโดยไม่ต้องจำใจขาย\n\nคนที่ดูช้าที่สุดในปีแรก… มักเป็นคนที่นิ่งและมั่นคงที่สุดในปีที่ 3 ครับ 🌿\n\n📒 4 คำศัพท์ภาษาอังกฤษจากคลิปนี้ (B2 → IELTS 7):\n1. installment (n.) = งวดผ่อนชำระ\n   → \"Max bought gadgets on zero-percent installments.\"\n2. liquid (adj.) = สภาพคล่องสูง (ถอนใช้ได้ทันที)\n   → \"Ben kept his buffer boring and liquid.\"\n3. buffer (n.) = เงินกันชนสำรอง\n   → \"Max had zero cash buffer when the storm hit.\"\n4. compound (v.) = ทบต้นเติบโตต่อเนื่อง\n   → \"His portfolio kept compounding without forced selling.\"\n\n💬 Are you Team Ben 🌿 or Team Max 😎 right now? Drop 1, 2, or 3 in the comments!\n\n#TheMoneyNess #EnglishJournal #LearnEnglish #PersonalFinance #IELTSVocab #EmergencyFund #การเงิน #ฝึกภาษาอังกฤษ",
@@ -133,6 +183,7 @@
       "published_at": "",
       "slide_count": 1,
       "previews": [
+        "media-outbox/w6-toldbyt-60s/cover-w6-toldbyt-60s.png",
         "media-outbox/w6-toldbyt-60s/frame-1.png"
       ],
       "caption_fb": "Before investing your first baht, fix these 2 quiet leaks first. ☔\n(เรียนภาษาอังกฤษ + การเงินใน 1 นาที · English Journal Entry #03)\n\nหลายคนรีบเอาเงินก้อนแรกไปลงทุน แต่ลืมเช็ก 2 รูรั่วเงียบๆ — เงินสำรองฉุกเฉิน กับ หนี้ดอกแพง 16–25% ถ้าวันไหนรถเสียหรือมีเหตุฉุกเฉินขึ้นมา พอร์ตที่สร้างมาทั้งปีอาจต้องจำใจขายตอนขาดทุนทันทีครับ\n\n📒 4 คำศัพท์ภาษาอังกฤษจากคลิปนี้ (B2 → IELTS 7):\n1. buffer (n.) = กันชน / เงินสำรองกันกระแทก\n   → \"Without a cash buffer, one surprise becomes 31 months of debt.\"\n2. liquid (adj.) = สภาพคล่องสูง (ถอนใช้ได้ทันที)\n   → \"Keep your emergency fund boring and liquid.\"\n3. installment (n.) = งวดผ่อนชำระ\n   → \"Stop stacking zero-percent installments.\"\n4. compound (v.) = ทบต้นเติบโตต่อเนื่อง\n   → \"Your portfolio keeps compounding without forced selling.\"\n\n✅ เช็กลิสต์ 3 ขั้นก่อนเริ่มลงทุน:\n1) สร้างกันชนเริ่มต้น 1 เดือน\n2) เคลียร์หนี้ดอก >15% ให้หมด\n3) เติมเงินสำรองให้ครบ 3–6 เดือน แล้วค่อยลงทุน\n\n💬 Which step are you on right now — 1, 2, or 3? Drop a number below!\n\n#TheMoneyNess #EnglishJournal #LearnEnglish #PersonalFinance #IELTSVocab #EmergencyFund #การเงิน #ฝึกภาษาอังกฤษ",
