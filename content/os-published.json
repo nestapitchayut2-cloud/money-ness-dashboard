@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-16 08:30",
+  "updated": "2026-12-16 08:39",
   "posts": [
+    {
+      "id": "costco-ep01",
+      "title": "Costco's $5.9B Secret: Why 64% of Profit Comes From a Card (Learn English)",
+      "kind": "video",
+      "published_at": "2026-12-16 08:39",
+      "date": "2026-12-16",
+      "platforms": {
+        "yt": {
+          "platform": "yt",
+          "post_id": "8AisVlpK-w0",
+          "privacy": "unlisted",
+          "thumbnail_set": true,
+          "url": "https://youtu.be/8AisVlpK-w0"
+        }
+      },
+      "stats": {},
+      "notes": ""
+    },
     {
       "id": "w6-story-silent",
       "title": "🎹 [Story · วิธี 2] Build the Umbrella Before It Rains · Journal Entry #03",
