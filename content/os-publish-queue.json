@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16 09:17",
+  "updated": "2026-12-16 09:27",
   "platforms": {
     "fb": {
       "name": "Facebook Page",
@@ -38,22 +38,35 @@
         "ig",
         "tt"
       ],
-      "status": "scheduled",
+      "status": "published",
       "approved": true,
-      "scheduled_at": "2026-12-16 19:00",
-      "created_at": "2026-12-16 09:12",
-      "updated_at": "2026-12-16 09:17",
-      "published_at": "",
+      "scheduled_at": "",
+      "created_at": "2026-12-16 09:24",
+      "updated_at": "2026-12-16 09:27",
+      "published_at": "2026-12-16 09:27",
       "slide_count": 4,
       "previews": [
+        "media-outbox/market-btc-1216/slide-01-ig.jpg",
         "media-outbox/market-btc-1216/slide-01.png",
+        "media-outbox/market-btc-1216/slide-02-ig.jpg",
         "media-outbox/market-btc-1216/slide-02.png",
+        "media-outbox/market-btc-1216/slide-03-ig.jpg",
         "media-outbox/market-btc-1216/slide-03.png",
+        "media-outbox/market-btc-1216/slide-04-ig.jpg",
         "media-outbox/market-btc-1216/slide-04.png"
       ],
       "caption_fb": "อัปเดตสมุดจดแผนตลาด (Trading Journal) — BTC/USDT ประจำสัปดาห์นี้ครับ 📊\n\nหลังจากบิทคอยน์ขึ้นคลื่น 1 จากฐาน $40,797 ไปจบที่ $51,100 แล้วพักตัวลงเป็นชุด A-B-C จนแตะ $43,675 (Fib ~72%) แล้วดีดกลับมายืนแถว $45,477\n\nแทนที่จะเดาว่าพรุ่งนี้จะขึ้นหรือลง ผมเขียนเป็นกติกา **If-Then** ชัดๆ เก็บไว้ 4 สไลด์ครับ:\n• 🟢 **Plan A (ยืนยันจบขา C):** ต้องทะลุเหนือ **$45,906** ก่อน แล้วค่อยดูด่าน $47.4K → $48.7K → $51.1K\n• 🟠 **Plan B (ย่อลึกต่อ):** ถ้าไม่ผ่าน $45,906 แล้วหลุด **$43,675** จับตาโซนสมมาตร $43,294\n• 🛑 **จุดเสียโครงสร้าง (Invalidation):** หลุด **$40,797** = โครงสร้างขาขึ้นพังทันที ไม่ฝืนเถียงตลาด\n\nแผนเทรดที่ดีไม่ได้ทำให้เราทายถูกทุกครั้ง — แต่มันทำให้เรารู้ตั้งแต่ก่อนตลาดวิ่งว่า \"ถ้าผิด เราจะออกตรงไหน\" ครับ\n\n📒 ศัพท์ตลาด 3 คำในโพสต์นี้: confirmation (จุดยืนยัน) · symmetry (ความสมมาตร) · invalidation (จุดเสียแผน)\n\n⚠️ บันทึกแผนส่วนตัวเพื่อการศึกษาและฝึกภาษาอังกฤษเท่านั้น ไม่ใช่สัญญาณชี้เป้าหรือคำแนะนำการลงทุน\n💬 สัปดาห์นี้คุณเล็ง Plan A หรือ Plan B อยู่ครับ? เซฟโพสต์ไว้เช็กผลปลายสัปดาห์ได้เลย 📌\n\n#TheMoneyNess #MarketUpdate #TradingJournal #Bitcoin #LearnEnglish #BTC #คริปโต #วางแผนเทรด",
       "caption_ig": "BTC/USDT Market Journal — Dec 16, 2026 📊\n\nAfter pulling back to $43,675 (72% Fib), Bitcoin bounced back near $45.5K. Instead of guessing, here is my If-Then map:\n\n🟢 Plan A: Break & hold above $45,906 → confirms Wave C low\n🟠 Plan B: Lose $43,675 → watch $43,294 symmetry\n🛑 Hard Invalidation: Below $40,797\n\nSwipe all 4 slides for the wave diagram + 3 market vocab words 👉\n⚠️ Personal trading journal for education only — not financial advice.\n💬 Plan A or Plan B this week? Drop it below! 👇\n\n#TheMoneyNess #MarketUpdate #TradingJournal #Bitcoin #LearnEnglish #BTC #คริปโต #วางแผนเทรด",
-      "results": {}
+      "results": {
+        "tt": {
+          "platform": "tt",
+          "post_id": "p_inbox_url~v2.7719722335943526406",
+          "mode": "photo_inbox",
+          "slides": 4,
+          "status": "SEND_TO_USER_INBOX",
+          "url": "เปิดแอป TikTok หลัก → Inbox (กล่องข้อความ) → System notifications เพื่อเลือกเพลงแล้วโพสต์!"
+        }
+      }
     },
     {
       "id": "covers-2d-preview",
