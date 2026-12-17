@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17 08:42",
+  "updated": "2026-12-17 19:03",
   "platforms": {
     "fb": {
       "name": "Facebook Page",
@@ -150,25 +150,54 @@
         "ig",
         "tt"
       ],
-      "status": "scheduled",
+      "status": "published",
       "approved": true,
       "scheduled_at": "2026-12-17 19:00",
       "created_at": "2026-12-16 09:02",
-      "updated_at": "2026-12-16 10:49",
-      "published_at": "",
+      "updated_at": "2026-12-17 19:03",
+      "published_at": "2026-12-17 19:03",
       "slide_count": 7,
       "previews": [
+        "media-outbox/w8-carousel/slide-01-ig.jpg",
         "media-outbox/w8-carousel/slide-01.png",
+        "media-outbox/w8-carousel/slide-02-ig.jpg",
         "media-outbox/w8-carousel/slide-02.png",
+        "media-outbox/w8-carousel/slide-03-ig.jpg",
         "media-outbox/w8-carousel/slide-03.png",
+        "media-outbox/w8-carousel/slide-04-ig.jpg",
         "media-outbox/w8-carousel/slide-04.png",
+        "media-outbox/w8-carousel/slide-05-ig.jpg",
         "media-outbox/w8-carousel/slide-05.png",
+        "media-outbox/w8-carousel/slide-06-ig.jpg",
         "media-outbox/w8-carousel/slide-06.png",
+        "media-outbox/w8-carousel/slide-07-ig.jpg",
         "media-outbox/w8-carousel/slide-07.png"
       ],
       "caption_fb": "I downloaded expense-tracking apps at least three times — and quit every single time. 💸\n\nDay 1 feels great: you log every 10-baht bottle of water. By Day 10, work gets hectic, you skip three meals, and by Day 14 you delete the app out of guilt.\n\nWorking full-time taught me one thing: any financial system that relies on daily willpower loses the day you're exhausted.\n\nIn Money Manual Chapter 4 (English Journal), I switched to the \"3-Bucket System\":\n🛡️ Future Bucket (10–20%) — auto-transferred on payday +1, no ATM card, no shopping apps\n✅ Fixed Bills (~50%) — rent, utilities, phone, debt paid automatically\n🚀 Guilt-Free Living (~30%) — spend freely inside this limit with zero spreadsheets!\n\n🇹🇭 สรุปสั้นๆ: เลิกใช้แอปจดรายจ่ายที่พึ่งพลังใจ แล้วแยกบัญชีจริง 3 ก้อน + ตั้งโอนอัตโนมัติตั้งแต่วันเงินเดือนออก — จ่ายให้อนาคตก่อน เหลือเท่าไหร่ในบัญชีใช้ชีวิตก็ใช้ได้แบบไม่ต้องรู้สึกผิดครับ\n\n📒 IELTS Vocab: willpower (พลังใจ) · predictable (คาดการณ์ได้) · friction (แรงต้านกันเผลอใช้) · guilt-free (ไม่ต้องรู้สึกผิด) · ratio (สัดส่วน)\n\n👉 Swipe all 7 slides for the 30,000 THB real example — how many bank accounts are you using right now (1, 2, or 3+)?\n⚠️ For educational purposes only · Not financial advice.\n\n#TheMoneyNess #EnglishJournal #PersonalFinance #Budgeting #PayYourselfFirst #MoneyManual #คู่มือการเงินมนุษย์เงินเดือน #บริหารเงิน #ออมเงิน #วางแผนการเงิน #มนุษย์เงินเดือน",
       "caption_ig": "Stop tracking every baht.\nUse the \"3-Bucket\" system instead. 💸\n\nBudgeting apps rely on daily willpower — and willpower always loses on a stressful workday.\n\nSplit your salary into 3 real accounts on Day 1:\n🛡️ Future Bucket (10–20%) → auto-transferred first\n✅ Fixed Bills (~50%) → rent, bills, obligations\n🚀 Living Bucket (~30%) → spend guilt-free, zero tracking!\n\n🇹🇭 แยกเงินเดือนเป็น 3 บัญชีจริงตั้งแต่วันที่ 1 + โอนอัตโนมัติ (ดูตัวอย่างเงินเดือน 30,000 ในสไลด์ 4)\n💬 How many accounts do you use right now — 1, 2, or 3+? Comment below! 👇\n\n#TheMoneyNess #EnglishJournal #PersonalFinance #Budgeting #PayYourselfFirst #MoneyManual #คู่มือการเงินมนุษย์เงินเดือน #บริหารเงิน #ออมเงิน #วางแผนการเงิน #มนุษย์เงินเดือน",
-      "results": {}
+      "results": {
+        "fb": {
+          "platform": "fb",
+          "post_id": "100488735895510_1162958019658911",
+          "slides": 7,
+          "url": "https://www.facebook.com/100488735895510_1162958019658911"
+        },
+        "ig": {
+          "platform": "ig",
+          "post_id": "18117750880895843",
+          "slides": 7,
+          "thumbnail_set": false,
+          "url": "https://www.instagram.com/p/DhDIee5GVWC/"
+        },
+        "tt": {
+          "platform": "tt",
+          "post_id": "p_inbox_url~v2.7720242165661976583",
+          "mode": "photo_inbox",
+          "slides": 7,
+          "status": "PROCESSING_DOWNLOAD",
+          "url": "เปิดแอป TikTok หลัก → Inbox (กล่องข้อความ) → System notifications เพื่อเลือกเพลงแล้วโพสต์!"
+        }
+      }
     },
     {
       "id": "quote-card_21_dhamma-1216",

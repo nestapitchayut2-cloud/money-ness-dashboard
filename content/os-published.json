@@ -1,6 +1,38 @@
 {
-  "updated": "2026-12-17 08:42",
+  "updated": "2026-12-17 19:03",
   "posts": [
+    {
+      "id": "w8-carousel",
+      "title": "🇬🇧 Stop Tracking Every Baht — Use the \"3-Bucket\" System · English Journal (7 Slides)",
+      "kind": "carousel",
+      "published_at": "2026-12-17 19:03",
+      "date": "2026-12-17",
+      "platforms": {
+        "fb": {
+          "platform": "fb",
+          "post_id": "100488735895510_1162958019658911",
+          "slides": 7,
+          "url": "https://www.facebook.com/100488735895510_1162958019658911"
+        },
+        "ig": {
+          "platform": "ig",
+          "post_id": "18117750880895843",
+          "slides": 7,
+          "thumbnail_set": false,
+          "url": "https://www.instagram.com/p/DhDIee5GVWC/"
+        },
+        "tt": {
+          "platform": "tt",
+          "post_id": "p_inbox_url~v2.7720242165661976583",
+          "mode": "photo_inbox",
+          "slides": 7,
+          "status": "PROCESSING_DOWNLOAD",
+          "url": "เปิดแอป TikTok หลัก → Inbox (กล่องข้อความ) → System notifications เพื่อเลือกเพลงแล้วโพสต์!"
+        }
+      },
+      "stats": {},
+      "notes": ""
+    },
     {
       "id": "w6-drama-60s",
       "title": "Same 30,000 THB Salary: Team Ben vs Team Max (Learn English + Finance)",
