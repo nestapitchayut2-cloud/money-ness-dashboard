@@ -1,6 +1,12 @@
 {
-    "updated":  "2026-12-16",
+    "updated":  "2026-12-17",
     "morningBriefs":  [
+                          {
+                              "label":  "17 ธ.ค.",
+                              "day":  "พฤหัส",
+                              "topic":  "🌅 Morning Brief — พฤหัสบดี 17 ธันวาคม 2569",
+                              "path":  "content/morning/morning-brief-17dec2026.md"
+                          },
                           {
                               "label":  "16 ธ.ค.",
                               "day":  "พุธ",

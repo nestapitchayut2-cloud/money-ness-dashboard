@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "ieltsInfo": {
     "goal": "IELTS Academic · เป้า Overall 7.0+ (ไม่มีพาร์ทต่ำกว่า 6.5) · สอบ ~ก.พ. 2027",
     "theme": "ค่าธรรมเนียม interchange บัตรเครดิต 1–3% ใครได้เงินบ้าง (14–18 ธ.ค.)"
@@ -27,6 +27,28 @@
     }
   ],
   "ieltsTasks": [
+    {
+      "id": "i1217",
+      "date": "17 ธ.ค.",
+      "day": "พฤหัส",
+      "part": "Speaking",
+      "title": "Cue card — a recent purchase that was good/poor value for money + Part 3 cashless winners & losers / credit card surcharges / cashless overspending (Milestone ธ.ค.: P3 ต่อเนื่อง 4–5 นาที)",
+      "brief": "morning-brief-17dec2026.md",
+      "url": "",
+      "warmup": {
+        "mode": "Shadowing",
+        "clip": "How would you like to pay? — BBC Learning English, 6 Minute English EP 160211 (Alice & Neil · สำเนียง British · ~6 นาที · fallback)",
+        "url": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english/ep-160211",
+        "steps": [
+          "เปิด transcript ไว้ข้างๆ กดเล่นเสียงแล้วพูดตามพร้อมเสียงไปเลย ไล่จังหวะให้ทัน ห้ามกดหยุดรอ",
+          "เลือกช่วงที่ตามไม่ทัน ~30 วินาที (ช่วงพูดเร็วเรื่อง contactless / fraud / cashless) แล้ว shadow ซ้ำ 2–3 รอบจนปากตามทัน",
+          "เลียนแบบสำเนียง British: non-rhotic r (card, cashless, merchant, transfer) · ออกเสียง t กลางคำชัด (better, data, payment) · linking (tap-and-go, pay-in-cash, taken-out-of)",
+          "ซ้อมลงเสียงหนัก (word stress): TRAN-sac-tion · IN-ter-change · CON-tact-less · SUR-charge · MER-chant เพื่อเอาไปใช้ใน Part 2/Part 3"
+        ]
+      },
+      "questions": "**Part 2 — Cue Card (เตรียม 1 นาที / พูดสด 2 นาที ห้ามหยุด ห้ามอัดใหม่ ห้ามเขียนสคริปต์)**\n\nDescribe a purchase you made recently that you felt was good (or poor) value for money.\nYou should say:\n  - what you bought and where you bought it\n  - how you paid for it\n  - what you expected before buying it\nand explain why you felt it was good (or poor) value for money.\n\n💡 เลือกเรื่องจริงที่จำรายละเอียดได้ (อุปกรณ์ทำงาน/ไมค์, AI subscription, รูดบัตรได้ cashback/ผ่อน 0%, หรือร้านที่บวกค่ารูดบัตร surcharge) — พยายามเชื่อมไปที่วิธีจ่ายเงิน (บัตรเครดิต / QR PromptPay / เงินสด) และความคุ้มค่าที่ได้รับจริง\n\n**Part 3 — ถกประเด็นต่อยอด (🎯 Milestone ธ.ค.: ฝึกพูดต่อเนื่องรวม 4–5 นาที · ข้อละ ~1–1.5 นาที ด้วยโครง ความเห็น → เหตุผล → ตัวอย่าง → มุมกลับ)**\n\n1. As cash is replaced by cards and mobile QR payments, who benefits the most and who might be put at a disadvantage?\n2. Do you think shops should be allowed to charge customers an extra fee (a surcharge) when they pay by credit card?\n3. Some people believe that cashless payments make it easier to overspend because people do not physically feel money leaving their hands. Do you agree?\n\n⚠️ กฎ 2 เทค: เทค 1 (ส่งตรวจ) ต้องพูดสด ห้ามท่องสคริปต์ — examiner ถูกฝึกมาให้จับคำตอบที่ท่องมาและไม่นับคะแนนช่วงนั้น · หลังตรวจจะเกลาเทค 1 เป็นสคริปต์คลิป 60–90 วิ (เทค 2) ลงเพจ The Money Ness\n\n💡 ลองหยิบ vocab สัปดาห์นี้มาใช้ 2–3 คำ (เป็นแค่คำ ไม่ใช่สคริปต์): interchange fee · merchant · surcharge · transaction · cashless · cap · taken out of · waivers · gradually",
+      "answerKey": ""
+    },
     {
       "id": "i1216",
       "date": "16 ธ.ค.",
