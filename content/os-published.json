@@ -1,6 +1,37 @@
 {
-  "updated": "2026-12-18 08:40",
+  "updated": "2026-12-18 19:03",
   "posts": [
+    {
+      "id": "psych-money-ep02",
+      "title": "Janitor ($8M) vs Harvard Exec (Bankrupt): The Psychology of Money (Learn English)",
+      "kind": "video",
+      "published_at": "2026-12-18 19:03",
+      "date": "2026-12-18",
+      "platforms": {
+        "fb": {
+          "platform": "fb",
+          "post_id": "1588084823126599",
+          "thumbnail_set": true,
+          "url": "https://www.facebook.com/100488735895510/videos/1588084823126599"
+        },
+        "ig": {
+          "platform": "ig",
+          "post_id": "18076690298788813",
+          "slides": 1,
+          "thumbnail_set": true,
+          "url": "https://www.instagram.com/reel/DhFtQD7ODl8/"
+        },
+        "tt": {
+          "platform": "tt",
+          "post_id": "v_inbox_file~v2.7720613364787841042",
+          "mode": "inbox",
+          "status": "SEND_TO_USER_INBOX",
+          "url": "https://www.tiktok.com/tiktokstudio"
+        }
+      },
+      "stats": {},
+      "notes": ""
+    },
     {
       "id": "w8-carousel",
       "title": "🇬🇧 Stop Tracking Every Baht — Use the \"3-Bucket\" System · English Journal (7 Slides)",

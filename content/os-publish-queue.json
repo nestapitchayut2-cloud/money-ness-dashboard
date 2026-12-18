@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18 08:40",
+  "updated": "2026-12-18 19:03",
   "platforms": {
     "fb": {
       "name": "Facebook Page",
@@ -150,19 +150,41 @@
         "tt",
         "yt"
       ],
-      "status": "scheduled",
+      "status": "partial",
       "approved": true,
       "scheduled_at": "2026-12-18 19:00",
       "created_at": "2026-12-16 09:05",
-      "updated_at": "2026-12-16 11:01",
-      "published_at": "",
+      "updated_at": "2026-12-18 19:03",
+      "published_at": "2026-12-18 19:03",
       "slide_count": 1,
       "previews": [
-        "media-outbox/psych-money-ep02/cover-psych-money-ep02.png"
+        "media-outbox/psych-money-ep02/cover-psych-money-ep02.png",
+        "media-outbox/psych-money-ep02/cover-reel.jpg"
       ],
       "caption_fb": "Two real men from the opening chapter of Morgan Housel's *The Psychology of Money* 📖\n\n🟢 Ronald Read — gas station mechanic & janitor. No finance degree, no lottery ticket. He just saved patiently, invested in solid businesses, and let time compound. He passed away at 92 leaving behind **$8,000,000**.\n🔴 Richard Fuscone — Harvard MBA, top Wall Street executive, 18,000 sq ft mansion ($90K+/mo upkeep), heavy leverage. When 2008 hit, he filed for bankruptcy.\n\nThe lesson that changed how I look at money:\n• \"Rich\" is what people see (the sports car, the watch, the luxury dinner) — money already spent.\n• \"Wealth\" is what nobody sees — the nice cars NOT purchased, sitting quietly to buy your freedom tomorrow.\n\n3 habits to practice right away:\n1. Save without a specific reason — just to protect yourself from surprises.\n2. Before big purchases, ask: \"Am I buying comfort… or buying applause?\"\n3. Stay in the game long enough for time to do the heavy lifting.\n\n🇹🇭 สรุปสั้นๆ: ความเก่งเรื่องเงินไม่ได้วัดที่ IQ แต่วัดที่พฤติกรรม — \"รวย\" คือของที่โชว์ออกมา (เงินที่ใช้ไปแล้ว) ส่วน \"มั่งคั่ง\" คือเงินที่ยังไม่ได้ใช้คอยซื้ออิสรภาพให้วันพรุ่งนี้ครับ\n\n📒 IELTS Vocab: janitor (ภารโรง) · bankrupt (ล้มละลาย) · behave (พฤติกรรม) · applause (เสียงปรบมือ/การยอมรับ)\n\n⚠️ Educational & English practice only — not financial advice.\n💬 What is 1 thing you decided NOT to buy this year and felt proud of? Comment below! 👇\n\n#TheMoneyNess #EnglishJournal #PsychologyOfMoney #LearnEnglish #IELTSVocab #การเงิน #พัฒนาตัวเอง #หนังสือการเงิน",
       "caption_ig": "Two real men from *The Psychology of Money* 📖\n\n🟢 Ronald Read — gas station janitor → died at 92 with $8,000,000\n🔴 Richard Fuscone — Harvard MBA Wall Street exec → bankrupt in 2008\n\nDoing well with money isn't about IQ — it's about how you behave.\n\"Wealth is the nice cars NOT purchased.\"\n\n🇹🇭 รวย = ของที่คนเห็น (เงินที่ใช้ไปแล้ว) · มั่งคั่ง = อิสรภาพที่คนมองไม่เห็น\n📒 Vocab: janitor · bankrupt · behave · applause\n\n💬 What's 1 thing you decided NOT to buy this year and felt proud of? Comment below! 👇\n\n#TheMoneyNess #EnglishJournal #PsychologyOfMoney #LearnEnglish #IELTSVocab #การเงิน #พัฒนาตัวเอง #หนังสือการเงิน",
-      "results": {}
+      "results": {
+        "fb": {
+          "platform": "fb",
+          "post_id": "1588084823126599",
+          "thumbnail_set": true,
+          "url": "https://www.facebook.com/100488735895510/videos/1588084823126599"
+        },
+        "ig": {
+          "platform": "ig",
+          "post_id": "18076690298788813",
+          "slides": 1,
+          "thumbnail_set": true,
+          "url": "https://www.instagram.com/reel/DhFtQD7ODl8/"
+        },
+        "tt": {
+          "platform": "tt",
+          "post_id": "v_inbox_file~v2.7720613364787841042",
+          "mode": "inbox",
+          "status": "SEND_TO_USER_INBOX",
+          "url": "https://www.tiktok.com/tiktokstudio"
+        }
+      }
     },
     {
       "id": "w8-carousel",
