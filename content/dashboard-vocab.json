@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-19",
   "items": [
+    {
+      "word": "issuer",
+      "meaning": "ธนาคารหรือสถาบันการเงินผู้ออกบัตรเครดิต/เดบิตให้ลูกค้า",
+      "example": "\"The card issuer collects the largest share of interchange fees to fund customer cashback rewards.\"",
+      "cat": "IELTS"
+    },
+    {
+      "word": "merchant",
+      "meaning": "ร้านค้าหรือผู้ประกอบการที่รับชำระเงินจากลูกค้า",
+      "example": "\"Small merchants often complain that credit card processing fees cut deeply into their narrow profit margins.\"",
+      "cat": "IELTS"
+    },
+    {
+      "word": "compliance",
+      "meaning": "การปฏิบัติตามกฎระเบียบ ข้อบังคับ หรือนโยบายที่กำหนด",
+      "example": "\"Strict compliance rules increase operating costs for banks, but they also help prevent financial fraud.\"",
+      "cat": "IELTS"
+    },
+    {
+      "word": "network effect",
+      "meaning": "ปรากฏการณ์ที่บริการมีคุณค่าเพิ่มขึ้นเมื่อมีผู้ใช้งานมากขึ้น",
+      "example": "\"Payment platforms benefit from a strong network effect because buyers want cards that every shop accepts.\"",
+      "cat": "IELTS"
+    },
+    {
+      "word": "pricing power",
+      "meaning": "อำนาจในการตั้งหรือขึ้นราคาสินค้า/บริการโดยไม่เสียลูกค้า",
+      "example": "\"Companies with strong pricing power can pass higher inflation costs on to customers without losing market share.\"",
+      "cat": "IELTS"
+    },
     {
       "word": "evaluation fee",
       "meaning": "ค่าสมัครสอบ/ค่าประเมิน",
