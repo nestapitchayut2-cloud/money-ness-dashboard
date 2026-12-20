@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-20 17:36",
+  "updated": "2026-12-20 17:38",
   "posts": [
     {
       "id": "w6-toldbyt-60s",
       "title": "Before Investing, Fix These 2 Leaks (Learn English + Finance · Entry #03)",
       "kind": "video",
-      "published_at": "2026-12-20 17:36",
+      "published_at": "2026-12-20 17:38",
       "date": "2026-12-20",
       "platforms": {
         "fb": {
@@ -30,12 +30,12 @@
         },
         "tt": {
           "platform": "tt",
-          "post_id": "v_inbox_file~v2.7721332750900545556",
+          "post_id": "v_inbox_file~v2.7721333291807115285",
           "mode": "inbox",
           "privacy": "inbox",
           "status": "SEND_TO_USER_INBOX",
           "url": "https://www.tiktok.com/tiktokstudio",
-          "fallback_reason": "studio_error: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"[data-e2e=\\\"caption_container\\\"] [contenteditable=\\\"true\\\"], [contenteditable=\\\"true\\\"].public-DraftEditor-content\").first\n "
+          "fallback_reason": "studio_error: กดโพสต์บน TikTok Studio แล้วแต่ไม่พบสัญญาณยืนยันภายใน 60 วิ (url=https://www.tiktok.com/tiktokstudio/upload)"
         }
       },
       "stats": {},
