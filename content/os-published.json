@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20 17:15",
+  "updated": "2026-12-20 17:16",
   "posts": [
     {
       "id": "w6-toldbyt-60s",
@@ -67,8 +67,8 @@
       "id": "psych-money-ep02",
       "title": "Janitor ($8M) vs Harvard Exec (Bankrupt): The Psychology of Money (Learn English)",
       "kind": "video",
-      "published_at": "2026-12-18 19:03",
-      "date": "2026-12-18",
+      "published_at": "2026-12-20 17:16",
+      "date": "2026-12-20",
       "platforms": {
         "fb": {
           "platform": "fb",
@@ -89,6 +89,13 @@
           "mode": "inbox",
           "status": "SEND_TO_USER_INBOX",
           "url": "https://www.tiktok.com/tiktokstudio"
+        },
+        "yt": {
+          "platform": "yt",
+          "post_id": "QuQ8laLVG08",
+          "privacy": "unlisted",
+          "thumbnail_set": true,
+          "url": "https://youtu.be/QuQ8laLVG08"
         }
       },
       "stats": {},
