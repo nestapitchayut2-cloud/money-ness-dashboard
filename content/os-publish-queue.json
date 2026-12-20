@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18 19:03",
+  "updated": "2026-12-20 13:43",
   "platforms": {
     "fb": {
       "name": "Facebook Page",
@@ -255,19 +255,41 @@
         "ig",
         "tt"
       ],
-      "status": "scheduled",
+      "status": "published",
       "approved": true,
       "scheduled_at": "2026-12-19 19:00",
       "created_at": "2026-12-16 08:38",
-      "updated_at": "2026-12-16 11:02",
-      "published_at": "",
+      "updated_at": "2026-12-20 13:43",
+      "published_at": "2026-12-20 13:43",
       "slide_count": 1,
       "previews": [
+        "media-outbox/quote-card_21_dhamma-1216/card_21_dhamma-ig.jpg",
         "media-outbox/quote-card_21_dhamma-1216/card_21_dhamma.png"
       ],
       "caption_fb": "Most suffering doesn't come from the event itself — it comes from resisting reality in our own mind. 🌿\n\nThe moment you accept, \"This is simply how things are right now,\" the weight lifts — and you finally regain the clarity to act.\n\n🇹🇭 ความทุกข์ส่วนใหญ่ไม่ได้มาจากเหตุการณ์ แต่มาจากการต่อต้านมันในใจ พอยอมรับว่า \"มันเป็นแบบนี้แหละ\" ใจก็เบาลงเยอะครับ\n\n📒 IELTS Vocab: resist (ต่อต้าน) · acceptance (การยอมรับ) · clarity (ความชัดเจนทางใจ)\n\n#TheMoneyNess #EnglishJournal #Mindfulness #Stoicism #PersonalGrowth #ปล่อยวาง #ยอมรับ #ข้อคิด",
       "caption_ig": "Most suffering comes from resisting reality — not the event itself. 🌿\n\nAccept what is. Keep your peace. Then move forward clearly.\n\n🇹🇭 ความทุกข์ส่วนใหญ่ไม่ได้มาจากเหตุการณ์ แต่มาจากการต่อต้านมันในใจ พอยอมรับได้ ใจก็เบาลงเยอะ\n\n#TheMoneyNess #EnglishJournal #Mindfulness #PersonalGrowth #ปล่อยวาง #คำคม",
-      "results": {}
+      "results": {
+        "fb": {
+          "platform": "fb",
+          "post_id": "100488735895510_1165724462715600",
+          "url": "https://www.facebook.com/100488735895510_1165724462715600"
+        },
+        "ig": {
+          "platform": "ig",
+          "post_id": "18021672014963146",
+          "slides": 1,
+          "thumbnail_set": false,
+          "url": "https://www.instagram.com/p/DhKSUvSEznb/"
+        },
+        "tt": {
+          "platform": "tt",
+          "post_id": "p_inbox_url~v2.7721272472536041492",
+          "mode": "photo_inbox",
+          "slides": 1,
+          "status": "SEND_TO_USER_INBOX",
+          "url": "เปิดแอป TikTok หลัก → Inbox (กล่องข้อความ) → System notifications เพื่อเลือกเพลงแล้วโพสต์!"
+        }
+      }
     },
     {
       "id": "costco-ep01",
