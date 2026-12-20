@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20 17:16",
+  "updated": "2026-12-20 17:19",
   "platforms": {
     "fb": {
       "name": "Facebook Page",
@@ -23,11 +23,32 @@
     "tt": {
       "name": "TikTok",
       "connected": true,
-      "mode": "inbox",
-      "note": "พร้อมส่งคลิป (inbox)"
+      "mode": "direct",
+      "note": "พร้อมส่งคลิป (direct)"
     }
   },
   "jobs": [
+    {
+      "id": "covers-v2-preview",
+      "title": "🖼️ [PREVIEW] ปก 2D ไซส์ใหญ่ใหม่ (104px เท่าคลิป Nasdaq — ครอป 3:4 IG Grid)",
+      "kind": "preview",
+      "media_kind": "image",
+      "platforms": [
+        "fb",
+        "ig"
+      ],
+      "status": "ready",
+      "approved": false,
+      "scheduled_at": "",
+      "created_at": "2026-12-20 17:17",
+      "updated_at": "2026-12-20 17:17",
+      "published_at": "",
+      "slide_count": 5,
+      "previews": [],
+      "caption_fb": "เปรียบเทียบสัดส่วนตัวหนังสือใหม่ (Headline 102–104px + Kicker 30px + Thai Sub 36px) ล็อกเป็นมาตรฐานสำหรับทุกคลิป 2D ตั้งแต่ W9 เป็นต้นไปครับ",
+      "caption_ig": "Preview ปก 2D ไซส์ใหญ่ใหม่ (104px)",
+      "results": {}
+    },
     {
       "id": "quote-card_24_letgo-1218",
       "title": "💬 การ์ดคำคม #24 — กำมือแน่น vs แบมือ",
@@ -423,7 +444,7 @@
       "approved": true,
       "scheduled_at": "2026-12-20 19:00",
       "created_at": "2026-12-16 00:11",
-      "updated_at": "2026-12-20 17:15",
+      "updated_at": "2026-12-20 17:19",
       "published_at": "2026-12-20 17:15",
       "slide_count": 1,
       "previews": [
