@@ -5,7 +5,38 @@
 
 ---
 
-## สัปดาห์ปัจจุบัน: 14 – 18 ธ.ค. 2026
+## สัปดาห์ปัจจุบัน: 21 – 25 ธ.ค. 2026
+
+✅ **เลือกโดย `sunday-english-lesson` อาทิตย์ 20 ธ.ค.** — ใช้ธีมนี้จันทร์ 21 ธ.ค. – ศุกร์ 25 ธ.ค.
+ℹ️ เสาร์-อาทิตย์ 26–27 ธ.ค. ไม่ใช่รอบ Shared Mock · **🚨 อาทิตย์หน้า 27 ธ.ค. = รอบสร้างชุด Shared Mock #4 (สอบจริง 2–3 ม.ค. 2027 — รอบตัดสินใจจองสอบของ Ness)** ต้องบันทึกชุดใน `SHARED\mock-staging\brief-2027-01-02-ielts-mock-04.md` เท่านั้น!
+✍️ Sunday Mock 20 ธ.ค. = Writing เต็มชุด Task 1 + Task 2 / 60 นาทีเป๊ะ (การ์ด `i1220mockT1` + `i1220mockT2` · โจทย์ที่สร้างขึ้น) — จังหวะวัดผลแก้ตัวทันทีหลัง `i1113` ได้ Band 4.0 เมื่อ 15 ธ.ค.
+
+**5 คำจาก vocab-list ที่ต้องใช้ให้ได้สัปดาห์นี้:** outweigh · sustainable · downside protection · benchmark · portfolio
+**1 เรื่องที่ต้องแก้สัปดาห์นี้:** กัน 4 นาทีสุดท้ายของทุก Writing task ไว้ตรวจ 2 อย่างเท่านั้น = (1) ตัวพิมพ์ใหญ่ขึ้นต้นทุกประโยค + (2) สะกดคำพื้นฐานให้ถูก (ข้อผิดพลาดซ้ำ 3 ครั้งติด ล่าสุด ~10% ใน `i1113` จน LR ตกเหลือ 3.5) · พร้อมวางแผน 4 ย่อหน้าให้ครบ ≥150 / ≥250 คำและตอบครบทุกฝั่งของโจทย์
+
+**ธีม:** Buy now, pay later (BNPL) หาเงินจากใคร — ร้านค้าหรือผู้ซื้อ (ทำไมผ่อน 0% ไม่ต้องมีบัตรเครดิตถึงโตไว และความเสี่ยงหนี้ครัวเรือนอยู่ตรงไหน)
+**ทำไมธีมนี้:** ต่อยอดตรงจากธีมสัปดาห์ก่อน (credit card interchange fees 1–3%) ไปที่คู่แข่งอย่าง BNPL (Klarna / Affirm / SPayLater / Atome) ที่คิด merchant fee สูงกว่า (~3–6%) · ใกล้ตัวคนไทยและทำคอนเทนต์ The Money Ness ได้ดี · เปิดประเด็นหนี้ผู้บริโภคและการซื้อของตามอารมณ์ที่ออกสอบ IELTS บ่อยมาก · ตรงรอบหมุน **Listening = S2**, **T1 = pie chart**, และ **T2 = Opinion (เริ่มรอบหมุนที่ 3)**
+
+**Angle รายวัน:**
+| วัน | ใช้ธีมยังไง |
+|---|---|
+| จันทร์ (Reading) | บทความเรื่องโมเดลรายได้ของบริษัท BNPL (merchant discount rate 3–6% vs late fees vs interest) และทำไมร้านค้ายอมจ่ายค่าธรรมเนียมแพงกว่าค่ารูดบัตร — morning brief ต้องหาบทความจริงที่เข้าถึงฟรีเอง ห้ามแต่ง URL |
+| อังคาร (Listening) | Listening **S2** ตามรอบ (เพิ่งทำ S1 วันที่ 15 ธ.ค. · รอบที่ 3) + warm-up คลิปใหม่เรื่อง BNPL / หนี้ผู้บริโภค / การซื้อผ่อน — **หมุนสำเนียงไป American หรือ Australian** (สัปดาห์ก่อนใช้ British) |
+| พุธ (Writing T1) | **Pie chart** (รอบหมุนถัดจาก bar chart 16 ธ.ค.): เปรียบเทียบโครงสร้างรายได้ของบริษัท BNPL vs ธนาคารบัตรเครดิต หรือสัดส่วนหมวดสินค้าที่ใช้ BNPL — ตัวเลขสมมติ ต้องบอกในโจทย์ · เน้น overview + ≥150 คำ + ตรวจสะกด/ตัวพิมพ์ใหญ่ 4 นาทีท้าย |
+| พฤหัส (Speaking) | Cue card (ชีวิตประจำวัน): Describe an expensive item you saved up to buy (or bought in instalments) + P3: ทำไมคนรุ่นใหม่ชอบผ่อน 0% / การผ่อนง่ายเกินไปทำให้เกิดหนี้เสียไหม / รัฐควรจำกัดโฆษณาบริการผ่อนจ่ายหรือเปล่า (ฝึก P3 ต่อเนื่อง 4–5 นาที ตาม milestone ธ.ค.) |
+| ศุกร์ (Writing T2) | **Opinion (เริ่มรอบหมุนที่ 3):** "Buy now, pay later" services make it too easy for young people to fall into debt and should be regulated as strictly as credit cards. To what extent do you agree or disagree? |
+
+**Vocab เป้าหมายของสัปดาห์:** instalment · merchant fee · impulse buying · consumer debt · default rate · interest-free · credit check · regulation
+
+**ข้อมูลตั้งต้น:** ยังไม่ได้ตรวจตัวเลขอัตรา merchant fee หรือ default rate ล่าสุดของบริษัท BNPL — morning brief ต้องหาจากแหล่งจริงเอง ห้ามแต่งตัวเลข · ถ้าใช้ตัวเลขสมมติใน T1 ต้องบอกตรงๆ
+
+**Listening warm-up ของสัปดาห์นี้:** ยังไม่ได้เลือก — `morning-study-brief` จันทร์ 21 ธ.ค. ต้องเลือกคลิป 3–4 นาที ที่มี transcript จริง (**สำเนียง American หรือ Australian**) แล้วบันทึกลงตรงนี้
+
+**Backlog:** งานค้างตรวจ 62 การ์ด (20 ธ.ค.: รวม `i1220mockT1` + `i1220mockT2` · สัปดาห์ 14–18 ธ.ค. ออกโจทย์ครบ 5/5 วัน · ส่งตรวจ 1 ชิ้น `i1113` Band 4.0 ย้ายเข้า archive แล้ว) · Shared Mock #3 ยังไม่ยืนยันว่าทำแล้ว
+
+---
+
+## สัปดาห์ก่อนหน้า: 14 – 18 ธ.ค. 2026 (เก็บไว้อ้างอิง — ออกโจทย์ครบ 5/5 · ส่งตรวจ 1 ชิ้น `i1113` Band 4.0)
 
 ✅ **เลือกโดย `sunday-english-lesson` อาทิตย์ 13 ธ.ค.** — ใช้ธีมนี้จันทร์ 14 ธ.ค. – ศุกร์ 18 ธ.ค.
 ℹ️ เสาร์-อาทิตย์ 19–20 ธ.ค. ไม่ใช่รอบ Shared Mock (อาทิตย์ 20 ธ.ค. = สัปดาห์ที่ 3 ของ ธ.ค. → Writing เต็มชุด) · **รอบถัดไป Shared Mock #4 = 2–3 ม.ค. 2027** (รอบตัดสินใจจองสอบของ Ness) → **ต้องสร้างชุดใน task วันอาทิตย์ 27 ธ.ค. (อีก 2 สัปดาห์)**
@@ -22,17 +53,25 @@
 |---|---|
 | จันทร์ (Reading) | บทความเรื่อง 4-party card network (issuing bank / acquiring bank / Visa-Mastercard / merchant): ค่าธรรมเนียม 1–3% แบ่งให้ใครเท่าไหร่ และทำไมบัตร rewards แพงกว่าบัตรเดบิต — morning brief ต้องหาบทความจริงที่เข้าถึงฟรีเอง ห้ามแต่ง URL |
 | อังคาร (Listening) | **เคลียร์คิว Listening S1** ตามรอบ (จบ S4 วันที่ 1 ธ.ค. → เริ่มรอบใหม่ที่ S1; อังคาร 8 ธ.ค. ไม่มี brief) + warm-up คลิปใหม่เรื่องบัตรเครดิต/การจ่ายเงินไร้เงินสด — **หมุนสำเนียงกลับ British หรือ Australian** (สัปดาห์ก่อนใช้ American) |
-| พุธ (Writing T1) | **Bar chart** (รอบหมุนถัดจาก line graph 9 ธ.ค.): เปรียบเทียบโครงสร้างค่าธรรมเนียมรับชำระเงิน หรือส่วนแบ่งวิธีชำระเงินตามกลุ่มอายุ/ประเทศ — ตัวเลขสมมติ ต้องบอกในโจทย์ · เน้นติ๊กครบทุกหมวด + ≥150 คำ + overview "Overall, ..." |
-| พฤหัส (Speaking) | Cue card (ชีวิตประจำวัน): Describe a purchase you made recently that you felt was good (or poor) value for money + P3: เงินสด vs บัตร/QR ใครได้ประโยชน์ใครเสียเปรียบ / ร้านค้าควรบวกค่ารูดบัตรกับลูกค้าไหม / การจ่ายแบบไร้เงินสดทำให้คนใช้จ่ายเกินตัวไหม (เน้นฝึก P3 ต่อเนื่อง 4–5 นาที ตาม milestone ธ.ค.) |
-| ศุกร์ (Writing T2) | **Two-part question** (จบรอบหมุนที่ 2 ครบ 5 แบบ): In many countries, card and mobile payments are rapidly replacing cash, yet small businesses complain about transaction fees. Why are digital payments becoming so dominant, and should governments cap the fees charged to merchants? |
+| พุธ (Writing T1) | **Bar chart** (รอบหมุนถัดจาก line graph 9 ธ.ค.): เปรียบเทียบโครงสร้างค่าธรรมเนียมรับชำระเงิน หรือส่วนแบ่งวิธีชำระเงินตามกลุ่มอายุ/ประเทศ — ตัวเลขสมมติ ต้องบอกในโจทย์ · เน้นติ๊กครบทุกหมวด + ≥150 คำ + overview "Overall, ..." (ออกโจทย์แล้ว 16 ธ.ค. — การ์ด `i1216` · 4 วิธีชำระเงิน × 3 องค์ประกอบค่าธรรมเนียม) |
+| พฤหัส (Speaking) | Cue card (ชีวิตประจำวัน): Describe a purchase you made recently that you felt was good (or poor) value for money + P3: เงินสด vs บัตร/QR ใครได้ประโยชน์ใครเสียเปรียบ / ร้านค้าควรบวกค่ารูดบัตรกับลูกค้าไหม / การจ่ายแบบไร้เงินสดทำให้คนใช้จ่ายเกินตัวไหม (เน้นฝึก P3 ต่อเนื่อง 4–5 นาที ตาม milestone ธ.ค.) (ออกโจทย์แล้ว 17 ธ.ค. — การ์ด `i1217`) |
+| ศุกร์ (Writing T2) | **Two-part question** (จบรอบหมุนที่ 2 ครบ 5 แบบ): In many countries, card and mobile payments are rapidly replacing cash, yet small businesses complain about transaction fees. Why are digital payments becoming so dominant, and should governments cap the fees charged to merchants? (ออกโจทย์แล้ว 18 ธ.ค. — การ์ด `i1218`) |
 
 **Vocab เป้าหมายของสัปดาห์:** interchange fee · merchant · issuer · acquirer · transaction · surcharge · cashless · cap (v./n.)
 
 **ข้อมูลตั้งต้น:** ยังไม่ได้ตรวจตัวเลขอัตรา interchange ล่าสุดรายประเทศ — morning brief ต้องหาจากแหล่งจริงเอง ห้ามแต่งตัวเลข · ถ้าใช้ตัวเลขสมมติใน T1 ต้องบอกตรงๆ
 
-**Listening warm-up ของสัปดาห์นี้:** ยังไม่ได้เลือก — `morning-study-brief` จันทร์ 14 ธ.ค. ต้องเลือกคลิป 3–4 นาที ที่มี transcript จริง (**สำเนียง British หรือ Australian**) แล้วบันทึกลงตรงนี้
+**Listening warm-up ของสัปดาห์นี้:**
+- ✅ **เลือกแล้ว (14 ธ.ค.) — fallback:** "How would you like to pay?" — BBC Learning English, *6 Minute English* (EP 160211 · Alice & Neil · ~6 นาที · สำเนียง **British** ✅ หมุนกลับจาก American)
+  https://www.bbc.co.uk/learningenglish/english/features/6-minute-english/ep-160211 (มีเสียง + transcript + PDF worksheet ในหน้าเดียวกัน)
+- หาคลิป British/Australian 3–4 นาทีที่เจาะเรื่อง interchange fee โดยตรงและมี transcript ฟรีไม่เจอ → ใช้ BBC 6 Minute English แทนตามกฎ fallback (ตรงธีมการจ่ายด้วยบัตร contactless และสังคมไร้เงินสด)
+- โหมด: จ. ฟังดิบ · อ. ฟังซ้ำ+จด · พ. พร้อม transcript · พฤ. shadowing · ศ. ถอดเทป 1 นาทีแรก
 
-**Backlog:** งานค้างตรวจ 56 การ์ด (13 ธ.ค.: รวม `i1213mock` · สัปดาห์ 7–11 ธ.ค. ออกโจทย์ 4/5 ขาด อ. Listening S1 · ส่งกลับตรวจ 0) · Shared Mock #3 ยังไม่ยืนยันว่าทำแล้ว
+**Reading จันทร์ 14 ธ.ค. (ใช้แล้ว):** The Conversation — "How Canada’s new credit card surcharge will affect consumers and businesses" (Laurence Ashworth, 15 พ.ย. 2022) ~935 คำ (Section A–D ตามหัวข้อย่อย)
+  https://theconversation.com/how-canadas-new-credit-card-surcharge-will-affect-consumers-and-businesses-193500
+  ข้อมูลในบทความ: Canada avg interchange ~1.5% (1–2.5%) · เงินส่วนใหญ่ไปที่ issuing bank, card networks ได้ส่วนน้อย · คดี class-action $188M settlement (ไม่ยอมรับผิด) + Visa/Mastercard ยกเลิก no-surcharge rule · U.K. แบน surcharge ปี 2018 · CFIB survey: 19% ตั้งใจเก็บ / 15% ไม่เก็บ / 40% ไม่แน่ใจ / 26% ทำตามคนอื่น · **ไม่ได้พูดถึง acquirer โดยตรง** (เสริมไว้ในกล่องความรู้ท้ายโจทย์) — ตัวเลขเป็นข้อมูลปี 2022 ถ้าวันพุธ T1 ใช้ตัวเลขสมมติ ต้องระบุตรงๆ
+
+**Backlog:** งานค้างตรวจ 60 การ์ด (18 ธ.ค.: รวม `i1218` Writing T2 — ออกโจทย์ครบ **5/5 วัน** · 17 ธ.ค.: `i1217` Speaking · 16 ธ.ค.: `i1216` Writing T1 · 15 ธ.ค.: `i1215` Listening S1 + ส่งตรวจ `i1113` Band 4.0 ย้ายเข้า archive แล้ว · 14 ธ.ค.: `i1214` Reading) · Shared Mock #3 ยังไม่ยืนยันว่าทำแล้ว
 
 ---
 
@@ -272,7 +311,6 @@
 - SWIFT กับระบบชำระเงินระหว่างประเทศ ทำงานยังไงและใครคุม
 - Sovereign wealth fund — กองทุนความมั่งคั่งแห่งชาติลงทุนอะไร
 - ทำไมหุ้น dividend กับหุ้น growth ถึงเหมาะกับนักลงทุนคนละแบบ
-- Buy now, pay later (BNPL) หาเงินจากใคร — ร้านค้าหรือผู้ซื้อ
 - ผู้ออก stablecoin หาเงินจากดอกเบี้ยพันธบัตรที่ค้ำเหรียญ
 - โปรแกรมสะสมไมล์ของสายการบิน — ขายไมล์ทำเงินมากกว่าขายตั๋ว?
 - Take rate ของแพลตฟอร์ม ride-hailing / food delivery (เช่น Grab)
@@ -293,4 +331,5 @@
 - Nasdaq หารายได้จากอะไรบ้าง (23–27 พ.ย. 2026 — ออกโจทย์ครบ 5/5)
 - Credit rating agency (S&P, Moody's, Fitch) หากินยังไงและมีอำนาจแค่ไหน (30 พ.ย.–4 ธ.ค. 2026 — ออกโจทย์ครบ 5/5)
 - ทำไม insurance ถึงเป็นธุรกิจ "เงินลอยตัว" (float) (7–11 ธ.ค. 2026 — ออกโจทย์ 4/5 ขาด อ. Listening S1)
-- ค่าธรรมเนียม interchange ของบัตรเครดิต 1–3% ใครได้เงินบ้าง (14–18 ธ.ค. 2026 — สัปดาห์ปัจจุบัน)
+- ค่าธรรมเนียม interchange ของบัตรเครดิต 1–3% ใครได้เงินบ้าง (14–18 ธ.ค. 2026 — ออกโจทย์ครบ 5/5)
+- Buy now, pay later (BNPL) หาเงินจากใคร — ร้านค้าหรือผู้ซื้อ (21–25 ธ.ค. 2026 — สัปดาห์ปัจจุบัน)
