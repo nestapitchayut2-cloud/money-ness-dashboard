@@ -1,63 +1,54 @@
 {
-  "updated": "2026-11-14",
-  "note": "คิวอัดคลิปยาว — Content OS ดึงเข้า 📋 คิว คอลัมน์ 🎥 ถ่าย/อัด อัตโนมัติ (ครั้งเดียวต่อ id)",
+  "updated": "2026-12-20",
+  "note": "คิวอัดคลิปยาว YouTube (Track B · 🇹🇭 ภาษาไทยก่อน → อังกฤษซ้ำทีหลัง) — แบ่งถ่ายเป็นรอบหลบวันสอบ Mock #4 (2–3 ม.ค.)",
   "items": [
     {
-      "id": "q-ld-ep1",
-      "title": "Life Design EP.1 — ถ้าชีวิตไม่ได้มีแค่เรื่องเงิน แล้วเรากำลังให้อะไรสำคัญเกินไป?",
+      "id": "q-ld-ep1-th",
+      "title": "[รอบ 1 · ส.26 ธ.ค.] Life Design EP.1 — ถ้าชีวิตไม่ได้มีแค่เรื่องเงิน แล้วเรากำลังให้อะไรสำคัญเกินไป?",
       "stream": "flagship",
       "flavor": "คำถาม",
       "status": "record",
-      "notes": "🎥 คิว 1 · ซีรีส์ แล้วจะเอาชีวิตไปทำอะไร · อัด EP.1→2→3 ต่อกัน · English Journal เสียงนิ่ง ~8 นาที · ไฟล์ THE-MONEY-NESS/series-life-design/01-มิติชีวิตคืออะไร.md"
+      "notes": "🎥 รอบ 1 (1A) · 🇹🇭 ภาษาไทย ~8 นาที · สคริปต์พร้อม: THE-MONEY-NESS/series-life-design/_thai-drafts/01-มิติชีวิตคืออะไร.md · เป้าปล่อย อ.29 ธ.ค."
     },
     {
-      "id": "q-ld-ep2",
-      "title": "Life Design EP.2 — เงินที่ผมหามาทั้งหมด มันซื้ออะไรให้ผมได้จริงๆ",
-      "stream": "flagship",
-      "flavor": "คำถาม",
-      "status": "record",
-      "notes": "🎥 คิว 2 · ซีรีส์ แล้วจะเอาชีวิตไปทำอะไร · อัด EP.1→2→3 ต่อกัน · English Journal เสียงนิ่ง ~8 นาที · ไฟล์ THE-MONEY-NESS/series-life-design/02-เงิน.md"
-    },
-    {
-      "id": "q-ld-ep3",
-      "title": "Life Design EP.3 — เงิน ภาค 2: คำถามที่ยังตามหลอนผม",
-      "stream": "flagship",
-      "flavor": "คำถาม",
-      "status": "record",
-      "notes": "🎥 คิว 3 · ซีรีส์ แล้วจะเอาชีวิตไปทำอะไร · อัด EP.1→2→3 ต่อกัน · English Journal เสียงนิ่ง ~8 นาที · ไฟล์ THE-MONEY-NESS/series-life-design/03-เงิน-ตัวเลือก1-ภาค2ทฤษฎี.md"
-    },
-    {
-      "id": "q-w3-slip",
-      "title": "W3 · 📝 คู่มือ บท 1 — อ่านสลิปเงินเดือนให้ออก (gross ≠ net)",
-      "stream": "flagship",
-      "flavor": "กลไก",
-      "status": "record",
-      "notes": "🎥 คิว 4 · พร้อมอัด · เติมชื่อช่องจริงในสลิปก่อน · Content-Pipeline/weekly/W3-2026-11-09/01-กลไก.md"
-    },
-    {
-      "id": "q-w3-naval",
-      "title": "W3 · Naval — คนรวยเป็นเจ้าของสิ่งที่ทำงานตอนหลับ",
+      "id": "q-yt-musashi-th",
+      "title": "[รอบ 1 · ส.26 ธ.ค.] ทำไม 'ทอย' ถึงเสียดายที่เพิ่งอ่านมูซาชิ (ยอมรับความจริง & เลิกหาทางลัด)",
       "stream": "flagship",
       "flavor": "บทเรียน",
       "status": "record",
-      "notes": "🎥 คิว 5 · พร้อมอัด · เติม [...] ตัวอย่างงานจริง · W3/04-บทเรียน.md"
+      "notes": "🎥 รอบ 1 (1B) · 🇹🇭 ภาษาไทย ~6-7 นาที (จาก D:Code EP.71) · สคริปต์พร้อม: THE-MONEY-NESS/content-briefs/dcode-ep71/02b-post-and-script-musashi-basics.md · เป้าปล่อย พฤ.1 ม.ค."
     },
     {
-      "id": "q-w3-salary",
-      "title": "W3 · เงินเดือนขึ้นแล้วทำไมไม่รู้สึกรวยขึ้น (hedonic treadmill)",
+      "id": "q-ld-ep2-th",
+      "title": "[รอบ 2 · ส.9 ม.ค.] Life Design EP.2 — เงินที่ผมหามาทั้งหมด มันซื้ออะไรให้ผมได้จริงๆ",
       "stream": "flagship",
       "flavor": "คำถาม",
       "status": "record",
-      "notes": "🎥 ฉบับ 3 นาที (W3/03-คำถาม-3นาที.md) · ฉบับเต็ม 8 นาทีอยู่ท้ายสคริปต์"
+      "notes": "🎥 รอบ 2 (2A · หลังสอบ Shared Mock IELTS #4) · 🇹🇭 ภาษาไทย ~8 นาที · สคริปต์พร้อม: THE-MONEY-NESS/series-life-design/_thai-drafts/02-เงิน.md"
     },
     {
-      "id": "q-w3-nasdaq",
-      "title": "Nasdaq ร่วง 5.5% ในวันเดียว — เกิดอะไรขึ้น และคนถือกองทุนหุ้นเทคควรเช็กอะไรก่อนกดขาย",
+      "id": "q-yt-dcode-r2",
+      "title": "[รอบ 2 · ส.9 ม.ค.] D:Code EP.71 — คนที่บ้านไม่ได้รอเรา หรือ เงินในอากาศ vs สินทรัพย์ที่เลี้ยงเรา",
       "stream": "flagship",
-      "flavor": "แกะ",
+      "flavor": "คำถาม",
       "status": "record",
-      "notes": "⏰ ข่าว 5 พ.ย. เริ่มเก่าแล้ว (ตลาดเด้งกลับ) — อัดภายในสัปดาห์นี้ หรือย้ายไป 🅿️ พัก · W3/02-แกะ-ด่วน-Nasdaq-ร่วง.md",
-      "fromInbox": "news-2026-11-06-01"
+      "notes": "🎥 รอบ 2 (2B) · 🇹🇭 ภาษาไทย ~7 นาที · บรีฟพร้อม: THE-MONEY-NESS/content-briefs/dcode-ep71/03 & 04 (รอเนสเลือกตอนรีวิว)"
+    },
+    {
+      "id": "q-ld-ep3-th",
+      "title": "[รอบ 3 · ส.23 ม.ค.] Life Design EP.3 — เงิน ภาค 2: คำถามที่ยังตามหลอนผม",
+      "stream": "flagship",
+      "flavor": "คำถาม",
+      "status": "record",
+      "notes": "🎥 รอบ 3 (3A) · 🇹🇭 ภาษาไทย ~8 นาที · สคริปต์พร้อม: THE-MONEY-NESS/series-life-design/_thai-drafts/03-เงิน-ตัวเลือก1-ภาค2ทฤษฎี.md"
+    },
+    {
+      "id": "q-yt-4000w-th",
+      "title": "[รอบ 3 · ส.23 ม.ค.] 100% ง่ายกว่า 99% — 4,000 สัปดาห์ & Make Real Decision",
+      "stream": "flagship",
+      "flavor": "บทเรียน",
+      "status": "record",
+      "notes": "🎥 รอบ 3 (3B) · 🇹🇭 ภาษาไทย ~7 นาที · บรีฟพร้อม: THE-MONEY-NESS/content-briefs/dcode-ep71/06-4000-weeks-and-real-decision.md"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20 17:39",
+  "updated": "2026-12-20 17:53",
   "platforms": {
     "fb": {
       "name": "Facebook Page",
@@ -208,7 +208,7 @@
         "yt": {
           "platform": "yt",
           "post_id": "QuQ8laLVG08",
-          "privacy": "unlisted",
+          "privacy": "public",
           "thumbnail_set": true,
           "url": "https://youtu.be/QuQ8laLVG08"
         }
@@ -471,7 +471,7 @@
         "yt": {
           "platform": "yt",
           "post_id": "u4Jw_5h7BR4",
-          "privacy": "unlisted",
+          "privacy": "public",
           "thumbnail_set": true,
           "url": "https://youtu.be/u4Jw_5h7BR4"
         },
