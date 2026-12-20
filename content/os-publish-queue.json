@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20 17:14",
+  "updated": "2026-12-20 17:15",
   "platforms": {
     "fb": {
       "name": "Facebook Page",
@@ -416,15 +416,15 @@
       "approved": true,
       "scheduled_at": "2026-12-20 19:00",
       "created_at": "2026-12-16 00:11",
-      "updated_at": "2026-12-20 17:14",
-      "published_at": "2026-12-20 15:00",
+      "updated_at": "2026-12-20 17:15",
+      "published_at": "2026-12-20 17:15",
       "slide_count": 1,
       "previews": [
         "media-outbox/w6-toldbyt-60s/cover-reel.jpg",
         "media-outbox/w6-toldbyt-60s/cover-w6-toldbyt-60s.png",
         "media-outbox/w6-toldbyt-60s/frame-1.png"
       ],
-      "caption_fb": "Before investing your first baht, fix these 2 quiet leaks first. ☔ (1-Min English Journal · Entry #03)\n\nMany beginners rush straight into stocks or crypto while ignoring 2 silent leaks: zero emergency buffer and 16–25% high-interest debt. One sudden car repair or hospital bill can force you to sell your portfolio at a loss overnight.\n\n✅ 3-Step Order Before Investing:\n1) Build a 1-month starter cash buffer\n2) Wipe out all high-interest debt (>15%)\n3) Complete a 3–6 month liquid buffer — then invest calmly\n\n🇹🇭 สรุปสั้นๆ: ก่อนลงทุนบาทแรก อย่าลืมอุด 2 รูรั่ว (เงินสำรองฉุกเฉิน + หนี้ดอกแพง 16–25%) ไม่งั้นวันไหนมีเหตุฉุกเฉิน เราจะถูกบังคับให้ขายพอร์ตตอนขาดทุนครับ\n\n📒 IELTS Vocab: buffer (เงินกันชน) · liquid (สภาพคล่องสูง) · installment (งวดผ่อน) · compound (ทบต้น)\n\n💬 Which step are you on right now — 1, 2, or 3? Comment below! 👇\n\n#TheMoneyNess #EnglishJournal #LearnEnglish #PersonalFinance #IELTSVocab #EmergencyFund #การเงิน #ฝึกภาษาอังกฤษ",
+      "caption_fb": "Before investing your first baht, fix these 2 quiet leaks first. ☔ (1-Min English Journal · Entry #03)\n\nMany beginners rush straight into stocks or crypto while ignoring 2 silent leaks: zero emergency buffer and 16–25% high-interest debt. One sudden car repair or hospital bill can force you to sell your portfolio at a loss overnight.\n\n✅ 3-Step Order Before Investing:\n1) Build a 1-month starter cash buffer\n2) Wipe out all high-interest debt (15%+)\n3) Complete a 3–6 month liquid buffer — then invest calmly\n\n🇹🇭 สรุปสั้นๆ: ก่อนลงทุนบาทแรก อย่าลืมอุด 2 รูรั่ว (เงินสำรองฉุกเฉิน + หนี้ดอกแพง 16–25%) ไม่งั้นวันไหนมีเหตุฉุกเฉิน เราจะถูกบังคับให้ขายพอร์ตตอนขาดทุนครับ\n\n📒 IELTS Vocab: buffer (เงินกันชน) · liquid (สภาพคล่องสูง) · installment (งวดผ่อน) · compound (ทบต้น)\n\n💬 Which step are you on right now — 1, 2, or 3? Comment below! 👇\n\n#TheMoneyNess #EnglishJournal #LearnEnglish #PersonalFinance #IELTSVocab #EmergencyFund #การเงิน #ฝึกภาษาอังกฤษ",
       "caption_ig": "Before investing your first baht, fix these 2 quiet leaks first. ☔\nฝึกภาษาอังกฤษ + การเงินจบใน 1 นาที (Entry #03)\n\n📒 Vocab from this story (B2 → IELTS 7):\n• buffer (n.) = เงินกันชนสำรอง\n• liquid (adj.) = สภาพคล่องสูง ถอนง่าย\n• installment (n.) = งวดผ่อนชำระ\n• compound (v.) = ทบต้นเติบโต\n\nBuild the umbrella before it rains. ☂️\n💬 Which step are you on — 1, 2, or 3? Comment below!\n\n#TheMoneyNess #EnglishJournal #LearnEnglish #PersonalFinance #IELTSVocab #EmergencyFund #การเงิน #ฝึกภาษาอังกฤษ",
       "results": {
         "fb": {
@@ -439,6 +439,13 @@
           "slides": 1,
           "thumbnail_set": true,
           "url": "https://www.instagram.com/reel/DhKbGpZyC1D/"
+        },
+        "yt": {
+          "platform": "yt",
+          "post_id": "u4Jw_5h7BR4",
+          "privacy": "unlisted",
+          "thumbnail_set": true,
+          "url": "https://youtu.be/u4Jw_5h7BR4"
         }
       }
     },

@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-20 17:14",
+  "updated": "2026-12-20 17:15",
   "posts": [
     {
       "id": "w6-toldbyt-60s",
       "title": "Before Investing, Fix These 2 Leaks (Learn English + Finance · Entry #03)",
       "kind": "video",
-      "published_at": "2026-12-20 15:00",
+      "published_at": "2026-12-20 17:15",
       "date": "2026-12-20",
       "platforms": {
         "fb": {
@@ -20,6 +20,13 @@
           "slides": 1,
           "thumbnail_set": true,
           "url": "https://www.instagram.com/reel/DhKbGpZyC1D/"
+        },
+        "yt": {
+          "platform": "yt",
+          "post_id": "u4Jw_5h7BR4",
+          "privacy": "unlisted",
+          "thumbnail_set": true,
+          "url": "https://youtu.be/u4Jw_5h7BR4"
         }
       },
       "stats": {},
