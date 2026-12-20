@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-20 17:38",
+  "updated": "2026-12-20 17:39",
   "posts": [
     {
       "id": "w6-toldbyt-60s",
       "title": "Before Investing, Fix These 2 Leaks (Learn English + Finance · Entry #03)",
       "kind": "video",
-      "published_at": "2026-12-20 17:38",
+      "published_at": "2026-12-20 17:39",
       "date": "2026-12-20",
       "platforms": {
         "fb": {
@@ -30,12 +30,12 @@
         },
         "tt": {
           "platform": "tt",
-          "post_id": "v_inbox_file~v2.7721333291807115285",
-          "mode": "inbox",
-          "privacy": "inbox",
-          "status": "SEND_TO_USER_INBOX",
-          "url": "https://www.tiktok.com/tiktokstudio",
-          "fallback_reason": "studio_error: กดโพสต์บน TikTok Studio แล้วแต่ไม่พบสัญญาณยืนยันภายใน 60 วิ (url=https://www.tiktok.com/tiktokstudio/upload)"
+          "post_id": "studio_1797763175",
+          "mode": "studio_public",
+          "privacy": "PUBLIC",
+          "status": "PUBLISHED",
+          "url": "https://www.tiktok.com/@the.money.ness",
+          "studio_url": "https://www.tiktok.com/tiktokstudio/content"
         }
       },
       "stats": {},
