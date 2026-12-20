@@ -646,6 +646,7 @@
   <p class="page-lead">ศูนย์กลางงาน The Money Ness: Content OS + Auto-Post 4 แพลตฟอร์ม · คลังไอเดีย · สร้าง Prompt · Topic Map</p>
   <div class="tab-nav">
     <button class="tab-btn active" onclick="openTab('content','os',this)">🚀 Content OS & Auto-Post</button>
+    <button class="tab-btn" onclick="openTab('content','schedule',this)">🗓️ ตารางงาน (Track A+B)</button>
     <button class="tab-btn" onclick="openTab('content','ideas',this)">💡 ไอเดีย (Inbox + คลัง)</button>
     <button class="tab-btn" onclick="openTab('content','prompt',this)">⚡ สร้าง Prompt & คำสั่ง</button>
     <button class="tab-btn" onclick="openTab('content','topics',this)">📘 Topic Map</button>
@@ -658,6 +659,9 @@
       <button class="link-btn" style="margin:0;color:var(--accent)" onclick="openPrivateHQ('content')">🎛️ เปิด Auto-Post Control บน Mini PC HQ ↗</button>
     </div>
   </div>
+  <div class="tab-panel" data-tgroup="content" data-tab="schedule"><div class="card">
+    <div id="masterScheduleBox"><div class="empty">กำลังโหลดตารางงาน…</div></div>
+  </div></div>
   <div class="tab-panel" data-tgroup="content" data-tab="ideas"><div class="card">
     <div id="ideaInbox" style="margin-bottom:16px"></div>
     <div id="osMobileInbox" style="margin-bottom:16px"></div>
@@ -2138,6 +2142,96 @@ function saveCalendarId() {
 }
 function resetCalendarId() { try { localStorage.removeItem('mnd_gcal_id'); } catch (e) {} renderCalendar(); }
 
+async function renderMasterSchedule() {
+  const box = document.getElementById('masterScheduleBox');
+  if (!box) return;
+  try {
+    const res = await fetch('content/os-schedule.json?t=' + Date.now());
+    if (!res.ok) {
+      box.innerHTML = '<div class="empty">ยังไม่พบข้อมูลตารางงาน (content/os-schedule.json)</div>';
+      return;
+    }
+    const sched = await res.json();
+    const batches = sched.filming_batches || [];
+    const weeks = sched.weeks || [];
+    const stColor = {
+      scheduled: 'var(--accent)', planned: 'var(--info)', proposed: 'var(--warn)',
+      approved_wait_sat_eve: 'var(--good)', rendering: 'var(--violet)',
+      rendered: 'var(--good)', filmed: 'var(--good)', done: 'var(--good)',
+      needs_topic_change: 'var(--bad)'
+    };
+    const stText = {
+      scheduled: '🎯 พร้อมถ่ายทำ', planned: '🗓️ วางแผนไว้', proposed: '📝 รอรีวิวใน Discord',
+      approved_wait_sat_eve: '✅ อนุมัติแล้ว', rendering: '⚙️ กำลัง Render',
+      rendered: '🎉 Render เสร็จแล้ว', filmed: '🎬 ถ่ายแล้ว', done: '✅ เสร็จแล้ว',
+      needs_topic_change: '✏️ รอปรับหัวข้อ'
+    };
+
+    const batchHtml = batches.map(b => {
+      const c = stColor[b.status] || 'var(--muted)';
+      const lbl = stText[b.status] || b.status || '';
+      const eps = (b.episodes || []).map(ep => `
+        <div style="padding:8px 10px;border-radius:8px;background:var(--surface-2);border:1px solid var(--border-soft);margin-top:6px">
+          <div style="font-weight:600;color:var(--text-strong);font-size:13px">${escHtml(ep.code || '')} — ${escHtml(ep.title || '')}</div>
+          <div style="font-size:11px;color:var(--muted);margin-top:2px">⏱ ${escHtml(ep.duration || '')} · ปล่อย: ${escHtml(ep.target_release || '')} · 📄 <code>${escHtml(ep.script_path || '')}</code></div>
+        </div>
+      `).join('');
+      const broll = (b.broll_checklist || []).length
+        ? `<div style="font-size:11px;color:var(--muted-2);margin-top:8px">🎞️ B-roll: ${b.broll_checklist.map(x => escHtml(x)).join(' · ')}</div>`
+        : '';
+      return `
+        <div style="padding:12px 14px;border-radius:10px;background:var(--surface);border:1px solid var(--border);margin-bottom:10px">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap">
+            <div style="font-weight:700;color:var(--text-strong);font-size:14px">🎥 ${escHtml(b.label || b.batch_id)}</div>
+            <span style="font-size:11px;padding:2px 8px;border-radius:999px;border:1px solid ${c};color:${c}">${escHtml(b.shoot_date || '')} · ~${b.est_minutes || 60} นาที · ${escHtml(lbl)}</span>
+          </div>
+          ${eps}${broll}
+        </div>`;
+    }).join('') || '<div class="empty">ยังไม่มีรอบถ่าย Track B</div>';
+
+    const weekHtml = weeks.map(w => {
+      const c = stColor[w.status] || 'var(--muted)';
+      const lbl = stText[w.status] || w.status || '';
+      const items = (w.items || []).map(it => `
+        <div style="display:flex;justify-content:space-between;gap:10px;padding:6px 0;border-bottom:1px solid var(--border-soft);font-size:12px">
+          <div>
+            <span style="color:var(--accent);font-weight:600">${escHtml(it.day || '')}</span> ·
+            <span style="color:var(--muted)">${escHtml(it.stream || '')}</span> —
+            <span style="color:var(--text-strong)">${escHtml(it.title || '')}</span>
+          </div>
+          <div style="color:var(--muted-2);white-space:nowrap;font-size:11px">${escHtml(it.format || '')}</div>
+        </div>
+      `).join('');
+      const flex = w.flex_note ? `<div style="font-size:11px;color:var(--warn);margin-top:8px">📰 ${escHtml(w.flex_note)}</div>` : '';
+      return `
+        <div style="padding:12px 14px;border-radius:10px;background:var(--surface);border:1px solid var(--border);margin-bottom:10px">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:6px">
+            <div style="font-weight:700;color:var(--text-strong);font-size:14px">📅 ${escHtml(w.week_id)} (${escHtml(w.post_range || '')})</div>
+            <span style="font-size:11px;padding:2px 8px;border-radius:999px;border:1px solid ${c};color:${c}">${escHtml(lbl)}</span>
+          </div>
+          <div style="font-size:12px;color:var(--info);margin-bottom:8px">🎯 ${escHtml(w.theme || '')} · รีวิว: ${escHtml(w.review_date || '-')}</div>
+          ${items}${flex}
+        </div>`;
+    }).join('') || '<div class="empty">ยังไม่มีแผนรายสัปดาห์ Track A</div>';
+
+    box.innerHTML = `
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:14px">
+        <div>
+          <div class="card-title" style="margin:0">🗓️ ตารางผลิตคอนเทนต์รวม (Track A + Track B)</div>
+          <div style="font-size:12px;color:var(--muted);margin-top:3px">รีวิวอนุมัติหัวข้อ Track A &amp; รับสคริปต์วันถ่าย Track B ได้ทันทีใน Discord <code>#ideas-content</code> (<code>!plan</code> / <code>!filming</code>)</div>
+        </div>
+        <span style="font-size:11px;color:var(--muted-2)">อัปเดตล่าสุด: ${escHtml(sched.updated || '-')}</span>
+      </div>
+      <div style="font-weight:700;color:var(--warn);font-size:13px;margin:8px 0">🎬 Track B — รอบถ่ายทำ YouTube 16:9 ภาษาไทย (2 คลิป/รอบ · ส่งสคริปต์เข้า Discord 19:00 คืนก่อนถ่าย &amp; 08:00 วันถ่าย)</div>
+      ${batchHtml}
+      <div style="font-weight:700;color:var(--accent);font-size:13px;margin:14px 0 8px">📱 Track A — แผนโพสต์รายสัปดาห์ (2D / Carousel / Quote · เสนอรีวิวทุกเสาร์ 09:00)</div>
+      ${weekHtml}
+    `;
+  } catch (e) {
+    box.innerHTML = '<div class="empty">โหลดตารางงานไม่สำเร็จ: ' + escHtml(String(e)) + '</div>';
+  }
+}
+
 // ── Boot: Load all JSON modules in parallel ──
 async function bootDashboard() {
   renderHabits();
@@ -2146,6 +2240,7 @@ async function bootDashboard() {
   renderIdeaInbox();
   renderTodayQueue();
   renderAutoPostPulse();
+  renderMasterSchedule();
   renderOsMobileInbox();
   restoreTabs();
   try {

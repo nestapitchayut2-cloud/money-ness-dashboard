@@ -1,0 +1,278 @@
+{
+  "cadence": {
+    "propose_weekday": 5,
+    "propose_hour": 9,
+    "render_weekday": 5,
+    "render_hour": 18,
+    "sunday_nudge_weekday": 6,
+    "sunday_nudge_hour": 9,
+    "sunday_nudge_minute": 30,
+    "filming_remind_eve_hour": 19,
+    "filming_remind_day_hour": 8,
+    "channel": "ideas-content"
+  },
+  "weeks": [
+    {
+      "week_id": "W9",
+      "review_date": "2026-12-19",
+      "post_range": "21–27 ธ.ค. 2569 (Track A + ถ่าย YouTube ไทย รอบ 1 ส.26 ธ.ค.)",
+      "theme": "ยิงปืนนัดเดียวได้ IELTS (Visa) + ปิดคู่มือบท 1 + ถ่ายทำ YouTube ไทย รอบ 1",
+      "status": "proposed",
+      "approved_at": "",
+      "rendered_at": "",
+      "items": [
+        {
+          "day": "จันทร์ 21 ธ.ค.",
+          "slot": "2026-12-21 19:00",
+          "stream": "🔧 คู่มือ บท 1",
+          "format": "Carousel 7 สไลด์ Bilingual (Notebook Ink-Line)",
+          "title": "Read Your Payslip Like a Pro (Where Your 3,000 THB Goes)",
+          "source": "Projects/Content-Pipeline/weekly/W3-2026-11-09/01-กลไก.md"
+        },
+        {
+          "day": "อังคาร 22 ธ.ค.",
+          "slot": "2026-12-22 19:00",
+          "stream": "💬 การ์ดคำคม",
+          "format": "Quote Card + แคปชั่น Eng-First + ศัพท์ IELTS",
+          "title": "Quote Card #15 (คติสอนใจ)",
+          "source": "Projects/Quick-Content-Quotes/"
+        },
+        {
+          "day": "พุธ 23 ธ.ค.",
+          "slot": "2026-12-23 19:00",
+          "stream": "🔍 แกะธุรกิจ (Flagship)",
+          "format": "คลิป 9:16 2D สมจริง + โลโก้ VISA จริง + ปก 9:16 Eng-First",
+          "title": "EP.03 Visa — Zero Loans, 50%+ Profit Margin on Every Swipe",
+          "source": "Projects/Content-Pipeline/weekly/W8-2026-12-14/02-แกะ-Visa-4นาที.md"
+        },
+        {
+          "day": "พฤหัส 24 ธ.ค. (Flex)",
+          "slot": "2026-12-24 19:00",
+          "stream": "📝 โพสต์เดี่ยว / มูซาชิ",
+          "format": "Single Image + Long-form Caption (FB/IG)",
+          "title": "ทำไมต้องอ่าน 'มูซาชิ' ให้เร็วที่สุดในชีวิต (4 กฎจาก D:Code EP.71)",
+          "source": "THE-MONEY-NESS/content-briefs/dcode-ep71/02b-post-and-script-musashi-basics.md"
+        },
+        {
+          "day": "ศุกร์ 25 ธ.ค.",
+          "slot": "2026-12-25 19:00",
+          "stream": "❓ คำถาม (Life Design)",
+          "format": "คลิป 9:16 2D Storytelling Editorial + ปก 9:16 Eng-First",
+          "title": "EP.04 FIRE — Freedom, or Just Running Away from a Job You Hate?",
+          "source": "Projects/Content-Pipeline/weekly/W8-2026-12-14/03-คำถาม-4นาที.md"
+        },
+        {
+          "day": "เสาร์ 26 ธ.ค.",
+          "slot": "2026-12-26 19:00",
+          "stream": "💬 การ์ดคำคม",
+          "format": "Quote Card + แคปชั่น Eng-First + ศัพท์ IELTS",
+          "title": "Quote Card #24 (ปล่อยวาง / Letting Go)",
+          "source": "Projects/Content-Pipeline/weekly/W8-2026-12-14/05-quote-cards.md"
+        }
+      ],
+      "flex_note": "เสาร์ 26 ธ.ค. (เช้า) = 🎥 ถ่ายทำ Track B รอบที่ 1 (Life Design EP.1 + มูซาชิ ภาษาไทย) · บอทจะส่งสคริปต์แจ้งเตือนให้อีกทีคืนวันศุกร์ครับ!",
+      "proposed_at": "2026-12-20 18:10",
+      "discord_message_id": 1584166084515467415,
+      "reminded_sunday_at": "2026-12-20 18:10"
+    },
+    {
+      "week_id": "W10",
+      "review_date": "2026-12-26",
+      "post_range": "28 ธ.ค. 2569 – 3 ม.ค. 2570",
+      "theme": "ปลุกซีรีส์หุ้นโลก (AI Memory Chips · โลโก้ 11 แบรนด์) + Die With Zero + ปล่อย YouTube ไทยรอบ 1",
+      "status": "planned",
+      "proposed_at": "",
+      "approved_at": "",
+      "rendered_at": "",
+      "reminded_sunday_at": "",
+      "items": [
+        {
+          "day": "จันทร์ 28 ธ.ค.",
+          "slot": "2026-12-28 19:00",
+          "stream": "🔧 คู่มือ บท 2",
+          "format": "Carousel 7 สไลด์ Bilingual (Notebook Ink-Line)",
+          "title": "Your First Credit Card — A Tool, Not Extra Salary",
+          "source": "Projects/Content-Pipeline/weekly/W4-2026-11-16/01-กลไก.md"
+        },
+        {
+          "day": "อังคาร 29 ธ.ค.",
+          "slot": "2026-12-29 19:00",
+          "stream": "💬 การ์ดคำคม",
+          "format": "Quote Card + แคปชั่น Eng-First + ศัพท์ IELTS",
+          "title": "Quote Card #07 (ธุรกิจ / Business)",
+          "source": "Projects/Quick-Content-Quotes/"
+        },
+        {
+          "day": "พุธ 30 ธ.ค.",
+          "slot": "2026-12-30 19:00",
+          "stream": "🔍 หุ้นโลก (Flagship)",
+          "format": "คลิป 9:16 2D สมจริง + โลโก้ SVG จริง 11 แบรนด์ + ปก 9:16 Eng-First",
+          "title": "EP.05 AI Memory Chips (HBM) — Everyone Watches the Chef (NVIDIA), Nobody Checks the Ingredients",
+          "source": "THE-MONEY-NESS/series-global-stocks/EP00-pilot-ai-memory-chips.md"
+        },
+        {
+          "day": "ศุกร์ 1 ม.ค.",
+          "slot": "2027-01-01 19:00",
+          "stream": "📚 หนังสือ (New Year Special)",
+          "format": "คลิป 9:16 2D Storytelling Editorial + ปก 9:16 Eng-First",
+          "title": "EP.06 Die With Zero — Why Memories Pay Compound Interest",
+          "source": "Projects/Content-Pipeline/weekly/W6-2026-11-30/04-บทเรียน-DieWithZero-4นาที.md"
+        },
+        {
+          "day": "เสาร์ 2 ม.ค.",
+          "slot": "2027-01-02 19:00",
+          "stream": "💬 การ์ดคำคม",
+          "format": "Quote Card + แคปชั่น Eng-First + ศัพท์ IELTS",
+          "title": "Quote Card #08 (ธุรกิจ / Business)",
+          "source": "Projects/Quick-Content-Quotes/"
+        }
+      ],
+      "flex_note": "🎯 เสาร์ 2 – อาทิตย์ 3 ม.ค. = สอบ Shared Mock IELTS #4 (งดถ่ายทำ Track B!) · ปล่อย YouTube ไทย 1A (อ.29 ธ.ค.) & 1B (พฤ.1 ม.ค.)"
+    },
+    {
+      "week_id": "W11",
+      "review_date": "2027-01-02",
+      "post_range": "4–10 ม.ค. 2570",
+      "theme": "หุ้นไทยใกล้ตัว (CPALL / 7-Eleven) + การเลือกประกัน + ถ่าย YouTube ไทย รอบ 2",
+      "status": "planned",
+      "proposed_at": "",
+      "approved_at": "",
+      "rendered_at": "",
+      "reminded_sunday_at": "",
+      "items": [
+        {
+          "day": "จันทร์ 4 ม.ค.",
+          "slot": "2027-01-04 19:00",
+          "stream": "🔧 คู่มือ บท 5",
+          "format": "Carousel 7 สไลด์ Bilingual (Notebook Ink-Line)",
+          "title": "Insurance Is Risk Transfer — Not an Investment",
+          "source": "THE-MONEY-NESS/series-money-manual/00-series-plan.md"
+        },
+        {
+          "day": "อังคาร 5 ม.ค.",
+          "slot": "2027-01-05 19:00",
+          "stream": "💬 การ์ดคำคม",
+          "format": "Quote Card + แคปชั่น Eng-First + ศัพท์ IELTS",
+          "title": "Quote Card #09 (ชีวิต / Life)",
+          "source": "Projects/Quick-Content-Quotes/"
+        },
+        {
+          "day": "พุธ 6 ม.ค.",
+          "slot": "2027-01-06 19:00",
+          "stream": "🔍 แกะธุรกิจ (Flagship)",
+          "format": "คลิป 9:16 2D สมจริง + โลโก้ 7-Eleven/CPALL + ปก 9:16 Eng-First",
+          "title": "EP.07 CPALL (7-Eleven) — Inside the Cash Machine on Every Corner",
+          "source": "Projects/Content-Pipeline/weekly/W2-cpall-cards/02-แกะ-CPALL.md"
+        },
+        {
+          "day": "ศุกร์ 8 ม.ค.",
+          "slot": "2027-01-08 19:00",
+          "stream": "❓ คำถาม (Life Design)",
+          "format": "คลิป 9:16 2D Storytelling Editorial + ปก 9:16 Eng-First",
+          "title": "EP.08 Working Hard Because You Want To — or Because You're Scared?",
+          "source": "Projects/Content-Pipeline/weekly/W6-2026-11-30/03-คำถาม-4นาที.md"
+        },
+        {
+          "day": "เสาร์ 9 ม.ค.",
+          "slot": "2027-01-09 19:00",
+          "stream": "💬 การ์ดคำคม",
+          "format": "Quote Card + แคปชั่น Eng-First + ศัพท์ IELTS",
+          "title": "Quote Card #10 (ชีวิต / Life)",
+          "source": "Projects/Quick-Content-Quotes/"
+        }
+      ],
+      "flex_note": "เสาร์ 9 ม.ค. (เช้า) = 🎥 ถ่ายทำ Track B รอบที่ 2 (Life Design EP.2 + D:Code EP.71 ตอนที่ 2)"
+    }
+  ],
+  "filming_batches": [
+    {
+      "batch_id": "round-1",
+      "label": "🎥 รอบที่ 1 — เปิดซีรีส์ชีวิตภาษาไทย",
+      "shoot_date": "2026-12-26",
+      "est_minutes": 70,
+      "status": "scheduled",
+      "reminded_eve_at": "",
+      "reminded_day_at": "",
+      "broll_checklist": [
+        "โต๊ะเช้า + แก้วกาแฟ (5 วิ)",
+        "สมุดบันทึก + ปากกา (5 วิ)",
+        "มือเปิดหน้าหนังสือ (5 วิ)",
+        "จอคอมแพนออกมามุมห้องว่าง (5 วิ)",
+        "ประตูห้อง / ปฏิทิน (5 วิ)",
+        "นั่งเขียนโน้ตแล้วปิดสมุด (5 วิ)"
+      ],
+      "episodes": [
+        {
+          "code": "1A",
+          "title": "Life Design EP.1 — ถ้าชีวิตไม่ได้มีแค่เรื่องเงิน แล้วเรากำลังให้อะไรสำคัญเกินไป?",
+          "duration": "~8 นาที",
+          "target_release": "2026-12-29 19:00",
+          "script_path": "THE-MONEY-NESS/series-life-design/_thai-drafts/01-มิติชีวิตคืออะไร.md"
+        },
+        {
+          "code": "1B",
+          "title": "ทำไม 'ทอย' ถึงเสียดายที่เพิ่งอ่านมูซาชิ (ยอมรับความจริง & เลิกหาทางลัด)",
+          "duration": "~6-7 นาที",
+          "target_release": "2027-01-01 19:00",
+          "script_path": "THE-MONEY-NESS/content-briefs/dcode-ep71/02b-post-and-script-musashi-basics.md"
+        }
+      ]
+    },
+    {
+      "batch_id": "round-2",
+      "label": "🎥 รอบที่ 2 — หลังสอบ Shared Mock IELTS #4 (2–3 ม.ค.)",
+      "shoot_date": "2027-01-09",
+      "est_minutes": 70,
+      "status": "planned",
+      "reminded_eve_at": "",
+      "reminded_day_at": "",
+      "broll_checklist": [
+        "ใช้ B-roll ชุดเดิมจากรอบ 1 หรือถ่ายเพิ่ม 2-3 ช็อตเปลี่ยนบรรยากาศ"
+      ],
+      "episodes": [
+        {
+          "code": "2A",
+          "title": "Life Design EP.2 — เงินที่ผมหามาทั้งหมด มันซื้ออะไรให้ผมได้จริงๆ",
+          "duration": "~8 นาที",
+          "target_release": "2027-01-12 19:00",
+          "script_path": "THE-MONEY-NESS/series-life-design/_thai-drafts/02-เงิน.md"
+        },
+        {
+          "code": "2B",
+          "title": "D:Code EP.71 — คนที่บ้านไม่ได้รอเรา / เงินในอากาศ vs สินทรัพย์ที่เลี้ยงเรา",
+          "duration": "~7 นาที",
+          "target_release": "2027-01-15 19:00",
+          "script_path": "THE-MONEY-NESS/content-briefs/dcode-ep71/04-shadow-drive-good-people-and-family-time.md"
+        }
+      ]
+    },
+    {
+      "batch_id": "round-3",
+      "label": "🎥 รอบที่ 3 — เงินภาค 2 & 4,000 สัปดาห์",
+      "shoot_date": "2027-01-23",
+      "est_minutes": 70,
+      "status": "planned",
+      "reminded_eve_at": "",
+      "reminded_day_at": "",
+      "broll_checklist": [
+        "มุมโต๊ะทำงาน + หนังสือ/กราฟ 50/35/15"
+      ],
+      "episodes": [
+        {
+          "code": "3A",
+          "title": "Life Design EP.3 — เงิน ภาค 2: คำถามที่ยังตามหลอนผม",
+          "duration": "~8 นาที",
+          "target_release": "2027-01-26 19:00",
+          "script_path": "THE-MONEY-NESS/series-life-design/_thai-drafts/03-เงิน-ตัวเลือก1-ภาค2ทฤษฎี.md"
+        },
+        {
+          "code": "3B",
+          "title": "100% ง่ายกว่า 99% — 4,000 สัปดาห์ & Make Real Decision",
+          "duration": "~7 นาที",
+          "target_release": "2027-01-29 19:00",
+          "script_path": "THE-MONEY-NESS/content-briefs/dcode-ep71/06-4000-weeks-and-real-decision.md"
+        }
+      ]
+    }
+  ]
+}
