@@ -146,3 +146,11 @@ psych-money-ep02
 2. **🎬 The Money Ness Content Series (Quant Math in Plain English):** ย่อยสูตรดังเช่น *Kelly Criterion*, *Volatility Drag*, *Expected Value* เป็นคลิป 2D สั้น / Carousel 2 ภาษา
 3. **🍁 Canada Data Analytics Portfolio:** ทำ Financial Risk & Strategy Validation Report (Python + `qtmath`) ขึ้น GitHub เป็นผลงานสาย Data Analytics
 
+
+
+---
+
+### 💡 [2026-12-21 19:48] ดีๆทำเลย
+**บันทึก:** 2026-12-21 19:48 (Discord) | **Status:** ⏳ รอทำ
+
+ดีๆทำเลย

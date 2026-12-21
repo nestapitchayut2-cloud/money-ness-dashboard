@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-21",
   "ideas": [
+    {
+      "id": "mobile-20261221-194835",
+      "week": "2026-12-21",
+      "grade": "yellow",
+      "flavor": "กลไก",
+      "stream": "flagship",
+      "title": "ดีๆทำเลย",
+      "why": "ไอเดียจากมือถือ (Discord #ideas-content)",
+      "source": "Discord #ideas-content"
+    },
     {
       "id": "news-2026-12-19-01",
       "week": "2026-12-19",
