@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21 19:16",
+  "updated": "2026-12-21 19:17",
   "posts": [
     {
       "id": "w9-carousel",
@@ -110,8 +110,8 @@
       "id": "psych-money-ep02",
       "title": "Janitor ($8M) vs Harvard Exec (Bankrupt): The Psychology of Money (Learn English)",
       "kind": "video",
-      "published_at": "2026-12-20 17:16",
-      "date": "2026-12-20",
+      "published_at": "2026-12-21 19:17",
+      "date": "2026-12-21",
       "platforms": {
         "fb": {
           "platform": "fb",
@@ -128,10 +128,12 @@
         },
         "tt": {
           "platform": "tt",
-          "post_id": "v_inbox_file~v2.7720613364787841042",
-          "mode": "inbox",
-          "status": "SEND_TO_USER_INBOX",
-          "url": "https://www.tiktok.com/tiktokstudio"
+          "post_id": "studio_1797855432",
+          "mode": "studio_public",
+          "privacy": "PUBLIC",
+          "status": "PUBLISHED",
+          "url": "https://www.tiktok.com/@the.money.ness",
+          "studio_url": "https://www.tiktok.com/tiktokstudio/content"
         },
         "yt": {
           "platform": "yt",
