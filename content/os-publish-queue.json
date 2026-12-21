@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21 17:53",
+  "updated": "2026-12-21 19:07",
   "platforms": {
     "fb": {
       "name": "Facebook Page",
@@ -142,25 +142,56 @@
         "ig",
         "tt"
       ],
-      "status": "scheduled",
+      "status": "published",
       "approved": true,
       "scheduled_at": "2026-12-21 19:00",
       "created_at": "2026-12-20 18:43",
-      "updated_at": "2026-12-20 19:45",
-      "published_at": "",
+      "updated_at": "2026-12-21 19:07",
+      "published_at": "2026-12-21 19:07",
       "slide_count": 7,
       "previews": [
+        "media-outbox/w9-carousel/slide-01-ig.jpg",
         "media-outbox/w9-carousel/slide-01.png",
+        "media-outbox/w9-carousel/slide-02-ig.jpg",
         "media-outbox/w9-carousel/slide-02.png",
+        "media-outbox/w9-carousel/slide-03-ig.jpg",
         "media-outbox/w9-carousel/slide-03.png",
+        "media-outbox/w9-carousel/slide-04-ig.jpg",
         "media-outbox/w9-carousel/slide-04.png",
+        "media-outbox/w9-carousel/slide-05-ig.jpg",
         "media-outbox/w9-carousel/slide-05.png",
+        "media-outbox/w9-carousel/slide-06-ig.jpg",
         "media-outbox/w9-carousel/slide-06.png",
+        "media-outbox/w9-carousel/slide-07-ig.jpg",
         "media-outbox/w9-carousel/slide-07.png"
       ],
       "caption_fb": "Payday arrives — and most of us look at one number only: the very last line. 💸\n\nIt's like buying a book and reading only the final page. Yet your payslip is the **only free financial report** your company builds for you every single month.\n\nIn **Money Manual Chapter 1 (English Journal)**, let's open a real **30,000 THB** payslip under Thailand's **FY2569 (2026)** rules:\n🛡️ **Social Security (875 THB):** The cap rose to 17,500 THB on 1 Jan 2026 — and your employer quietly matches another +875 THB off-slip!\n🚀 **Provident Fund (900 THB at 3%):** Not an expense — it's your money moving pockets, often with a free employer match.\n🧾 **Withholding Tax (~120 THB/mo):** Just an estimate — a tax refund isn't a government gift, it's your own overpayment.\n📊 **YTD (Year to Date):** The hidden box that lets you plan taxes in December instead of panicking in March.\n\n🇹🇭 **สรุปสั้นๆ:** เปิดคู่มือการเงินมนุษย์เงินเดือน **บทที่ 1** — เงินเดือน 30,000 แต่เข้าบัญชี ~28,105 บาท เงินที่หายไปไม่ได้หายฟรีครับ ทั้งประกันสังคมเพดานใหม่ 875 บาท (พร้อมเงินสมทบบริษัทอีก 875), PVD ที่เหมือนขึ้นเงินเดือนฟรี, ภาษีหัก ณ ที่จ่าย และช่อง **YTD** ที่ต้องเช็กทุกปลายปี\n\n📒 **IELTS Vocab:** gross pay / net pay (เงินก่อนหัก/หลังหัก) · deduction (รายการหัก) · cap (เพดาน) · match (สมทบเท่ากัน) · withholding tax (ภาษีหัก ณ ที่จ่าย) · year to date (สะสมตั้งแต่ต้นปี)\n\n👉 Swipe all 7 slides and take the 5-minute payslip check tonight — which line surprised you the most? Comment below! 👇\n*For educational purposes only · Not tax or financial advice.*\n\n#TheMoneyNess #EnglishJournal #PersonalFinance #Payslip #SalaryTips #MoneyManual #คู่มือการเงินมนุษย์เงินเดือน #สลิปเงินเดือน #ประกันสังคม #วางแผนภาษี #มนุษย์เงินเดือน",
       "caption_ig": "Your contract says 30,000 THB.\nYour bank gets ~28,105 THB. 💸\n\nStop reading only the last line of your payslip! Here's where the money goes (2026 rules):\n🛡️ Social Security: 875 THB (+875 employer match!)\n🚀 Provident Fund (3%): 900 THB (still YOUR money!)\n🧾 Withholding Tax: ~120 THB (advance estimate)\n📊 YTD Box: your goldmine for year-end tax planning\n\n🇹🇭 คู่มือการเงินมนุษย์เงินเดือน บทที่ 1: แกะสลิป 30,000 บาททีละบรรทัด (กติกาปี 2569) + 3 ตัวเลขที่ควรจดใน 5 นาที (สไลด์ 7)\n💬 Which line on your payslip surprised you most? Comment below! 👇\n\n#TheMoneyNess #EnglishJournal #PersonalFinance #Payslip #SalaryTips #MoneyManual #คู่มือการเงินมนุษย์เงินเดือน #สลิปเงินเดือน #ประกันสังคม #วางแผนภาษี #มนุษย์เงินเดือน",
-      "results": {}
+      "results": {
+        "fb": {
+          "platform": "fb",
+          "post_id": "100488735895510_1166924249262288",
+          "slides": 7,
+          "url": "https://www.facebook.com/100488735895510_1166924249262288"
+        },
+        "ig": {
+          "platform": "ig",
+          "post_id": "18000151866065135",
+          "slides": 7,
+          "thumbnail_set": false,
+          "url": "https://www.instagram.com/p/DhNb_eBo6UN/"
+        },
+        "tt": {
+          "platform": "tt",
+          "post_id": "p_inbox_url~v2.7721727676868872213",
+          "mode": "photo_inbox",
+          "privacy": "inbox",
+          "slides": 7,
+          "status": "SEND_TO_USER_INBOX",
+          "url": "เปิดแอป TikTok หลัก → Inbox (กล่องข้อความ) → System notifications เพื่อเลือกเพลงแล้วโพสต์!",
+          "fallback_reason": "studio_error: TikTok Studio อัปโหลดไฟล์นานเกินกำหนด (timeout)"
+        }
+      }
     },
     {
       "id": "covers-v2-preview",
