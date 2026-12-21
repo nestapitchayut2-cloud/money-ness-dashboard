@@ -30,9 +30,18 @@
 
 **ข้อมูลตั้งต้น:** ยังไม่ได้ตรวจตัวเลขอัตรา merchant fee หรือ default rate ล่าสุดของบริษัท BNPL — morning brief ต้องหาจากแหล่งจริงเอง ห้ามแต่งตัวเลข · ถ้าใช้ตัวเลขสมมติใน T1 ต้องบอกตรงๆ
 
-**Listening warm-up ของสัปดาห์นี้:** ยังไม่ได้เลือก — `morning-study-brief` จันทร์ 21 ธ.ค. ต้องเลือกคลิป 3–4 นาที ที่มี transcript จริง (**สำเนียง American หรือ Australian**) แล้วบันทึกลงตรงนี้
+**Listening warm-up ของสัปดาห์นี้:**
+- ✅ **เลือกแล้ว (21 ธ.ค.):** "How we got hooked on credit cards" — Nidhi Upadhyaya, *TED-Ed* (4:34 นาที · สำเนียง **American** ✅ หมุนกลับจาก British สัปดาห์ก่อน)
+  วิดีโอ/เสียง: https://www.ted.com/talks/nidhi_upadhyaya_how_we_got_hooked_on_credit_cards
+  Transcript: https://www.ted.com/talks/nidhi_upadhyaya_how_we_got_hooked_on_credit_cards?view=transcript
+- หาคลิป BNPL ล้วน 3–4 นาทีสำเนียง American/Australian ที่มีหน้า transcript เปิดได้ฟรีตรงๆ ไม่เจอ (หน้า NPR/Marketplace บล็อกการเข้าถึงอัตโนมัติ) → ใช้ TED-Ed เรื่องระบบซื้อเชื่อ/บัตรเครดิตและหนี้ผู้บริโภคแทน (เชื่อมตรงจากธีมบัตรเครดิตสัปดาห์ก่อนสู่ BNPL สัปดาห์นี้)
+- โหมด: จ. ฟังดิบ · อ. ฟังซ้ำ+จด · พ. พร้อม transcript · พฤ. shadowing · ศ. ถอดเทป 1 นาทีแรก
 
-**Backlog:** งานค้างตรวจ 62 การ์ด (20 ธ.ค.: รวม `i1220mockT1` + `i1220mockT2` · สัปดาห์ 14–18 ธ.ค. ออกโจทย์ครบ 5/5 วัน · ส่งตรวจ 1 ชิ้น `i1113` Band 4.0 ย้ายเข้า archive แล้ว) · Shared Mock #3 ยังไม่ยืนยันว่าทำแล้ว
+**Reading จันทร์ 21 ธ.ค. (ใช้แล้ว):** Federal Reserve Bank of Richmond (*Economic Brief*, Jan 2025, No. 25-03) — "Buy Now, Pay Later: Market Impact and Policy Considerations" (Zhu Wang) · ครึ่งแรก (Intro + Merchant Adoption + Consumer Financing, ~1,097 คำ, Section A–D)
+  https://www.richmondfed.org/publications/research/economic_brief/2025/eb_25-03
+  ข้อมูลจริงที่ตรวจแล้วในบทความ: US top 5 BNPL lenders โตจาก 16.8M loans ($2B) ปี 2019 → 180M loans ($24.2B) ปี 2021 (CFPB Sep 2022) · NY Fed Oct 2023: 20% เคยใช้ · NY Fed Jun 2023: 64% เคยถูกเสนอ, 19% ใช้ในปีล่าสุด (คนรายได้น้อยถูกเสนอน้อยกว่าแต่ใช้บ่อยกว่า) · CFPB May 2024 จัด BNPL ใต้ Regulation Z (disputes, refunds, billing statements) · ครึ่งหลัง (Financial Stability): charge-off rate 1.83% (2020) → 2.39% (2021), FTA delinquency <2% vs หนี้ครัวเรือนรวม 3.5% / บัตรเครดิต 8.8% (Q3 2024), แนวคิด "phantom debt" & spillover risk · **ไม่ได้ระบุตัวเลข % merchant fee** (ถ้าวันพุธ T1 ใช้ตัวเลขสมมติ ต้องบอกตรงๆ)
+
+**Backlog:** งานค้างตรวจ 63 การ์ด (21 ธ.ค.: รวม `i1221` Reading · ก่อนหน้า 62 การ์ด รวม `i1220mockT1` + `i1220mockT2`) · Shared Mock #3 ยังไม่ยืนยันว่าทำแล้ว
 
 ---
 

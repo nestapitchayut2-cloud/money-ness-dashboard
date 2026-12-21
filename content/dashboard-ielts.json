@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "ieltsInfo": {
     "goal": "IELTS Academic · เป้า Overall 7.0+ (ไม่มีพาร์ทต่ำกว่า 6.5) · สอบ ~ก.พ. 2027",
     "theme": "Buy now, pay later (BNPL) หาเงินจากใคร — ร้านค้าหรือผู้ซื้อ (21–25 ธ.ค.)"
@@ -27,6 +27,65 @@
     }
   ],
   "ieltsTasks": [
+    {
+      "id": "i1221",
+      "date": "21 ธ.ค.",
+      "day": "จันทร์",
+      "part": "Reading",
+      "title": "Buy Now, Pay Later: Market Impact and Policy Considerations (Federal Reserve Bank of Richmond, ~1,097 คำ, 13 ข้อ) · ธีม BNPL",
+      "brief": "morning-brief-21dec2026.md",
+      "url": "https://www.richmondfed.org/publications/research/economic_brief/2025/eb_25-03",
+      "warmup": {
+        "mode": "ฟังดิบ (ไม่ดู transcript)",
+        "clip": "How we got hooked on credit cards — Nidhi Upadhyaya, TED-Ed (4:34 นาที · สำเนียง American ✅ หมุนกลับจาก British)",
+        "url": "https://www.ted.com/talks/nidhi_upadhyaya_how_we_got_hooked_on_credit_cards",
+        "steps": [
+          "ฟังรวดเดียว 1 รอบ ไม่หยุด ไม่เปิด transcript (ปิด CC/คำบรรยาย)",
+          "จดคำเกี่ยวกับเครดิต/การซื้อเชื่อ/หนี้ที่ได้ยินให้ได้มากที่สุด (deferred payment? merchants? transaction fees? interest? consumer debt? credit scores?)",
+          "ฟังรอบ 2 แล้วเขียนสรุป 1 ประโยคภาษาอังกฤษ: \"Banks pushed credit cards aggressively because ...\"",
+          "Transcript เก็บไว้เปิดวันพุธ: https://www.ted.com/talks/nidhi_upadhyaya_how_we_got_hooked_on_credit_cards?view=transcript (ใช้ TED-Ed สำเนียง American แทนคลิป BNPL ล้วนที่เว็บต้นทางบล็อก)"
+        ]
+      },
+      "sections": [
+        {
+          "key": "a1",
+          "type": "tfng",
+          "label": "Questions 1–4 · TRUE / FALSE / NOT GIVEN",
+          "note": "อ่านบทความที่ URL ด้านบน (ตั้งแต่ย่อหน้าเปิดถึงจบหัวข้อ Consumer Financing and Protection — หยุดก่อน Implications for Financial Stability · ~1,097 คำ) · ⏱️ จับเวลา 20 นาทีรวมทุกข้อ · ตอบจากบทความเท่านั้น (มีกับดักความรู้นอกบทความ 1 ข้อ!)",
+          "items": [
+            "BNPL providers earn most of their revenue from late fees charged to consumers who miss repayments.",
+            "Unlike traditional layaway plans, both BNPL and credit cards allow shoppers to receive their purchased items right away.",
+            "Merchants in the United States typically pay BNPL providers between 3 and 6 percent of each transaction.",
+            "Following the CFPB's May 2024 rule classifying BNPL lenders as credit card providers, the number of BNPL transactions declined sharply."
+          ]
+        },
+        {
+          "key": "a2",
+          "type": "text",
+          "label": "Questions 5–8 · MATCHING HEADINGS",
+          "note": "⚠️ ห้ามอ่านหัวข้อย่อยในบทความ — บังไว้ก่อน",
+          "text": "Section A (~201 คำ) = 3 ย่อหน้าเปิด (\"Buy now, pay later\" (BNPL) programs... → ...terms of repayment.) · Section B (~175 คำ) = ครึ่งแรกหัวข้อที่ 1 (While BNPL products are new... → ...average ticket sizes for merchants.) · Section C (~305 คำ) = ครึ่งหลังหัวข้อที่ 1 (The economics literature on price discrimination... → ...extend to new payment methods like BNPL as well.) · Section D (~416 คำ) = หัวข้อที่ 2 ทั้งหมด (The rise of BNPL also raises concerns... → ...provide billing statements.)\n\nChoose the correct heading for Sections A–D. There are more headings than sections.\n\ni. Who uses BNPL most, the risks to borrowers, and new regulatory safeguards\nii. How BNPL differs from credit cards and why retailers accept its higher fees\niii. Why major commercial banks have replaced fintech startups as the largest BNPL lenders\niv. What BNPL is, how fast it has grown, and how providers earn revenue\nv. How BNPL companies report missed payments to national credit bureaus to prevent fraud\nvi. Price discrimination economics and the risk of higher retail prices for everyone\nvii. A comparison of BNPL default rates across Europe, Asia, and North America\n\n5. Section A\n6. Section B\n7. Section C\n8. Section D",
+          "placeholder": "5. \n6. \n7. \n8. "
+        },
+        {
+          "key": "a3",
+          "type": "text",
+          "label": "Questions 9–11 · SUMMARY COMPLETION (NO MORE THAN THREE WORDS AND/OR A NUMBER)",
+          "note": "ใช้คำ/ตัวเลขจากบทความ · เกิน 3 คำ/สะกดผิด = ผิด",
+          "text": "In the United States, BNPL usage surged rapidly: a September 2022 CFPB report found that loans issued by the top five lenders jumped from 16.8 million in 2019 to **(9) ______** in 2021, with total loan value rising from $2 billion to $24.2 billion. Retailers are often willing to pay higher fees to BNPL firms because surveys indicate the option boosts both **(10) ______** and average ticket sizes. To improve consumer protection, the CFPB introduced a rule in May 2024 requiring BNPL providers to investigate disputes, credit refunds for returned or cancelled services, and issue **(11) ______**.",
+          "placeholder": "9. \n10. \n11. "
+        },
+        {
+          "key": "a4",
+          "type": "text",
+          "label": "Questions 12–13 · MULTIPLE CHOICE",
+          "note": "เลือก A–D ข้อละ 1 ตัว",
+          "text": "**12.** According to Section C, what could happen if merchants offer interest-free BNPL services excessively through third-party providers?\nA. Credit card companies will immediately eliminate all merchant processing fees.\nB. Existing customers may switch away from cheaper payment methods, pushing up retail prices for everyone.\nC. Price-sensitive shoppers will stop buying goods online altogether.\nD. Retailers will easily cancel their BNPL contracts without losing customers.\n\n**13.** What notable contrast does the June 2023 New York Fed survey highlight regarding household income and BNPL?\nA. Higher-income consumers use BNPL more frequently than lower-income consumers because they buy costlier items.\nB. Lower-income individuals are offered BNPL less often, yet they are more likely to use it.\nC. Income level has no measurable relationship with either BNPL offers or BNPL usage.\nD. Only college graduates with high credit scores are offered BNPL at checkout.\n\n💡 หลังทำเสร็จ (ไม่นับเวลา): ครึ่งหลังของบทความเดียวกัน (`Implications for Financial Stability`) อธิบายเรื่อง \"phantom debt\" และ spillover risk (ทำไมค้างชำระ BNPL <2% แต่คนยอมจ่าย BNPL ก่อนแล้วไปค้างหนี้ก้อนอื่น) — เก็บไว้อ่านเสริมเป็นไอเดีย Speaking P3 / Writing T2 ได้เลย · สังเกตคำว่า `outweigh` จาก vocab-list สัปดาห์นี้โผล่จริงใน Section C ด้วย!",
+          "placeholder": "12. \n13. "
+        }
+      ],
+      "answerKey": "1. FALSE — Section A ระบุว่า \"Revenue for providing BNPL services comes primarily from fees charged to merchants that accept BNPL. In addition, revenue may also be generated from late fees or penalties...\" → รายได้หลักคือค่าธรรมเนียมร้านค้า ไม่ใช่ค่าปรับจ่ายช้า\n2. TRUE — Section B บอกตรงๆ ว่า \"Unlike layaway, both BNPL and credit cards enable consumers to take immediate possession of goods and delay payments.\"\n3. NOT GIVEN — ⚠️ กับดักความรู้นอกบทความ: บทความบอกแค่ใน Section B ว่า merchant fees ของ BNPL \"are often higher than the fees charged by credit card companies\" โดยไม่ระบุตัวเลข 3–6% หรือเปอร์เซ็นต์ใดๆ เลย (ห้ามใช้ความรู้นอกบทความมาตอบ TRUE!)\n4. NOT GIVEN — Section D อธิบายข้อบังคับของกฎ CFPB พ.ค. 2024 (disputes, refunds, billing statements) แต่ไม่ได้บอกเลยว่าจำนวนธุรกรรม BNPL หลังออกกฎลดลง เพิ่มขึ้น หรือคงที่\n5. iv — Section A ปูพื้น BNPL (Pay in 4), การเติบโตในสหรัฐฯ (16.8M→180M loans), ผู้เล่น fintech และแหล่งรายได้ (iii = ตัวลวง ขัดกับ mostly fintech firms)\n6. ii — Section B เทียบ BNPL กับ layaway/บัตรเครดิต + เหตุผลที่ร้านค้ายอมจ่ายค่าธรรมเนียมแพงกว่า (v = ตัวลวง ขัดกับ no or limited negative reporting)\n7. vi — Section C อธิบาย price discrimination และการอุดหนุนลูกค้าอ่อนไหวราคา + ความเสี่ยงที่การรับ BNPL มากเกินไปจะดันราคาสินค้าขึ้นสำหรับทุกคนและร้านค้าถอนตัวไม่ได้\n8. i — Section D โปรไฟล์ผู้ใช้จาก NY Fed + ผลกระทบการใช้จ่าย/สภาพคล่อง + ความเสี่ยง CFPB + กฎ Regulation Z พ.ค. 2024 (vii = ตัวลวง ไม่มีเทียบข้ามทวีป)\n9. 180 million\n10. retail conversion rates (รับ conversion rates ด้วย)\n11. billing statements (ระวังตัว s ท้ายคำ)\n12. B — Section C: \"shift existing customers away from payment options that cost merchants less to accept... and raise retail prices for everyone.\" (D ขัดกับ may not be able to discontinue)\n13. B — Section D: \"while lower-income individuals are less likely to be offered BNPL, they are more likely to use it.\""
+    },
     {
       "id": "i1220mockT1",
       "date": "20 ธ.ค.",
