@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21 08:02",
+  "updated": "2026-12-21 08:47",
   "platforms": {
     "fb": {
       "name": "Facebook Page",
@@ -28,6 +28,30 @@
     }
   },
   "jobs": [
+    {
+      "id": "quote-card_07_biz-1221",
+      "title": "💬 การ์ดคำคม #7 — รายได้ดูดี กระแสเงินสดอยู่รอด",
+      "kind": "quote",
+      "media_kind": "image",
+      "platforms": [
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "status": "ready",
+      "approved": false,
+      "scheduled_at": "",
+      "created_at": "2026-12-21 08:47",
+      "updated_at": "2026-12-21 08:47",
+      "published_at": "",
+      "slide_count": 1,
+      "previews": [
+        "media-outbox/quote-card_07_biz-1221/card_07_biz.png"
+      ],
+      "caption_fb": "ธุรกิจล้มเพราะเงินสดหมด ไม่ใช่เพราะขาดทุนในกระดาษ\nดูตัวเลขในบัญชีธนาคารให้บ่อยพอๆ กับดูยอดขาย\n\n#ธุรกิจ #กระแสเงินสด #เจ้าของกิจการ #การเงินธุรกิจ #คำคม #ข้อคิด #คำคมสอนใจ #พัฒนาตัวเอง #themoneyness",
+      "caption_ig": "ธุรกิจล้มเพราะเงินสดหมด ไม่ใช่เพราะขาดทุนในกระดาษ\nดูตัวเลขในบัญชีธนาคารให้บ่อยพอๆ กับดูยอดขาย\n\n#ธุรกิจ #กระแสเงินสด #เจ้าของกิจการ #การเงินธุรกิจ #คำคม #ข้อคิด #คำคมสอนใจ #พัฒนาตัวเอง #themoneyness",
+      "results": {}
+    },
     {
       "id": "fire-ep04",
       "title": "EP.04 FIRE — Freedom, or Just Running Away from a Job You Hate? (English Journal)",
