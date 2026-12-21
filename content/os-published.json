@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21 19:15",
+  "updated": "2026-12-21 19:16",
   "posts": [
     {
       "id": "w9-carousel",
@@ -180,8 +180,8 @@
       "id": "w6-drama-60s",
       "title": "Same 30,000 THB Salary: Team Ben vs Team Max (Learn English + Finance)",
       "kind": "video",
-      "published_at": "2026-12-16 19:07",
-      "date": "2026-12-16",
+      "published_at": "2026-12-21 19:16",
+      "date": "2026-12-21",
       "platforms": {
         "fb": {
           "platform": "fb",
@@ -198,10 +198,12 @@
         },
         "tt": {
           "platform": "tt",
-          "post_id": "v_inbox_file~v2.7719872094322149396",
-          "mode": "inbox",
-          "status": "SEND_TO_USER_INBOX",
-          "url": "https://www.tiktok.com/tiktokstudio"
+          "post_id": "studio_1797855374",
+          "mode": "studio_public",
+          "privacy": "PUBLIC",
+          "status": "PUBLISHED",
+          "url": "https://www.tiktok.com/@the.money.ness",
+          "studio_url": "https://www.tiktok.com/tiktokstudio/content"
         },
         "yt": {
           "platform": "yt",
