@@ -41,7 +41,7 @@
   https://www.richmondfed.org/publications/research/economic_brief/2025/eb_25-03
   ข้อมูลจริงที่ตรวจแล้วในบทความ: US top 5 BNPL lenders โตจาก 16.8M loans ($2B) ปี 2019 → 180M loans ($24.2B) ปี 2021 (CFPB Sep 2022) · NY Fed Oct 2023: 20% เคยใช้ · NY Fed Jun 2023: 64% เคยถูกเสนอ, 19% ใช้ในปีล่าสุด (คนรายได้น้อยถูกเสนอน้อยกว่าแต่ใช้บ่อยกว่า) · CFPB May 2024 จัด BNPL ใต้ Regulation Z (disputes, refunds, billing statements) · ครึ่งหลัง (Financial Stability): charge-off rate 1.83% (2020) → 2.39% (2021), FTA delinquency <2% vs หนี้ครัวเรือนรวม 3.5% / บัตรเครดิต 8.8% (Q3 2024), แนวคิด "phantom debt" & spillover risk · **ไม่ได้ระบุตัวเลข % merchant fee** (ถ้าวันพุธ T1 ใช้ตัวเลขสมมติ ต้องบอกตรงๆ)
 
-**Backlog:** งานค้างตรวจ 63 การ์ด (21 ธ.ค.: รวม `i1221` Reading · ก่อนหน้า 62 การ์ด รวม `i1220mockT1` + `i1220mockT2`) · Shared Mock #3 ยังไม่ยืนยันว่าทำแล้ว
+**Backlog:** งานค้างตรวจ 64 การ์ด (22 ธ.ค.: รวม `i1222` Listening S2 · 21 ธ.ค.: `i1221` Reading · ก่อนหน้า 62 การ์ด รวม `i1220mockT1` + `i1220mockT2`) · Shared Mock #3 ยังไม่ยืนยันว่าทำแล้ว
 
 ---
 
