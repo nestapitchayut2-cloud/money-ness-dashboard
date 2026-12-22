@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22 09:02",
+  "updated": "2026-12-22 19:04",
   "platforms": {
     "fb": {
       "name": "Facebook Page",
@@ -1038,19 +1038,43 @@
         "ig",
         "tt"
       ],
-      "status": "scheduled",
+      "status": "published",
       "approved": true,
       "scheduled_at": "2026-12-22 19:00",
       "created_at": "2026-12-12 18:51",
-      "updated_at": "2026-12-16 11:41",
-      "published_at": "",
+      "updated_at": "2026-12-22 19:04",
+      "published_at": "2026-12-22 19:04",
       "slide_count": 1,
       "previews": [
+        "media-outbox/quote-card_15_wisdom-1211/card_15_wisdom-ig.jpg",
         "media-outbox/quote-card_15_wisdom-1211/card_15_wisdom.png"
       ],
       "caption_fb": "Not every question deserves an answer. Not every drama deserves your energy. 🧘‍♂️\n\nSometimes, staying calm and silent is the clearest response you can give.\n\n🇹🇭 ไม่ใช่ทุกคำถามที่ต้องตอบ ไม่ใช่ทุกดราม่าที่ต้องลงไปเล่น บางที \"การนิ่ง\" คือคำตอบที่ชัดที่สุดครับ\n\n📒 IELTS Vocab: composure (ความนิ่ง/การควบคุมอารมณ์) · react (ตอบสนองทันที) · boundary (ขอบเขตส่วนตัว)\n\n#TheMoneyNess #EnglishJournal #Wisdom #Composure #Mindset #ใจเย็น #ข้อคิด #พัฒนาตัวเอง",
       "caption_ig": "Not every question needs an answer. Not every drama deserves your energy. 🧘‍♂️\n\nSometimes silence is the clearest response.\n\n🇹🇭 บางที \"การนิ่ง\" คือคำตอบที่ชัดที่สุด\n\n#TheMoneyNess #EnglishJournal #Mindset #Wisdom #ข้อคิด #ปล่อยวาง",
-      "results": {}
+      "results": {
+        "fb": {
+          "platform": "fb",
+          "post_id": "100488735895510_1168011409153572",
+          "url": "https://www.facebook.com/100488735895510_1168011409153572"
+        },
+        "ig": {
+          "platform": "ig",
+          "post_id": "18111094910005991",
+          "slides": 1,
+          "thumbnail_set": false,
+          "url": "https://www.instagram.com/p/DhQAkMUlGvu/"
+        },
+        "tt": {
+          "platform": "tt",
+          "post_id": "studio_1797941048",
+          "mode": "studio_public",
+          "privacy": "PUBLIC",
+          "status": "PUBLISHED",
+          "url": "https://www.tiktok.com/@the.money.ness",
+          "studio_url": "https://www.tiktok.com/tiktokstudio/content",
+          "mood_track": "Calm reflective piano (music-hopeful-piano.mp3)"
+        }
+      }
     },
     {
       "id": "w7-carousel",
