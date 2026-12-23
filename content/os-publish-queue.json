@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23 09:41",
+  "updated": "2026-12-23 19:08",
   "platforms": {
     "fb": {
       "name": "Facebook Page",
@@ -1142,25 +1142,56 @@
         "ig",
         "tt"
       ],
-      "status": "scheduled",
+      "status": "published",
       "approved": true,
       "scheduled_at": "2026-12-23 19:00",
       "created_at": "2026-12-10 01:08",
-      "updated_at": "2026-12-16 11:46",
-      "published_at": "",
+      "updated_at": "2026-12-23 19:08",
+      "published_at": "2026-12-23 19:08",
       "slide_count": 7,
       "previews": [
+        "media-outbox/w7-carousel/slide-01-ig.jpg",
         "media-outbox/w7-carousel/slide-01.png",
+        "media-outbox/w7-carousel/slide-02-ig.jpg",
         "media-outbox/w7-carousel/slide-02.png",
+        "media-outbox/w7-carousel/slide-03-ig.jpg",
         "media-outbox/w7-carousel/slide-03.png",
+        "media-outbox/w7-carousel/slide-04-ig.jpg",
         "media-outbox/w7-carousel/slide-04.png",
+        "media-outbox/w7-carousel/slide-05-ig.jpg",
         "media-outbox/w7-carousel/slide-05.png",
+        "media-outbox/w7-carousel/slide-06-ig.jpg",
         "media-outbox/w7-carousel/slide-06.png",
+        "media-outbox/w7-carousel/slide-07-ig.jpg",
         "media-outbox/w7-carousel/slide-07.png"
       ],
       "caption_fb": "Bitcoin once plunged below $50,000 over a \"quantum warning\" that… **never even mentioned Bitcoin.** 🤯\n\nWhen the U.S. NSA advised upgrading encryption against future AI and quantum threats, markets filled in the blanks themselves. Combined with fragile sentiment and heavy leverage, over **$1.4 billion** in positions were forcibly liquidated in just 24 hours.\n\nInstead of guessing prices, this **English Journal** case study breaks down the **market mechanism** behind fear-driven crashes:\n🧩 **Information Gap:** Vague news triggers worse panic than clear bad news.\n🔥 **Leverage Dominoes:** Many traders didn't sell out of fear — they were forcibly liquidated.\n✅ **Facts vs. Fear:** Quantum encryption is a real long-term risk (5–10 years), not a proven hack today.\n\n🇹🇭 **สรุปสั้นๆ:** ชวนดู **กลไกตลาด** จากเคสข่าวควอนตัมที่ไม่ได้เอ่ยชื่อ Bitcoin แต่ทำให้ตลาดร่วงหนักเพราะ \"ความคลุมเครือ + พอร์ตกู้โดนบังคับขาย\" พร้อมเช็กลิสต์ 3 คำถามในสไลด์ 6 ไว้ตั้งสติก่อนกดขายทุกครั้งครับ\n\n📒 **IELTS Vocab:** vague (คลุมเครือ) · encryption (การเข้ารหัส) · fragile (เปราะบาง) · leverage (เงินกู้/เลเวอเรจ) · liquidation (การบังคับปิดสถานะ)\n\n👉 Swipe all 7 slides — Slide 6 is the 3-question checklist I use before reacting to scary headlines. Save it for the next market panic! 📌\n*For educational purposes only · Not financial advice.*\n\n#TheMoneyNess #EnglishJournal #MarketMechanism #RiskManagement #Bitcoin #PersonalFinance #กลไกตลาด #บริหารความเสี่ยง #การเงิน #ลงทุน #มนุษย์เงินเดือน",
       "caption_ig": "Bitcoin plunged below $50K\nover a warning that never mentioned Bitcoin. 🤯\n\n🧩 Vague news → brains fill in the worst-case scenario\n🔥 Fragile trend + leverage → $1.4B+ forced liquidations\n✅ Quantum risk = real long-term (5–10 yrs)\n❌ Zero evidence of an attack today\n\nBefore panic-selling, ask 3 questions 👉 Slide 6\nSave this 📌 Scary headlines always come back.\n\n🇹🇭 สรุปกลไกข่าวควอนตัมทำตลาดร่วง + เช็กลิสต์ 3 คำถามก่อนกดขายเพราะข่าว (สไลด์ 6)\n💬 What's your first reaction when a scary headline hits? Comment below! 👇\n\n#TheMoneyNess #EnglishJournal #MarketMechanism #RiskManagement #Bitcoin #PersonalFinance #กลไกตลาด #บริหารความเสี่ยง #การเงิน #ลงทุน #มนุษย์เงินเดือน",
-      "results": {}
+      "results": {
+        "fb": {
+          "platform": "fb",
+          "post_id": "100488735895510_1169137202374326",
+          "slides": 7,
+          "url": "https://www.facebook.com/100488735895510_1169137202374326"
+        },
+        "ig": {
+          "platform": "ig",
+          "post_id": "18106872371655528",
+          "slides": 7,
+          "thumbnail_set": false,
+          "url": "https://www.instagram.com/p/DhSlinUE8Ha/"
+        },
+        "tt": {
+          "platform": "tt",
+          "post_id": "p_inbox_url~v2.7722469815030220821",
+          "mode": "photo_inbox",
+          "privacy": "inbox",
+          "slides": 7,
+          "status": "SEND_TO_USER_INBOX",
+          "url": "เปิดแอป TikTok หลัก → Inbox (กล่องข้อความ) → System notifications เพื่อเลือกเพลงแล้วโพสต์!",
+          "fallback_reason": "studio_error: TikTok Studio อัปโหลดไฟล์นานเกินกำหนด (timeout)"
+        }
+      }
     }
   ]
 }
