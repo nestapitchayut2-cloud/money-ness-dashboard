@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23 08:48",
+  "updated": "2026-12-23 09:41",
   "platforms": {
     "fb": {
       "name": "Facebook Page",
@@ -502,7 +502,7 @@
       "approved": true,
       "scheduled_at": "2026-12-19 19:00",
       "created_at": "2026-12-16 08:38",
-      "updated_at": "2026-12-20 13:43",
+      "updated_at": "2026-12-23 09:41",
       "published_at": "2026-12-20 13:43",
       "slide_count": 1,
       "previews": [
@@ -526,11 +526,13 @@
         },
         "tt": {
           "platform": "tt",
-          "post_id": "p_inbox_url~v2.7721272472536041492",
-          "mode": "photo_inbox",
-          "slides": 1,
-          "status": "SEND_TO_USER_INBOX",
-          "url": "เปิดแอป TikTok หลัก → Inbox (กล่องข้อความ) → System notifications เพื่อเลือกเพลงแล้วโพสต์!"
+          "post_id": "studio_1797993669",
+          "mode": "studio_public",
+          "privacy": "PUBLIC",
+          "status": "PUBLISHED",
+          "url": "https://www.tiktok.com/@the.money.ness",
+          "studio_url": "https://www.tiktok.com/tiktokstudio/content",
+          "mood_track": "Calm reflective piano (music-hopeful-piano.mp3)"
         }
       }
     },
@@ -549,7 +551,7 @@
       "approved": true,
       "scheduled_at": "",
       "created_at": "2026-12-16 08:30",
-      "updated_at": "2026-12-21 19:15",
+      "updated_at": "2026-12-23 09:39",
       "published_at": "2026-12-21 19:15",
       "slide_count": 1,
       "previews": [
@@ -584,10 +586,10 @@
         },
         "yt": {
           "platform": "yt",
-          "post_id": "bCBMBr9Ox_8",
-          "privacy": "unlisted",
+          "post_id": "8AisVlpK-w0",
+          "privacy": "public",
           "thumbnail_set": true,
-          "url": "https://youtu.be/bCBMBr9Ox_8"
+          "url": "https://youtu.be/8AisVlpK-w0"
         }
       }
     },
@@ -606,7 +608,7 @@
       "approved": true,
       "scheduled_at": "2026-12-16 19:00",
       "created_at": "2026-12-16 00:29",
-      "updated_at": "2026-12-21 19:16",
+      "updated_at": "2026-12-23 09:39",
       "published_at": "2026-12-21 19:16",
       "slide_count": 1,
       "previews": [
@@ -642,7 +644,7 @@
         "yt": {
           "platform": "yt",
           "post_id": "UeAaFvx8m7c",
-          "privacy": "unlisted",
+          "privacy": "public",
           "thumbnail_set": true,
           "url": "https://youtu.be/UeAaFvx8m7c"
         }
@@ -813,7 +815,7 @@
       "approved": true,
       "scheduled_at": "",
       "created_at": "2026-12-15 22:51",
-      "updated_at": "2026-12-15 22:57",
+      "updated_at": "2026-12-23 09:39",
       "published_at": "2026-12-15 22:57",
       "slide_count": 1,
       "previews": [
@@ -825,7 +827,7 @@
         "yt": {
           "platform": "yt",
           "post_id": "gu17qsgcE_s",
-          "privacy": "unlisted",
+          "privacy": "public",
           "thumbnail_set": true,
           "url": "https://youtu.be/gu17qsgcE_s"
         },
@@ -931,7 +933,7 @@
       "approved": true,
       "scheduled_at": "",
       "created_at": "2026-12-15 08:39",
-      "updated_at": "2026-12-15 21:49",
+      "updated_at": "2026-12-23 09:40",
       "published_at": "2026-12-15 21:49",
       "slide_count": 1,
       "previews": [
@@ -951,6 +953,16 @@
           "post_id": "17964045078272052",
           "slides": 1,
           "url": "https://www.instagram.com/p/Dg-SADno-Lv/"
+        },
+        "tt": {
+          "platform": "tt",
+          "post_id": "studio_1797993649",
+          "mode": "studio_public",
+          "privacy": "PUBLIC",
+          "status": "PUBLISHED",
+          "url": "https://www.tiktok.com/@the.money.ness",
+          "studio_url": "https://www.tiktok.com/tiktokstudio/content",
+          "mood_track": "Modern business groove (mixkit-driving-ambition-32.mp3)"
         }
       }
     },
@@ -968,7 +980,7 @@
       "approved": true,
       "scheduled_at": "",
       "created_at": "2026-12-14 08:39",
-      "updated_at": "2026-12-14 08:40",
+      "updated_at": "2026-12-23 09:40",
       "published_at": "2026-12-14 08:40",
       "slide_count": 1,
       "previews": [
@@ -988,6 +1000,16 @@
           "post_id": "18123867251276794",
           "slides": 1,
           "url": "https://www.instagram.com/p/Dg6S7InEpmP/"
+        },
+        "tt": {
+          "platform": "tt",
+          "post_id": "studio_1797993630",
+          "mode": "studio_public",
+          "privacy": "PUBLIC",
+          "status": "PUBLISHED",
+          "url": "https://www.tiktok.com/@the.money.ness",
+          "studio_url": "https://www.tiktok.com/tiktokstudio/content",
+          "mood_track": "Modern business groove (mixkit-driving-ambition-32.mp3)"
         }
       }
     },
@@ -1005,7 +1027,7 @@
       "approved": true,
       "scheduled_at": "",
       "created_at": "2026-12-13 09:05",
-      "updated_at": "2026-12-13 17:47",
+      "updated_at": "2026-12-23 09:40",
       "published_at": "2026-12-13 17:47",
       "slide_count": 1,
       "previews": [
@@ -1025,6 +1047,16 @@
           "post_id": "18133059874842372",
           "slides": 1,
           "url": "https://www.instagram.com/p/Dg4svYkAUMo/"
+        },
+        "tt": {
+          "platform": "tt",
+          "post_id": "studio_1797993610",
+          "mode": "studio_public",
+          "privacy": "PUBLIC",
+          "status": "PUBLISHED",
+          "url": "https://www.tiktok.com/@the.money.ness",
+          "studio_url": "https://www.tiktok.com/tiktokstudio/content",
+          "mood_track": "Clean uplifting finance (music-corporate-uplifting.mp3)"
         }
       }
     },

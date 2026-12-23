@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23 08:48",
+  "updated": "2026-12-23 09:41",
   "posts": [
     {
       "id": "quote-card_15_wisdom-1211",
@@ -112,8 +112,8 @@
       "id": "quote-card_21_dhamma-1216",
       "title": "💬 การ์ดคำคม #21 — ทุกข์เพราะอยากให้เป็นอย่างอื่น",
       "kind": "quote",
-      "published_at": "2026-12-20 13:43",
-      "date": "2026-12-20",
+      "published_at": "2026-12-23 09:41",
+      "date": "2026-12-23",
       "platforms": {
         "fb": {
           "platform": "fb",
@@ -129,11 +129,13 @@
         },
         "tt": {
           "platform": "tt",
-          "post_id": "p_inbox_url~v2.7721272472536041492",
-          "mode": "photo_inbox",
-          "slides": 1,
-          "status": "SEND_TO_USER_INBOX",
-          "url": "เปิดแอป TikTok หลัก → Inbox (กล่องข้อความ) → System notifications เพื่อเลือกเพลงแล้วโพสต์!"
+          "post_id": "studio_1797993669",
+          "mode": "studio_public",
+          "privacy": "PUBLIC",
+          "status": "PUBLISHED",
+          "url": "https://www.tiktok.com/@the.money.ness",
+          "studio_url": "https://www.tiktok.com/tiktokstudio/content",
+          "mood_track": "Calm reflective piano (music-hopeful-piano.mp3)"
         }
       },
       "stats": {},
@@ -243,7 +245,7 @@
         "yt": {
           "platform": "yt",
           "post_id": "UeAaFvx8m7c",
-          "privacy": "unlisted",
+          "privacy": "public",
           "thumbnail_set": true,
           "url": "https://youtu.be/UeAaFvx8m7c"
         }
@@ -292,10 +294,10 @@
       "platforms": {
         "yt": {
           "platform": "yt",
-          "post_id": "bCBMBr9Ox_8",
-          "privacy": "unlisted",
+          "post_id": "8AisVlpK-w0",
+          "privacy": "public",
           "thumbnail_set": true,
-          "url": "https://youtu.be/bCBMBr9Ox_8"
+          "url": "https://youtu.be/8AisVlpK-w0"
         },
         "tt": {
           "platform": "tt",
@@ -333,7 +335,7 @@
         "yt": {
           "platform": "yt",
           "post_id": "gu17qsgcE_s",
-          "privacy": "unlisted",
+          "privacy": "public",
           "thumbnail_set": true,
           "url": "https://youtu.be/gu17qsgcE_s"
         },
@@ -394,16 +396,18 @@
       "id": "quote-card_06_biz-1215",
       "title": "💬 การ์ดคำคม #6 — ลูกค้าจ่ายให้ตัวเองที่ดีขึ้น",
       "kind": "quote",
-      "published_at": "2026-12-15 21:49",
-      "date": "2026-12-15",
+      "published_at": "2026-12-23 09:40",
+      "date": "2026-12-23",
       "platforms": {
         "tt": {
           "platform": "tt",
-          "post_id": "p_inbox_url~v2.7719541981101279252",
-          "mode": "photo_inbox",
-          "slides": 1,
-          "status": "SEND_TO_USER_INBOX",
-          "url": "เปิดแอป TikTok หลัก → Inbox (กล่องข้อความ) → System notifications เพื่อเลือกเพลงแล้วโพสต์!"
+          "post_id": "studio_1797993649",
+          "mode": "studio_public",
+          "privacy": "PUBLIC",
+          "status": "PUBLISHED",
+          "url": "https://www.tiktok.com/@the.money.ness",
+          "studio_url": "https://www.tiktok.com/tiktokstudio/content",
+          "mood_track": "Modern business groove (mixkit-driving-ambition-32.mp3)"
         },
         "fb": {
           "platform": "fb",
@@ -424,16 +428,18 @@
       "id": "quote-card_05_biz-1214",
       "title": "💬 การ์ดคำคม #5 — แก้ปัญหาเดียวให้ดีกว่าใคร",
       "kind": "quote",
-      "published_at": "2026-12-14 08:40",
-      "date": "2026-12-14",
+      "published_at": "2026-12-23 09:40",
+      "date": "2026-12-23",
       "platforms": {
         "tt": {
           "platform": "tt",
-          "post_id": "p_inbox_url~v2.7718968343046277172",
-          "mode": "photo_inbox",
-          "slides": 1,
-          "status": "SEND_TO_USER_INBOX",
-          "url": "เปิดแอป TikTok หลัก → Inbox (กล่องข้อความ) → System notifications เพื่อเลือกเพลงแล้วโพสต์!"
+          "post_id": "studio_1797993630",
+          "mode": "studio_public",
+          "privacy": "PUBLIC",
+          "status": "PUBLISHED",
+          "url": "https://www.tiktok.com/@the.money.ness",
+          "studio_url": "https://www.tiktok.com/tiktokstudio/content",
+          "mood_track": "Modern business groove (mixkit-driving-ambition-32.mp3)"
         },
         "fb": {
           "platform": "fb",
@@ -454,16 +460,18 @@
       "id": "quote-card_04_money-1213",
       "title": "💬 การ์ดคำคม #4 — ออมก่อนใช้",
       "kind": "quote",
-      "published_at": "2026-12-13 17:47",
-      "date": "2026-12-13",
+      "published_at": "2026-12-23 09:40",
+      "date": "2026-12-23",
       "platforms": {
         "tt": {
           "platform": "tt",
-          "post_id": "p_inbox_url~v2.7718738017841825793",
-          "mode": "photo_inbox",
-          "slides": 1,
-          "status": "SEND_TO_USER_INBOX",
-          "url": "เปิดแอป TikTok หลัก → Inbox (กล่องข้อความ) → System notifications เพื่อเลือกเพลงแล้วโพสต์!"
+          "post_id": "studio_1797993610",
+          "mode": "studio_public",
+          "privacy": "PUBLIC",
+          "status": "PUBLISHED",
+          "url": "https://www.tiktok.com/@the.money.ness",
+          "studio_url": "https://www.tiktok.com/tiktokstudio/content",
+          "mood_track": "Clean uplifting finance (music-corporate-uplifting.mp3)"
         },
         "fb": {
           "platform": "fb",
