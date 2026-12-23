@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "ieltsInfo": {
     "goal": "IELTS Academic · เป้า Overall 7.0+ (ไม่มีพาร์ทต่ำกว่า 6.5) · สอบ ~ก.พ. 2027",
     "theme": "Buy now, pay later (BNPL) หาเงินจากใคร — ร้านค้าหรือผู้ซื้อ (21–25 ธ.ค.)"
@@ -27,6 +27,28 @@
     }
   ],
   "ieltsTasks": [
+    {
+      "id": "i1223",
+      "date": "23 ธ.ค.",
+      "day": "พุธ",
+      "part": "Writing Task 1",
+      "title": "Pie charts — Revenue breakdown: BNPL Provider vs Traditional Credit Card Issuer (ข้อมูลสมมติ) · ธีม BNPL (150+ คำ / 20 นาที)",
+      "brief": "morning-brief-23dec2026.md",
+      "url": "",
+      "warmup": {
+        "mode": "ฟังพร้อมอ่าน transcript",
+        "clip": "How we got hooked on credit cards — Nidhi Upadhyaya, TED-Ed (4:34 นาที · สำเนียง American ✅)",
+        "url": "https://www.ted.com/talks/nidhi_upadhyaya_how_we_got_hooked_on_credit_cards?view=transcript",
+        "steps": [
+          "เปิด transcript คู่กับคลิปเสียง (https://www.ted.com/talks/nidhi_upadhyaya_how_we_got_hooked_on_credit_cards) แล้วฟังตั้งแต่ต้นจนจบพร้อมไล่อ่านตามทีละประโยค",
+          "หยิบโน้ตคำที่จับไม่ได้เมื่อวาน (อังคาร) มาเทียบกับ transcript — ขีดเส้นใต้คำที่ฟังพลาดหรือสะกดไม่ถูก (เช็กเสียงเชื่อมแบบ American และ flap-t)",
+          "วงคำศัพท์/วลีเรื่องระบบซื้อเชื่อและการเก็บค่าธรรมเนียม (deferred payment / interchange / transaction fees / revolving debt / credit limit / interest) ที่โยงกับธีม BNPL สัปดาห์นี้",
+          "จดคำใหม่หรือ collocation 3–5 คำลง ENGLISH/vocab-list.md (พรุ่งนี้วันพฤหัสจะใช้คลิปนี้ทำ shadowing ต่อ)"
+        ]
+      },
+      "questions": "**Writing Task 1 — Pie charts (150+ คำ / จับเวลา 20 นาที)**\n\n**⏱️ กติกา:** 150 คำขึ้นไป / จับเวลา **20 นาทีเป๊ะ** (3 นาทีวางแผน+ติ๊กครบ 5 แถว × 2 คอลัมน์ · 13 นาทีเขียน · 4 นาทีท้ายนับคำ + ตรวจตัวพิมพ์ใหญ่ต้นทุกประโยค + สะกดคำพื้นฐานให้ถูก)\n\n**You should spend about 20 minutes on this task.**\n\nThe two pie charts below compare the revenue breakdown (as a percentage of total revenue) of a buy now, pay later (BNPL) provider and a traditional credit card issuer across five income sources.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.\n\n⚠️ **ตัวเลขทั้งหมดเป็นข้อมูลสมมติสร้างขึ้นเพื่อฝึกเขียน ไม่ใช่สถิติทางการ** (ข้อสอบจริงเป็นแผนภูมิวงกลม 2 วงเคียงกัน — ที่นี่แสดงเป็นตารางเพื่อให้เห็นสัดส่วนชัดเจน แต่ละคอลัมน์รวมได้ 100%)\n\n**Revenue Breakdown by Source (% of Total Revenue)**\n\n| Revenue source | BNPL Provider (%) | Traditional Credit Card Issuer (%) |\n|---|---:|---:|\n| **Merchant fees** | 68% | 22% |\n| **Consumer interest** | 11% | 58% |\n| **Late fees & penalties** | 14% | 8% |\n| **Annual & account fees** | 0% | 9% |\n| **App advertising & referrals** | 7% | 3% |\n| **Total** | **100%** | **100%** |\n\n**Checklist 4 ข้อ**\n\n1. ย่อหน้าเปิด = paraphrase โจทย์ (ห้ามลอก \"The two pie charts below compare...\" ตรงๆ)\n2. **Overview \"Overall, ...\"** 1–2 ประโยค — ภาพใหญ่ 2 ประเด็น: สองโมเดลพึ่งพารายได้หลักตรงข้ามกัน (BNPL พึ่ง merchant fees ส่วนบัตรเครดิตพึ่ง consumer interest) และแหล่งรายได้อื่นเป็นสัดส่วนรองทั้งหมด · **ห้ามใส่ตัวเลขใน overview** (ขาด = ตันที่ Band 5)\n3. 2 ย่อหน้ารายละเอียดเก็บครบทุกหมวด (ติ๊กครบ 5 แถว × 2 คอลัมน์!): Body 1 = 2 แหล่งรายได้หลักที่สลับขั้วกัน (Merchant fees 68% vs 22% · Consumer interest 11% vs 58%) · Body 2 = 3 แหล่งรายได้รอง (Late fees 14% vs 8% · App advertising 7% vs 3% · Annual fees 0% vs 9%)\n4. **ห้ามใส่ความเห็นหรือเหตุผล** (เช่น ไม่เดาว่าทำไม BNPL ไม่เก็บค่าธรรมเนียมรายปี หรือทำให้เกิดหนี้ครัวเรือน)\n\n💡 ภาษาเปรียบเทียบสัดส่วน 5 อย่าง (Static chart → ใช้ Present Simple): account for / make up · constitute / represent · in stark contrast / whereas · percentage point(s) (68% vs 22% = ต่าง 46 percentage points ไม่ใช่ 46%) · a comparatively minor share / generate nothing from\n\n🔁 จุดพลาดซ้ำที่ต้องแก้สัปดาห์นี้ (กัน 4 นาทีท้ายตรวจเฉพาะ 2 ข้อ): (1) ตัวพิมพ์ใหญ่ขึ้นต้นทุกประโยค (2) สะกดคำสำคัญให้ถูก: provider, traditional, credit, issuer, revenue, merchant, consumer, interest, penalties, annual, account, advertising, referrals, percentage, contrast + เช็กคำให้ถึง ≥150 คำ\n\n📤 ส่ง: เรียงความเต็ม + จำนวนคำ + เวลาที่ใช้จริง",
+      "answerKey": "**Model Answer (~200 คำ):**\n\nThe two pie charts illustrate the proportion of total revenue generated from five income sources by a buy now, pay later (BNPL) provider and a traditional credit card issuer.\n\nOverall, the two business models rely on opposite primary sources of income. While a BNPL provider derives the vast majority of its earnings from merchant fees, a traditional credit card issuer depends primarily on interest paid by consumers. All remaining revenue streams play a comparatively minor role in both models.\n\nFor the BNPL provider, merchant fees account for just over two-thirds of total revenue at 68%, which is 46 percentage points higher than the corresponding share for the credit card issuer (22%). In stark contrast, consumer interest constitutes 58% of income for credit card issuers, compared with only 11% for BNPL firms—a gap of 47 percentage points.\n\nLooking at the smaller income streams, late fees and penalties make up 14% of BNPL revenue, nearly double the 8% recorded by credit card issuers. Similarly, app advertising and referrals represent a larger proportion for BNPL providers (7% versus 3%). Finally, whereas annual and account fees contribute 9% of a credit card issuer's income, BNPL providers generate nothing from this source.\n\nจุดเช็ค: ครบทั้ง 5 แหล่งรายได้ × 2 โมเดล (รวม 0%) · มี Overview \"Overall, ...\" ไม่มีตัวเลข · ใช้ Present Simple ตลอดเรื่อง · ใช้ percentage points ถูกต้อง (46 / 47 percentage points) · ไม่มีเหตุผลหรือความเห็นนอกกราฟ"
+    },
     {
       "id": "i1222",
       "date": "22 ธ.ค.",
