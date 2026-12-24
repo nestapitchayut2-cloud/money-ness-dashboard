@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23 20:07",
+  "updated": "2026-12-24 08:43",
   "platforms": {
     "fb": {
       "name": "Facebook Page",
@@ -28,6 +28,30 @@
     }
   },
   "jobs": [
+    {
+      "id": "quote-card_16_success-1224",
+      "title": "💬 การ์ดคำคม #16 — ราคา vs คุณค่า (Warren Buffett)",
+      "kind": "quote",
+      "media_kind": "image",
+      "platforms": [
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "status": "ready",
+      "approved": false,
+      "scheduled_at": "",
+      "created_at": "2026-12-24 08:43",
+      "updated_at": "2026-12-24 08:43",
+      "published_at": "",
+      "slide_count": 1,
+      "previews": [
+        "media-outbox/quote-card_16_success-1224/card_16_success.png"
+      ],
+      "caption_fb": "ประโยคนี้ Buffett ใช้กับหุ้น แต่ใช้กับชีวิตก็ได้\nของถูกที่ไม่ได้ใช้ = แพง / ของแพงที่คุ้มค่า = ถูก\n\n#คนสำเร็จ #WarrenBuffett #ลงทุน #แรงบันดาลใจ #คำคม #ข้อคิด #คำคมสอนใจ #พัฒนาตัวเอง #themoneyness",
+      "caption_ig": "ประโยคนี้ Buffett ใช้กับหุ้น แต่ใช้กับชีวิตก็ได้\nของถูกที่ไม่ได้ใช้ = แพง / ของแพงที่คุ้มค่า = ถูก\n\n#คนสำเร็จ #WarrenBuffett #ลงทุน #แรงบันดาลใจ #คำคม #ข้อคิด #คำคมสอนใจ #พัฒนาตัวเอง #themoneyness",
+      "results": {}
+    },
     {
       "id": "quote-card_07_biz-1223",
       "title": "💬 การ์ดคำคม #7 — รายได้ดูดี กระแสเงินสดอยู่รอด",
