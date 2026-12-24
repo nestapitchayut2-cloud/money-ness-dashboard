@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24 08:43",
+  "updated": "2026-12-24 19:06",
   "platforms": {
     "fb": {
       "name": "Facebook Page",
@@ -190,19 +190,50 @@
         "tt",
         "yt"
       ],
-      "status": "scheduled",
+      "status": "published",
       "approved": true,
       "scheduled_at": "2026-12-24 19:00",
       "created_at": "2026-12-20 18:47",
-      "updated_at": "2026-12-20 23:57",
-      "published_at": "",
+      "updated_at": "2026-12-24 19:06",
+      "published_at": "2026-12-24 19:06",
       "slide_count": 1,
       "previews": [
+        "media-outbox/visa-ep03/cover-reel.jpg",
         "media-outbox/visa-ep03/cover-visa-ep03.png"
       ],
       "caption_fb": "Tap. Beep. Paid. 💳\nAnd a company that didn't lend you a single baht… just took home over 50% pure profit.\n\nMost people think Visa is a bank that charges credit card interest. Nope — your bank lends the money and takes the default risk. **Visa is the highway**, a global digital tollbooth collecting a tiny slice every time a card is tapped.\n\n🔍 **Visa (FY2026) Business Dissection · English Journal:**\n• Payment Volume: **$15.7 Trillion+**\n• Total Revenue: **$45.9B**\n• Net Profit: **$23.5B** → **51%+ Net Profit Margin!**\n\nEven with free local QR like PromptPay, Visa's true moat isn't plastic — it's **global trust across 200+ countries + fraud chargeback protection**.\n\n🇹🇭 **สรุปสั้นๆ:** Visa ไม่ใช่ธนาคารและไม่ได้ปล่อยกู้สักบาท (ธนาคารแบกความเสี่ยงหนี้เสีย) แต่ Visa เป็นเจ้าของ \"ถนน/ด่านเก็บค่าผ่านทาง\" ทำอัตรากำไรสุทธิสูงกว่า 50% — บทเรียนเวลาดูธุรกิจ: ถามให้เจอว่า **ใครแบกความเสี่ยง vs ใครเป็นเจ้าของถนน!**\n\n📒 **IELTS Vocab:** payment network (เครือข่ายชำระเงิน) · tollbooth (ด่านเก็บค่าผ่านทาง) · interchange fee (ค่าธรรมเนียมระหว่างธนาคาร) · profit margin (อัตรากำไร) · moat (คูเมืองธุรกิจ)\n\n💬 In daily life, do you tap a card more, or scan PromptPay more? Comment below! 👇\n*For educational purposes only · Not investment advice.*\n\n#TheMoneyNess #EnglishJournal #BusinessModel #Visa #LearnEnglish",
       "caption_ig": "Tap. Beep. Paid. 💳\nVisa lends you $0 — yet keeps 51¢ of every $1 as pure profit!\n\n🔍 FY2026 Numbers:\n• Volume: $15.7T+ across one highway\n• Revenue: $45.9B | Net Profit: $23.5B (51% margin!)\n• Moat: Global trust + fraud protection (not plastic)\n\n🇹🇭 ไม่ให้กู้สักบาท แต่ทำกำไรสุทธิเกิน 50% เพราะเป็นเจ้าของ \"ด่านเก็บค่าผ่านทาง\" ระดับโลก\n📒 Vocab: payment network · tollbooth · interchange fee · moat\n💬 Card tap or PromptPay — which do you use more? 👇\n\n#TheMoneyNess #EnglishJournal #BusinessModel #Visa #LearnEnglish",
-      "results": {}
+      "results": {
+        "fb": {
+          "platform": "fb",
+          "post_id": "1913568323395015",
+          "thumbnail_set": true,
+          "url": "https://www.facebook.com/100488735895510/videos/1913568323395015"
+        },
+        "ig": {
+          "platform": "ig",
+          "post_id": "18116091218628104",
+          "slides": 1,
+          "thumbnail_set": true,
+          "url": "https://www.instagram.com/reel/DhVKUa6uQiY/"
+        },
+        "tt": {
+          "platform": "tt",
+          "post_id": "studio_1798113971",
+          "mode": "studio_public",
+          "privacy": "PUBLIC",
+          "status": "PUBLISHED",
+          "url": "https://www.tiktok.com/@the.money.ness",
+          "studio_url": "https://www.tiktok.com/tiktokstudio/content"
+        },
+        "yt": {
+          "platform": "yt",
+          "post_id": "haOGRz4YgH4",
+          "privacy": "public",
+          "thumbnail_set": true,
+          "url": "https://youtu.be/haOGRz4YgH4"
+        }
+      }
     },
     {
       "id": "w9-carousel",

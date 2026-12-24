@@ -1,6 +1,46 @@
 {
-  "updated": "2026-12-24 08:43",
+  "updated": "2026-12-24 19:06",
   "posts": [
+    {
+      "id": "visa-ep03",
+      "title": "EP.03 Visa — Zero Loans, 50%+ Profit Margin on Every Swipe (Learn English + Business)",
+      "kind": "video",
+      "published_at": "2026-12-24 19:06",
+      "date": "2026-12-24",
+      "platforms": {
+        "fb": {
+          "platform": "fb",
+          "post_id": "1913568323395015",
+          "thumbnail_set": true,
+          "url": "https://www.facebook.com/100488735895510/videos/1913568323395015"
+        },
+        "ig": {
+          "platform": "ig",
+          "post_id": "18116091218628104",
+          "slides": 1,
+          "thumbnail_set": true,
+          "url": "https://www.instagram.com/reel/DhVKUa6uQiY/"
+        },
+        "tt": {
+          "platform": "tt",
+          "post_id": "studio_1798113971",
+          "mode": "studio_public",
+          "privacy": "PUBLIC",
+          "status": "PUBLISHED",
+          "url": "https://www.tiktok.com/@the.money.ness",
+          "studio_url": "https://www.tiktok.com/tiktokstudio/content"
+        },
+        "yt": {
+          "platform": "yt",
+          "post_id": "haOGRz4YgH4",
+          "privacy": "public",
+          "thumbnail_set": true,
+          "url": "https://youtu.be/haOGRz4YgH4"
+        }
+      },
+      "stats": {},
+      "notes": ""
+    },
     {
       "id": "w7-carousel",
       "title": "🇬🇧 Bitcoin Plunged Over a Warning That Never Mentioned Bitcoin · English Journal (7 Slides)",
