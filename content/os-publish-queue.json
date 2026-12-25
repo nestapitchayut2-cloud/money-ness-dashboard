@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25 19:05",
+  "updated": "2026-12-25 21:10",
   "platforms": {
     "fb": {
       "name": "Facebook Page",
@@ -29,28 +29,50 @@
   },
   "jobs": [
     {
-      "id": "quote-card_07_biz-1225",
-      "title": "💬 การ์ดคำคม #7 — รายได้ดูดี กระแสเงินสดอยู่รอด",
-      "kind": "quote",
-      "media_kind": "image",
+      "id": "lifedesign-ep01-reel-1",
+      "title": "วัย 30 ที่รู้สึกแปลกๆ… ไม่ใช่ไลฟ์โค้ช แค่อยากหาเพื่อนคุย #Shorts",
+      "kind": "video",
+      "media_kind": "video",
       "platforms": [
         "fb",
         "ig",
-        "tt"
+        "tt",
+        "yt"
       ],
-      "status": "scheduled",
+      "status": "partial",
       "approved": true,
-      "scheduled_at": "2026-12-28 19:00",
-      "created_at": "2026-12-25 08:43",
-      "updated_at": "2026-12-25 09:00",
-      "published_at": "",
+      "scheduled_at": "",
+      "created_at": "2026-12-25 21:07",
+      "updated_at": "2026-12-25 21:10",
+      "published_at": "2026-12-25 21:10",
       "slide_count": 1,
       "previews": [
-        "media-outbox/quote-card_07_biz-1225/card_07_biz.png"
+        "media-outbox/lifedesign-ep01-reel-1/cover-reel.jpg"
       ],
-      "caption_fb": "ธุรกิจล้มเพราะเงินสดหมด ไม่ใช่เพราะขาดทุนในกระดาษ\nดูตัวเลขในบัญชีธนาคารให้บ่อยพอๆ กับดูยอดขาย\n\n#ธุรกิจ #กระแสเงินสด #เจ้าของกิจการ #การเงินธุรกิจ #คำคม #ข้อคิด #คำคมสอนใจ #พัฒนาตัวเอง #themoneyness",
-      "caption_ig": "ธุรกิจล้มเพราะเงินสดหมด ไม่ใช่เพราะขาดทุนในกระดาษ\nดูตัวเลขในบัญชีธนาคารให้บ่อยพอๆ กับดูยอดขาย\n\n#ธุรกิจ #กระแสเงินสด #เจ้าของกิจการ #การเงินธุรกิจ #คำคม #ข้อคิด #คำคมสอนใจ #พัฒนาตัวเอง #themoneyness",
-      "results": {}
+      "caption_fb": "ช่วงนี้ผมกำลังอยู่ในจุดที่อายุ 30 ปี แล้วรู้สึกว่ามันเป็นช่วงเปลี่ยนถ่ายที่แปลกๆ นิดนึง\n\nออกตัวก่อนเลยว่าไม่ได้มาสอนหรือมาเป็นไลฟ์โค้ช เพราะตัวผมเองก็ยังมีคำถามมากมายเหมือนกัน แค่อยากเอาความคิดที่วนอยู่ในหัวออกมาพูด เผื่อจะได้เจอเพื่อนคุยที่กำลังอยู่จุดเดียวกันครับ\n\nใครที่กำลังอยู่ในช่วงใกล้ 30 หรือผ่าน 30 มาแล้ว รู้สึกยังไงกันบ้าง พิมพ์มาคุยกันในคอมเมนต์ได้เลยนะครับ (ลิงก์คลิปเต็ม 4:55 นาทีแปะไว้ให้ในคอมเมนต์ครับ 👇)",
+      "caption_ig": "ช่วงนี้กำลังอยู่ในจุดที่อายุ 30 ปี แล้วรู้สึกว่ามันเป็นช่วงเปลี่ยนถ่ายที่แปลกๆ นิดนึง\n\nไม่ได้มาเป็นไลฟ์โค้ช แค่อยากเอาความคิดที่วนอยู่ในหัวออกมาพูด เผื่อจะได้เจอเพื่อนคุยที่กำลังอยู่จุดเดียวกันครับ\n\nใครที่กำลังใกล้ 30 หรือผ่าน 30 มาแล้ว รู้สึกยังไงกันบ้าง พิมพ์มาคุยกันได้นะครับ\nดูคลิปเต็มได้ใน YouTube ช่อง The Money Ness (Life Design EP.01)",
+      "results": {
+        "fb": {
+          "platform": "fb",
+          "post_id": "1193366436392182",
+          "thumbnail_set": true,
+          "url": "https://www.facebook.com/100488735895510/videos/1193366436392182"
+        },
+        "ig": {
+          "platform": "ig",
+          "post_id": "18085356911765276",
+          "slides": 1,
+          "thumbnail_set": true,
+          "url": "https://www.instagram.com/reel/DhX9WCnSLNQ/"
+        },
+        "yt": {
+          "platform": "yt",
+          "post_id": "OBTzlTPPnCw",
+          "privacy": "public",
+          "thumbnail_set": true,
+          "url": "https://youtu.be/OBTzlTPPnCw"
+        }
+      }
     },
     {
       "id": "quote-card_16_success-1224",
@@ -74,30 +96,6 @@
       ],
       "caption_fb": "ประโยคนี้ Buffett ใช้กับหุ้น แต่ใช้กับชีวิตก็ได้\nของถูกที่ไม่ได้ใช้ = แพง / ของแพงที่คุ้มค่า = ถูก\n\n#คนสำเร็จ #WarrenBuffett #ลงทุน #แรงบันดาลใจ #คำคม #ข้อคิด #คำคมสอนใจ #พัฒนาตัวเอง #themoneyness",
       "caption_ig": "ประโยคนี้ Buffett ใช้กับหุ้น แต่ใช้กับชีวิตก็ได้\nของถูกที่ไม่ได้ใช้ = แพง / ของแพงที่คุ้มค่า = ถูก\n\n#คนสำเร็จ #WarrenBuffett #ลงทุน #แรงบันดาลใจ #คำคม #ข้อคิด #คำคมสอนใจ #พัฒนาตัวเอง #themoneyness",
-      "results": {}
-    },
-    {
-      "id": "quote-card_07_biz-1223",
-      "title": "💬 การ์ดคำคม #7 — รายได้ดูดี กระแสเงินสดอยู่รอด",
-      "kind": "quote",
-      "media_kind": "image",
-      "platforms": [
-        "fb",
-        "ig",
-        "tt"
-      ],
-      "status": "scheduled",
-      "approved": true,
-      "scheduled_at": "2026-12-27 19:00",
-      "created_at": "2026-12-23 08:47",
-      "updated_at": "2026-12-23 08:48",
-      "published_at": "",
-      "slide_count": 1,
-      "previews": [
-        "media-outbox/quote-card_07_biz-1223/card_07_biz.png"
-      ],
-      "caption_fb": "ธุรกิจล้มเพราะเงินสดหมด ไม่ใช่เพราะขาดทุนในกระดาษ\nดูตัวเลขในบัญชีธนาคารให้บ่อยพอๆ กับดูยอดขาย\n\n#ธุรกิจ #กระแสเงินสด #เจ้าของกิจการ #การเงินธุรกิจ #คำคม #ข้อคิด #คำคมสอนใจ #พัฒนาตัวเอง #themoneyness",
-      "caption_ig": "ธุรกิจล้มเพราะเงินสดหมด ไม่ใช่เพราะขาดทุนในกระดาษ\nดูตัวเลขในบัญชีธนาคารให้บ่อยพอๆ กับดูยอดขาย\n\n#ธุรกิจ #กระแสเงินสด #เจ้าของกิจการ #การเงินธุรกิจ #คำคม #ข้อคิด #คำคมสอนใจ #พัฒนาตัวเอง #themoneyness",
       "results": {}
     },
     {
@@ -387,30 +385,6 @@
       ],
       "caption_fb": "As long as your hands stay clenched around the old, there is zero room left for the new. 🌿\n\nPause and check today: what habit, worry, or sunk cost have you been holding onto far longer than you should?\n\n🇹🇭 ตราบใดที่มือยังกำของเก่าไว้ ก็ไม่มีที่ว่างให้ของใหม่ ลองเช็กดูครับว่ามีอะไรในชีวิตหรือการเงินที่เราถือไว้นานเกินไป ทั้งที่ควรวางได้แล้ว\n\n📒 IELTS Vocab: clench (กำแน่น) · sunk cost (ต้นทุนจมที่เสียไปแล้ว) · let go (ปล่อยวาง)\n\n#TheMoneyNess #EnglishJournal #Mindfulness #LettingGo #PersonalGrowth",
       "caption_ig": "Hands clenched around the old leave no room for the new. 🌿\n\nLet go of what no longer serves you — so what's next finally has space to arrive.\n\n🇹🇭 ตราบใดที่มือยังกำของเก่าไว้ ก็ไม่มีที่ว่างให้ของใหม่\n\n#TheMoneyNess #EnglishJournal #Mindfulness #LettingGo #PersonalGrowth",
-      "results": {}
-    },
-    {
-      "id": "quote-card_07_biz-1217",
-      "title": "💬 การ์ดคำคม #7 — รายได้ดูดี กระแสเงินสดอยู่รอด",
-      "kind": "quote",
-      "media_kind": "image",
-      "platforms": [
-        "fb",
-        "ig",
-        "tt"
-      ],
-      "status": "ready",
-      "approved": false,
-      "scheduled_at": "",
-      "created_at": "2026-12-17 08:42",
-      "updated_at": "2026-12-17 08:42",
-      "published_at": "",
-      "slide_count": 1,
-      "previews": [
-        "media-outbox/quote-card_07_biz-1217/card_07_biz.png"
-      ],
-      "caption_fb": "ธุรกิจล้มเพราะเงินสดหมด ไม่ใช่เพราะขาดทุนในกระดาษ\nดูตัวเลขในบัญชีธนาคารให้บ่อยพอๆ กับดูยอดขาย\n\n#ธุรกิจ #กระแสเงินสด #เจ้าของกิจการ #การเงินธุรกิจ #คำคม #ข้อคิด #คำคมสอนใจ #พัฒนาตัวเอง #themoneyness",
-      "caption_ig": "ธุรกิจล้มเพราะเงินสดหมด ไม่ใช่เพราะขาดทุนในกระดาษ\nดูตัวเลขในบัญชีธนาคารให้บ่อยพอๆ กับดูยอดขาย\n\n#ธุรกิจ #กระแสเงินสด #เจ้าของกิจการ #การเงินธุรกิจ #คำคม #ข้อคิด #คำคมสอนใจ #พัฒนาตัวเอง #themoneyness",
       "results": {}
     },
     {

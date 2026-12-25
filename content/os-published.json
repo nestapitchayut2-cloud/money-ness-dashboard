@@ -1,6 +1,37 @@
 {
-  "updated": "2026-12-25 19:05",
+  "updated": "2026-12-25 21:10",
   "posts": [
+    {
+      "id": "lifedesign-ep01-reel-1",
+      "title": "วัย 30 ที่รู้สึกแปลกๆ… ไม่ใช่ไลฟ์โค้ช แค่อยากหาเพื่อนคุย #Shorts",
+      "kind": "video",
+      "published_at": "2026-12-25 21:10",
+      "date": "2026-12-25",
+      "platforms": {
+        "fb": {
+          "platform": "fb",
+          "post_id": "1193366436392182",
+          "thumbnail_set": true,
+          "url": "https://www.facebook.com/100488735895510/videos/1193366436392182"
+        },
+        "ig": {
+          "platform": "ig",
+          "post_id": "18085356911765276",
+          "slides": 1,
+          "thumbnail_set": true,
+          "url": "https://www.instagram.com/reel/DhX9WCnSLNQ/"
+        },
+        "yt": {
+          "platform": "yt",
+          "post_id": "OBTzlTPPnCw",
+          "privacy": "public",
+          "thumbnail_set": true,
+          "url": "https://youtu.be/OBTzlTPPnCw"
+        }
+      },
+      "stats": {},
+      "notes": ""
+    },
     {
       "id": "quote-card_07_biz-1221",
       "title": "💬 การ์ดคำคม #7 — รายได้ดูดี กระแสเงินสดอยู่รอด",

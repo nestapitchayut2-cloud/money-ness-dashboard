@@ -217,10 +217,10 @@
     {
       "batch_id": "round-2",
       "label": "🎥 รอบที่ 2 — Life Design EP.02 (v5 คลีน & ปลอดภัย · พูดสดตามโพย)",
-      "shoot_date": "2027-01-09",
+      "shoot_date": "2026-12-26",
       "est_minutes": 40,
       "status": "scheduled",
-      "reminded_eve_at": "",
+      "reminded_eve_at": "2026-12-25 21:05",
       "reminded_day_at": "",
       "broll_checklist": [
         "นั่งมุมโต๊ะ/เก้าอี้ถือไมค์เหมือน EP.01 พูดสดตามจังหวะหายใจ (ไม่ต้องถ่าย B-roll แยก)"
