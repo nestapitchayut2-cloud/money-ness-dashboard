@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-25 10:10",
+  "updated": "2026-12-25 17:54",
   "posts": [
+    {
+      "id": "lifedesign-ep01-yt",
+      "title": "วัย 30 แล้ว ต้องวิ่งไปถึงไหน? | ไม่ใช่ไลฟ์โค้ช แค่อยากหาเพื่อนคุย (Life Design EP.01)",
+      "kind": "video",
+      "published_at": "2026-12-25 17:54",
+      "date": "2026-12-25",
+      "platforms": {
+        "yt": {
+          "platform": "yt",
+          "post_id": "VJZmszKjJ8o",
+          "privacy": "public",
+          "thumbnail_set": true,
+          "url": "https://youtu.be/VJZmszKjJ8o"
+        }
+      },
+      "stats": {},
+      "notes": "16:9 YouTube Long-form · v3-smooth · thumb-ep01-final-bold"
+    },
     {
       "id": "visa-ep03",
       "title": "EP.03 Visa — Zero Loans, 50%+ Profit Margin on Every Swipe (Learn English + Business)",
