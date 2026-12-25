@@ -187,90 +187,79 @@
   "filming_batches": [
     {
       "batch_id": "round-1",
-      "label": "🎥 รอบที่ 1 — เปิดซีรีส์ชีวิตภาษาไทย",
+      "label": "🎥 รอบที่ 1 — เปิดซีรีส์ชีวิตภาษาไทย (เสร็จแล้ว · EP.01 โพสต์ YouTube แล้ว 25 ธ.ค.)",
       "shoot_date": "2026-12-26",
-      "est_minutes": 70,
-      "status": "scheduled",
+      "est_minutes": 45,
+      "status": "done",
+      "completed_at": "2026-12-25 17:55",
       "reminded_eve_at": "2026-12-25 19:13",
-      "reminded_day_at": "",
+      "reminded_day_at": "2026-12-25 21:03 (skipped: already published)",
       "broll_checklist": [
-        "โต๊ะเช้า + แก้วกาแฟ (5 วิ)",
-        "สมุดบันทึก + ปากกา (5 วิ)",
-        "มือเปิดหน้าหนังสือ (5 วิ)",
-        "จอคอมแพนออกมามุมห้องว่าง (5 วิ)",
-        "ประตูห้อง / ปฏิทิน (5 วิ)",
-        "นั่งเขียนโน้ตแล้วปิดสมุด (5 วิ)"
+        "ถ่ายแบบพูดสดหน้ากล้องสไตล์ EP.01 ไม่ต้องถ่าย B-roll แยก"
       ],
       "episodes": [
         {
           "code": "1A",
-          "title": "Life Design EP.1 — ถ้าชีวิตไม่ได้มีแค่เรื่องเงิน แล้วเรากำลังให้อะไรสำคัญเกินไป?",
-          "duration": "~8 นาที",
-          "target_release": "2026-12-29 19:00",
-          "script_path": "THE-MONEY-NESS/series-life-design/_thai-drafts/01-มิติชีวิตคืออะไร.md"
+          "title": "✅ Life Design EP.01 — วัย 30 แล้ว ต้องวิ่งไปถึงไหน? | ไม่ใช่ไลฟ์โค้ช แค่อยากหาเพื่อนคุย (โพสต์แล้ว: https://youtu.be/VJZmszKjJ8o)",
+          "duration": "4:55 นาที",
+          "target_release": "2026-12-25 17:55 (Published)",
+          "script_path": "THE-MONEY-NESS/series-life-design/ep01-build/lifedesign-ep01-v3-smooth-1080p.mp4"
         },
         {
           "code": "1B",
-          "title": "ทำไม 'ทอย' ถึงเสียดายที่เพิ่งอ่านมูซาชิ (ยอมรับความจริง & เลิกหาทางลัด)",
-          "duration": "~6-7 นาที",
-          "target_release": "2027-01-01 19:00",
-          "script_path": "THE-MONEY-NESS/content-briefs/dcode-ep71/02b-post-and-script-musashi-basics.md"
+          "title": "✅ D:Code EP.71 มูซาชิ — ปรับเป็นโพสต์ภาพจริง 7 สไลด์ (w9-musashi-post) แทนการถ่ายคลิปพูด",
+          "duration": "7 สไลด์",
+          "target_release": "2026-12-26 19:00",
+          "script_path": "Projects/Content-Pipeline/weekly/W9-2026-12-21/slides-musashi/slide-01.png"
         }
       ]
     },
     {
       "batch_id": "round-2",
-      "label": "🎥 รอบที่ 2 — หลังสอบ Shared Mock IELTS #4 (2–3 ม.ค.)",
+      "label": "🎥 รอบที่ 2 — Life Design EP.02 (v5 คลีน & ปลอดภัย · พูดสดตามโพย)",
       "shoot_date": "2027-01-09",
-      "est_minutes": 70,
-      "status": "planned",
+      "est_minutes": 40,
+      "status": "scheduled",
       "reminded_eve_at": "",
       "reminded_day_at": "",
       "broll_checklist": [
-        "ใช้ B-roll ชุดเดิมจากรอบ 1 หรือถ่ายเพิ่ม 2-3 ช็อตเปลี่ยนบรรยากาศ"
+        "นั่งมุมโต๊ะ/เก้าอี้ถือไมค์เหมือน EP.01 พูดสดตามจังหวะหายใจ (ไม่ต้องถ่าย B-roll แยก)"
       ],
       "episodes": [
         {
           "code": "2A",
-          "title": "Life Design EP.2 — เงินที่ผมหามาทั้งหมด มันซื้ออะไรให้ผมได้จริงๆ",
-          "duration": "~8 นาที",
+          "title": "Life Design EP.02 — วันที่ทำเป้าได้แล้ว... ทำไมมันไม่ฟินเหมือนที่คิด? (v5 คลีนปลอดภัย)",
+          "duration": "~5-6 นาที",
           "target_release": "2027-01-12 19:00",
-          "script_path": "THE-MONEY-NESS/series-life-design/_thai-drafts/02-เงิน.md"
+          "script_path": "THE-MONEY-NESS/series-life-design/LifeDesign-EP02-โพยพูดสด-v5-คลีนปลอดภัย.md"
         },
         {
-          "code": "2B",
-          "title": "D:Code EP.71 — คนที่บ้านไม่ได้รอเรา / เงินในอากาศ vs สินทรัพย์ที่เลี้ยงเรา",
-          "duration": "~7 นาที",
-          "target_release": "2027-01-15 19:00",
-          "script_path": "THE-MONEY-NESS/content-briefs/dcode-ep71/04-shadow-drive-good-people-and-family-time.md"
+          "code": "2A-PDF",
+          "title": "โพยอัดมือถือ EP.02 (PDF โหมดมืด เปิดข้างกล้อง)",
+          "duration": "โพย 4 ช่วง",
+          "target_release": "ใช้ตอนถ่าย EP.02",
+          "script_path": "THE-MONEY-NESS/series-life-design/LifeDesign-EP02-โพยอัดมือถือ-คลีนปลอดภัย.pdf"
         }
       ]
     },
     {
       "batch_id": "round-3",
-      "label": "🎥 รอบที่ 3 — เงินภาค 2 & 4,000 สัปดาห์",
+      "label": "🎥 รอบที่ 3 — Life Design EP.03 (สไตล์ v5 พูดสดคลีนปลอดภัย)",
       "shoot_date": "2027-01-23",
-      "est_minutes": 70,
+      "est_minutes": 40,
       "status": "planned",
       "reminded_eve_at": "",
       "reminded_day_at": "",
       "broll_checklist": [
-        "มุมโต๊ะทำงาน + หนังสือ/กราฟ 50/35/15"
+        "นั่งคุยหน้ากล้องสไตล์ EP.01–02 (ต่อยอดจากคำถาม/คอมเมนต์คนดู)"
       ],
       "episodes": [
         {
           "code": "3A",
-          "title": "Life Design EP.3 — เงิน ภาค 2: คำถามที่ยังตามหลอนผม",
-          "duration": "~8 นาที",
+          "title": "Life Design EP.03 — เรื่องเวลา & วันธรรมดา (TBD · รอร่างโพย v5 คลีนปลอดภัยหลังปล่อย EP.02)",
+          "duration": "~5-6 นาที",
           "target_release": "2027-01-26 19:00",
-          "script_path": "THE-MONEY-NESS/series-life-design/_thai-drafts/03-เงิน-ตัวเลือก1-ภาค2ทฤษฎี.md"
-        },
-        {
-          "code": "3B",
-          "title": "100% ง่ายกว่า 99% — 4,000 สัปดาห์ & Make Real Decision",
-          "duration": "~7 นาที",
-          "target_release": "2027-01-29 19:00",
-          "script_path": "THE-MONEY-NESS/content-briefs/dcode-ep71/06-4000-weeks-and-real-decision.md"
+          "script_path": "THE-MONEY-NESS/series-life-design/00-series-plan.md"
         }
       ]
     }
