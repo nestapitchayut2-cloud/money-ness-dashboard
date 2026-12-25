@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25 17:54",
+  "updated": "2026-12-25 19:05",
   "platforms": {
     "fb": {
       "name": "Facebook Page",
@@ -134,19 +134,43 @@
         "ig",
         "tt"
       ],
-      "status": "scheduled",
+      "status": "published",
       "approved": true,
       "scheduled_at": "2026-12-25 19:00",
       "created_at": "2026-12-21 08:47",
-      "updated_at": "2026-12-21 17:47",
-      "published_at": "",
+      "updated_at": "2026-12-25 19:05",
+      "published_at": "2026-12-25 19:05",
       "slide_count": 1,
       "previews": [
+        "media-outbox/quote-card_07_biz-1221/card_07_biz-ig.jpg",
         "media-outbox/quote-card_07_biz-1221/card_07_biz.png"
       ],
       "caption_fb": "ธุรกิจล้มเพราะเงินสดหมด ไม่ใช่เพราะขาดทุนในกระดาษ\nดูตัวเลขในบัญชีธนาคารให้บ่อยพอๆ กับดูยอดขาย\n\n#ธุรกิจ #กระแสเงินสด #เจ้าของกิจการ #การเงินธุรกิจ #คำคม #ข้อคิด #คำคมสอนใจ #พัฒนาตัวเอง #themoneyness",
       "caption_ig": "ธุรกิจล้มเพราะเงินสดหมด ไม่ใช่เพราะขาดทุนในกระดาษ\nดูตัวเลขในบัญชีธนาคารให้บ่อยพอๆ กับดูยอดขาย\n\n#ธุรกิจ #กระแสเงินสด #เจ้าของกิจการ #การเงินธุรกิจ #คำคม #ข้อคิด #คำคมสอนใจ #พัฒนาตัวเอง #themoneyness",
-      "results": {}
+      "results": {
+        "fb": {
+          "platform": "fb",
+          "post_id": "100488735895510_1171243192163727",
+          "url": "https://www.facebook.com/100488735895510_1171243192163727"
+        },
+        "ig": {
+          "platform": "ig",
+          "post_id": "17889628719629001",
+          "slides": 1,
+          "thumbnail_set": false,
+          "url": "https://www.instagram.com/p/DhXvFhJo5uL/"
+        },
+        "tt": {
+          "platform": "tt",
+          "post_id": "studio_1798200314",
+          "mode": "studio_public",
+          "privacy": "PUBLIC",
+          "status": "PUBLISHED",
+          "url": "https://www.tiktok.com/@the.money.ness",
+          "studio_url": "https://www.tiktok.com/tiktokstudio/content",
+          "mood_track": "Modern business groove (mixkit-driving-ambition-32.mp3)"
+        }
+      }
     },
     {
       "id": "fire-ep04",
