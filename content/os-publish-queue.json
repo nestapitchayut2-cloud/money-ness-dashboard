@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25 21:11",
+  "updated": "2026-12-25 21:12",
   "platforms": {
     "fb": {
       "name": "Facebook Page",
@@ -39,12 +39,12 @@
         "tt",
         "yt"
       ],
-      "status": "partial",
+      "status": "published",
       "approved": true,
       "scheduled_at": "",
       "created_at": "2026-12-25 21:07",
-      "updated_at": "2026-12-25 21:11",
-      "published_at": "2026-12-25 21:10",
+      "updated_at": "2026-12-25 21:12",
+      "published_at": "2026-12-25 21:12",
       "slide_count": 1,
       "previews": [
         "media-outbox/lifedesign-ep01-reel-1/cover-reel.jpg"
@@ -71,6 +71,15 @@
           "privacy": "public",
           "thumbnail_set": true,
           "url": "https://youtu.be/OBTzlTPPnCw"
+        },
+        "tt": {
+          "platform": "tt",
+          "post_id": "studio_1798207937",
+          "mode": "studio_public",
+          "privacy": "PUBLIC",
+          "status": "PUBLISHED",
+          "url": "https://www.tiktok.com/@the.money.ness",
+          "studio_url": "https://www.tiktok.com/tiktokstudio/content"
         }
       }
     },

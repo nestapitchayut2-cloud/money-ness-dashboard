@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-25 21:11",
+  "updated": "2026-12-25 21:12",
   "posts": [
     {
       "id": "lifedesign-ep01-reel-1",
       "title": "วัย 30 ที่รู้สึกแปลกๆ… ไม่ใช่ไลฟ์โค้ช แค่อยากหาเพื่อนคุย #Shorts",
       "kind": "video",
-      "published_at": "2026-12-25 21:10",
+      "published_at": "2026-12-25 21:12",
       "date": "2026-12-25",
       "platforms": {
         "fb": {
@@ -27,6 +27,15 @@
           "privacy": "public",
           "thumbnail_set": true,
           "url": "https://youtu.be/OBTzlTPPnCw"
+        },
+        "tt": {
+          "platform": "tt",
+          "post_id": "studio_1798207937",
+          "mode": "studio_public",
+          "privacy": "PUBLIC",
+          "status": "PUBLISHED",
+          "url": "https://www.tiktok.com/@the.money.ness",
+          "studio_url": "https://www.tiktok.com/tiktokstudio/content"
         }
       },
       "stats": {},
