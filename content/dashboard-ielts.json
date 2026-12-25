@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "ieltsInfo": {
     "goal": "IELTS Academic · เป้า Overall 7.0+ (ไม่มีพาร์ทต่ำกว่า 6.5) · สอบ ~ก.พ. 2027",
     "theme": "Buy now, pay later (BNPL) หาเงินจากใคร — ร้านค้าหรือผู้ซื้อ (21–25 ธ.ค.)"
@@ -27,6 +27,28 @@
     }
   ],
   "ieltsTasks": [
+    {
+      "id": "i1225",
+      "date": "25 ธ.ค.",
+      "day": "ศุกร์",
+      "part": "Writing Task 2",
+      "title": "Opinion (Agree/Disagree) — BNPL makes it too easy for young people to fall into debt and should be regulated as strictly as credit cards (250+ คำ / 40 นาที) + Vocab review 5 ข้อ",
+      "brief": "morning-brief-25dec2026.md",
+      "url": "",
+      "warmup": {
+        "mode": "ถอดเทป 1 นาทีแรก (ปิด transcript)",
+        "clip": "How we got hooked on credit cards — Nidhi Upadhyaya, TED-Ed (4:34 นาที · สำเนียง American ✅)",
+        "url": "https://www.ted.com/talks/nidhi_upadhyaya_how_we_got_hooked_on_credit_cards",
+        "steps": [
+          "ปิด transcript และ CC/subtitle แล้วฟังช่วง 0:00–1:00 ของคลิป — ย้อนฟังซ้ำกี่รอบก็ได้",
+          "เขียนตามให้ครบทุกคำเท่าที่จับได้ (เช็กตัวพิมพ์ใหญ่ต้นประโยคและการสะกดไปด้วยเลย)",
+          "เปิด transcript (https://www.ted.com/talks/nidhi_upadhyaya_how_we_got_hooked_on_credit_cards?view=transcript) เทียบทีละบรรทัด วงคำที่ฟังพลาดหรือสะกดผิด (สังเกตสำเนียง American: rhotic r, flap-t, linking)",
+          "จด 3 คำ/วลีที่พลาดบ่อยสุดลง vocab-list.md — ศัพท์เรื่องซื้อเชื่อและหนี้ผู้บริโภคหยิบไปใช้ในเรียงความวันนี้ได้ทันที"
+        ]
+      },
+      "questions": "**Writing Task 2 — เรียงความ 250+ คำ / จับเวลา 40 นาที**\n\n**ประเภท: Opinion (Agree / Disagree — \"To what extent do you agree or disagree?\")** (เริ่มรอบหมุนที่ 3)\n\n\"Buy now, pay later\" services make it too easy for young people to fall into debt and should be regulated as strictly as credit cards.\n\n**To what extent do you agree or disagree?**\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.\n\n⚠️ โจทย์มี 2 ประเด็นเชื่อมกัน (ติดหนี้ง่ายเกินไป + ควรคุมเข้มเท่าบัตรเครดิต) ต้องตอบให้ครบทั้งสองส่วนและประกาศจุดยืนชัดตั้งแต่ย่อหน้าแรก (ห้ามใช้ \"I am totally disagree\" — ต้องใช้ I strongly agree / disagree)\n\n**Checklist — โครง 4 ย่อหน้า**\n\n1. Introduction (~45 คำ) — paraphrase โจทย์ + ประกาศจุดยืนชัดเจนตั้งแต่ย่อหน้าแรก\n2. Body 1 (~95 คำ) — ทำไม BNPL ทำให้คนรุ่นใหม่ติดหนี้ง่าย: สมัครง่ายแทบไม่มี credit check · แบ่งจ่ายงวดเล็กกระตุ้น impulse buying · ไม่รายงานเครดิตบูโรเกิด phantom debt (US top 5 BNPL โตจาก 16.8M เป็น 180M loans ใน 2 ปี)\n3. Body 2 (~95 คำ) — ทำไมควรคุมเข้มเท่าบัตรเครดิต: ใช้กฎหมายบัตรเครดิตเป็น benchmark สร้าง downside protection (ตรวจความสามารถจ่าย/บิลชัด/สิทธิโต้แย้งแบบ CFPB Regulation Z ปี 2024) + แตะมุมกลับสั้นๆ เรื่อง financial access แล้วหักกลับด้วย outweigh\n4. Conclusion (~40 คำ) — สรุปจุดยืนเดิม + เหตุผลหลัก 2 ข้อด้วยคำใหม่ (paraphrase ห้ามก๊อปประโยคเดิม)\n\n💡 ประโยคเปิดตัวอย่าง: In recent years, \"buy now, pay later\" (BNPL) platforms have made it effortless for young shoppers to split everyday purchases into small instalments, raising serious concerns about rising consumer debt. / I strongly agree that these services should face the same strict regulations as traditional credit cards, because frictionless borrowing without proper checks encourages impulsive spending and conceals growing financial risks.\n\n💡 วลี: I strongly agree / largely agree that… · The primary reason for this is that… · Worse still, … · A clear illustration of this is… · Admittedly, critics argue that…; however, … · For these reasons, … · In conclusion, …\n\n🔁 จุดพลาดซ้ำที่ต้องแก้สัปดาห์นี้ (จาก i1113 เมื่อ 15 ธ.ค. — Band 4.0): เขียนให้ครบ ≥250 คำ · ตอบครบทั้ง 2 ประเด็น · กัน 4 นาทีท้ายตรวจเฉพาะ (1) ตัวพิมพ์ใหญ่ต้นทุกประโยค + (2) สะกดคำสำคัญ (instalment, merchant, consumer, debt, credit, regulation, government, young, people, service, purchase, impulse, interest, protection, sustainable, outweigh, benchmark)\n\n**Questions — Vocab Review (เติมคำ: outweigh · sustainable · downside protection · benchmark · portfolio)**\n\n1. For many young shoppers, the short-term convenience of splitting a purchase into four interest-free payments does not ______ the long-term stress of falling behind on multiple bills.\n2. Regulators often use existing credit card consumer-protection rules as a ______ when designing new oversight laws for BNPL platforms.\n3. Relying on instalment apps to cover routine monthly expenses is not a ______ financial habit, because hidden debts can pile up quickly.\n4. Unlike a credit card regulated under strict dispute rules, an unregulated BNPL loan may offer little ______ if a merchant goes bankrupt or fails to deliver the goods.\n5. Before allocating money to a long-term investment ______, young earners should clear high-risk consumer debts and keep their monthly instalment commitments under control.\n\n📤 ส่ง: เรียงความเต็ม + เวลาที่ใช้จริง + จำนวนคำที่นับเอง + คำตอบ vocab 5 ข้อ (+ ถอดเทป warm-up 1 นาที ถ้าทำ)",
+      "answerKey": "Vocab Review: 1. outweigh · 2. benchmark · 3. sustainable · 4. downside protection · 5. portfolio\n\nModel essay (~335 คำ — อ้างรายงาน CFPB 16.8M→180M loans และกฎ Regulation Z พ.ค. 2024 จากบทความ Fed Richmond) และคำอธิบาย vocab ทีละข้ออยู่ท้ายไฟล์ morning-brief-25dec2026.md — เรียงความไม่มีคำตอบตายตัว เมื่อส่งกลับมาจะให้ band แยก 4 เกณฑ์ (TR/CC/LR/GRA) + เวอร์ชันแก้เทียบให้ดู + เกลาเป็นบทความ EN+TH ลงเพจ The Money Ness"
+    },
     {
       "id": "i1224",
       "date": "24 ธ.ค.",
