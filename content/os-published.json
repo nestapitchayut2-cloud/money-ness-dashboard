@@ -1,6 +1,39 @@
 {
-  "updated": "2026-12-26 08:43",
+  "updated": "2026-12-26 22:33",
   "posts": [
+    {
+      "id": "quote-card_15_wisdom-1222",
+      "title": "💬 การ์ดคำคม #15 — ความเงียบก็เป็นคำตอบ",
+      "kind": "quote",
+      "published_at": "2026-12-26 22:33",
+      "date": "2026-12-26",
+      "platforms": {
+        "fb": {
+          "platform": "fb",
+          "post_id": "100488735895510_1172419872046059",
+          "url": "https://www.facebook.com/100488735895510_1172419872046059"
+        },
+        "ig": {
+          "platform": "ig",
+          "post_id": "18015453585005767",
+          "slides": 1,
+          "thumbnail_set": false,
+          "url": "https://www.instagram.com/p/Dharrjvk0gy/"
+        },
+        "tt": {
+          "platform": "tt",
+          "post_id": "studio_1798299201",
+          "mode": "studio_public",
+          "privacy": "PUBLIC",
+          "status": "PUBLISHED",
+          "url": "https://www.tiktok.com/@the.money.ness",
+          "studio_url": "https://www.tiktok.com/tiktokstudio/content",
+          "mood_track": "Calm reflective piano (music-hopeful-piano.mp3)"
+        }
+      },
+      "stats": {},
+      "notes": ""
+    },
     {
       "id": "lifedesign-ep01-reel-1",
       "title": "วัย 30 ที่รู้สึกแปลกๆ… ไม่ใช่ไลฟ์โค้ช แค่อยากหาเพื่อนคุย #Shorts",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26 08:43",
+  "updated": "2026-12-26 22:33",
   "platforms": {
     "fb": {
       "name": "Facebook Page",
@@ -141,19 +141,43 @@
         "ig",
         "tt"
       ],
-      "status": "scheduled",
+      "status": "published",
       "approved": true,
       "scheduled_at": "2026-12-26 19:00",
       "created_at": "2026-12-22 08:47",
-      "updated_at": "2026-12-22 09:02",
-      "published_at": "",
+      "updated_at": "2026-12-26 22:33",
+      "published_at": "2026-12-26 22:33",
       "slide_count": 1,
       "previews": [
+        "media-outbox/quote-card_15_wisdom-1222/card_15_wisdom-ig.jpg",
         "media-outbox/quote-card_15_wisdom-1222/card_15_wisdom.png"
       ],
       "caption_fb": "ไม่ใช่ทุกคำถามที่ต้องตอบ ไม่ใช่ทุกดราม่าที่ต้องลงไปเล่น\nบางที การนิ่ง คือคำตอบที่ชัดที่สุด\n\n#คติสอนใจ #ปล่อยวาง #ใจเย็น #ข้อคิด #คำคม #ข้อคิด #คำคมสอนใจ #พัฒนาตัวเอง #themoneyness",
       "caption_ig": "ไม่ใช่ทุกคำถามที่ต้องตอบ ไม่ใช่ทุกดราม่าที่ต้องลงไปเล่น\nบางที การนิ่ง คือคำตอบที่ชัดที่สุด\n\n#คติสอนใจ #ปล่อยวาง #ใจเย็น #ข้อคิด #คำคม #ข้อคิด #คำคมสอนใจ #พัฒนาตัวเอง #themoneyness",
-      "results": {}
+      "results": {
+        "fb": {
+          "platform": "fb",
+          "post_id": "100488735895510_1172419872046059",
+          "url": "https://www.facebook.com/100488735895510_1172419872046059"
+        },
+        "ig": {
+          "platform": "ig",
+          "post_id": "18015453585005767",
+          "slides": 1,
+          "thumbnail_set": false,
+          "url": "https://www.instagram.com/p/Dharrjvk0gy/"
+        },
+        "tt": {
+          "platform": "tt",
+          "post_id": "studio_1798299201",
+          "mode": "studio_public",
+          "privacy": "PUBLIC",
+          "status": "PUBLISHED",
+          "url": "https://www.tiktok.com/@the.money.ness",
+          "studio_url": "https://www.tiktok.com/tiktokstudio/content",
+          "mood_track": "Calm reflective piano (music-hopeful-piano.mp3)"
+        }
+      }
     },
     {
       "id": "quote-card_07_biz-1221",
