@@ -80,8 +80,8 @@
       "review_date": "2026-12-26",
       "post_range": "28 ธ.ค. 2569 – 3 ม.ค. 2570",
       "theme": "ปลุกซีรีส์หุ้นโลก (AI Memory Chips · โลโก้ 11 แบรนด์) + Die With Zero + ปล่อย YouTube ไทยรอบ 1",
-      "status": "planned",
-      "proposed_at": "",
+      "status": "proposed",
+      "proposed_at": "2026-12-26 09:13",
       "approved_at": "",
       "rendered_at": "",
       "reminded_sunday_at": "",
@@ -127,7 +127,8 @@
           "source": "Projects/Quick-Content-Quotes/"
         }
       ],
-      "flex_note": "🎯 เสาร์ 2 – อาทิตย์ 3 ม.ค. = สอบ Shared Mock IELTS #4 (งดถ่ายทำ Track B!) · ปล่อย YouTube ไทย 1A (อ.29 ธ.ค.) & 1B (พฤ.1 ม.ค.)"
+      "flex_note": "🎯 เสาร์ 2 – อาทิตย์ 3 ม.ค. = สอบ Shared Mock IELTS #4 (งดถ่ายทำ Track B!) · ปล่อย YouTube ไทย 1A (อ.29 ธ.ค.) & 1B (พฤ.1 ม.ค.)",
+      "discord_message_id": 1586205351429283961
     },
     {
       "week_id": "W11",
