@@ -221,7 +221,7 @@
       "est_minutes": 40,
       "status": "scheduled",
       "reminded_eve_at": "2026-12-25 21:05",
-      "reminded_day_at": "",
+      "reminded_day_at": "2026-12-26 08:13",
       "broll_checklist": [
         "นั่งมุมโต๊ะ/เก้าอี้ถือไมค์เหมือน EP.01 พูดสดตามจังหวะหายใจ (ไม่ต้องถ่าย B-roll แยก)"
       ],
@@ -244,21 +244,56 @@
     },
     {
       "batch_id": "round-3",
-      "label": "🎥 รอบที่ 3 — Life Design EP.03 (สไตล์ v5 พูดสดคลีนปลอดภัย)",
-      "shoot_date": "2027-01-23",
-      "est_minutes": 40,
+      "label": "🎥 รอบที่ 3 — EP.03 (AI × เกราะการลงทุน) & EP.04 (Ikigai) สไตล์ v5 พูดสดคลีนปลอดภัย",
+      "shoot_date": "2027-01-09",
+      "est_minutes": 50,
       "status": "planned",
       "reminded_eve_at": "",
       "reminded_day_at": "",
       "broll_checklist": [
-        "นั่งคุยหน้ากล้องสไตล์ EP.01–02 (ต่อยอดจากคำถาม/คอมเมนต์คนดู)"
+        "นั่งคุยหน้ากล้องสไตล์ EP.01–02 (5–8 นาที พูดสดตามโพย 4 ช่วง)"
       ],
       "episodes": [
         {
           "code": "3A",
-          "title": "Life Design EP.03 — เรื่องเวลา & วันธรรมดา (TBD · รอร่างโพย v5 คลีนปลอดภัยหลังปล่อย EP.02)",
+          "title": "EP.03 — ความกลัวเงียบๆ ของคนทำงานประจำยุค AI: เตรียมตัวยังไงไม่ให้แพนิก? (AI × เกราะการลงทุน)",
+          "duration": "~6-7 นาที",
+          "target_release": "2027-01-12 19:00",
+          "script_path": "THE-MONEY-NESS/series-life-design/00-series-plan.md"
+        },
+        {
+          "code": "3B",
+          "title": "EP.04 — Ikigai ที่คนเข้าใจผิดมาตลอด (ไม่ต้องลาออกก็มีเหตุผลให้อยากตื่นเช้า)",
           "duration": "~5-6 นาที",
+          "target_release": "2027-01-16 19:00",
+          "script_path": "THE-MONEY-NESS/series-life-design/00-series-plan.md"
+        }
+      ]
+    },
+    {
+      "batch_id": "round-4",
+      "label": "🎥 รอบที่ 4 — EP.05 (ยุค AI Agent × การลงทุน) & EP.06 (แยก Signal vs Noise)",
+      "shoot_date": "2027-01-23",
+      "est_minutes": 50,
+      "status": "planned",
+      "reminded_eve_at": "",
+      "reminded_day_at": "",
+      "broll_checklist": [
+        "นั่งคุยหน้ากล้องสไตล์ EP.01–02 (5–8 นาที พูดสดตามโพย 4 ช่วง)"
+      ],
+      "episodes": [
+        {
+          "code": "4A",
+          "title": "EP.05 — ยุค AI Agent: เมื่อ AI เริ่มทำงานแทนได้ทั้งระบบ (ลงทุนให้คลื่น AI ทำงานให้เรา)",
+          "duration": "~6-7 นาที",
           "target_release": "2027-01-26 19:00",
+          "script_path": "THE-MONEY-NESS/series-life-design/00-series-plan.md"
+        },
+        {
+          "code": "4B",
+          "title": "EP.06 — โลกที่ข่าววิ่งเร็วกว่ามนุษย์รับไหว: แยกสัญญาณจริงออกจากเสียงรบกวนยังไง",
+          "duration": "~6-7 นาที",
+          "target_release": "2027-01-30 19:00",
           "script_path": "THE-MONEY-NESS/series-life-design/00-series-plan.md"
         }
       ]
