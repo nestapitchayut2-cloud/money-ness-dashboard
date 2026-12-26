@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-26",
   "items": [
+    {
+      "word": "conversion rate",
+      "meaning": "อัตราการเปลี่ยนผู้เข้าชมหรือผู้เลือกดูสินค้าให้กลายเป็นผู้ซื้อจริง",
+      "example": "\"Retailers are willing to pay higher checkout fees if instalment plans lift their online conversion rate.\"",
+      "cat": "IELTS"
+    },
+    {
+      "word": "underwriting",
+      "meaning": "การประเมินความเสี่ยงทางการเงินก่อนอนุมัติสินเชื่อหรือรับประกัน",
+      "example": "\"Weak underwriting standards led several fintech lenders to suffer heavy losses during the economic slowdown.\"",
+      "cat": "IELTS"
+    },
+    {
+      "word": "cross-sell",
+      "meaning": "ขายสินค้าหรือบริการเสริมเพิ่มเติมให้กับลูกค้าเดิมที่มีอยู่แล้ว",
+      "example": "\"Digital banks often offer free savings accounts so they can later cross-sell credit cards and investment products.\"",
+      "cat": "IELTS"
+    },
+    {
+      "word": "delinquency",
+      "meaning": "การผิดนัดหรือค้างชำระหนี้เกินกำหนด",
+      "example": "\"Credit card delinquency tends to climb sharply when household budgets are squeezed by persistent inflation.\"",
+      "cat": "IELTS"
+    },
+    {
+      "word": "funding cost",
+      "meaning": "ต้นทุนทางการเงินในการจัดหาเงินทุนมาปล่อยกู้หรือดำเนินธุรกิจ",
+      "example": "\"Higher central bank interest rates increase a lender's funding cost, narrowing its profit margin on fixed-rate loans.\"",
+      "cat": "IELTS"
+    },
     {
       "word": "issuer",
       "meaning": "ธนาคารหรือสถาบันการเงินผู้ออกบัตรเครดิต/เดบิตให้ลูกค้า",
