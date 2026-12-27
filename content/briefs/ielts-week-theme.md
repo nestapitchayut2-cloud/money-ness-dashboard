@@ -5,7 +5,37 @@
 
 ---
 
-## สัปดาห์ปัจจุบัน: 21 – 25 ธ.ค. 2026
+## สัปดาห์ปัจจุบัน: 28 ธ.ค. 2026 – 1 ม.ค. 2027
+
+✅ **เลือกโดย `sunday-english-lesson` อาทิตย์ 27 ธ.ค.** — ใช้ธีมนี้จันทร์ 28 ธ.ค. – ศุกร์ 1 ม.ค.
+🧪 **เสาร์-อาทิตย์ 2–3 ม.ค. 2027 = Shared Mock #4** (รอบตัดสินใจจองสอบของ Ness · ไฟล์อยู่ใน `SHARED\mock-staging\brief-2027-01-02-ielts-mock-04.md` — **ต้องย้ายออกมาก่อนวันเสาร์ 2 ม.ค.**) — ศุกร์ 1 ม.ค. อย่าให้งานหนักเกิน 90 นาที เพื่อให้สดก่อนทำ paper 2.5 ชม. วันเสาร์!
+
+**5 คำจาก vocab-list ที่ต้องใช้ให้ได้สัปดาห์นี้:** outperform · passive investing · expense ratio · outweigh · sustainable
+**1 เรื่องที่ต้องแก้สัปดาห์นี้:** ทำ **Shared Mock #4** ให้ครบทั้ง 4 พาร์ท (เสาร์ 2 ม.ค. + อาทิตย์ 3 ม.ค.) แล้วส่งกลับมาตรวจทุกพาร์ท — ระหว่าง Writing วันเสาร์ให้กัน **4 นาทีสุดท้ายของแต่ละ task** ไว้เช็กเฉพาะ (1) ตัวพิมพ์ใหญ่ขึ้นต้นทุกประโยค + (2) สะกดคำพื้นฐานให้ถูก (ลดคำสะกดผิดจาก ~10% ใน `i1113` เหลือ <3%) พร้อมนับคำให้ครบ ≥150 / ≥250 คำ
+
+**ธีม:** โปรแกรมสะสมไมล์ของสายการบิน — ขายไมล์ทำเงินมากกว่าขายตั๋ว? (Frequent-flyer / loyalty programmes: ทำไมสายการบินกลายเป็น "ธนาคารขายแต้ม" ให้บริษัทบัตรเครดิต)
+**ทำไมธีมนี้:** ต่อสายจาก 2 สัปดาห์ก่อนหน้า (credit card interchange fees → BNPL → บัตรเครดิตสะสมไมล์สายการบิน) และเข้าจังหวะสัปดาห์เดินทางช่วงปีใหม่พอดี · ผสม vocab ธุรกิจ/การเงินเข้ากับชีวิตประจำวันเรื่องการเดินทางและพฤติกรรมผู้บริโภค ซึ่งเป็นหัวข้อกลางที่ช่วยอุ่นเครื่องก่อน Shared Mock #4 · ตรงรอบหมุน **Listening = S3** (`ielts-up.com` Sample #14 S3), **T1 = Table**, และ **T2 = Discussion (รอบหมุนที่ 3)**
+
+**Angle รายวัน:**
+| วัน | ใช้ธีมยังไง |
+|---|---|
+| จันทร์ (Reading) | บทความเรื่องโมเดลรายได้ของโปรแกรมสะสมไมล์สายการบิน (ขายไมล์ให้ธนาคารบัตรเครดิต vs รายได้ขายตั๋วเครื่องบิน · ทำไมมูลค่า loyalty programme ของสายการบินใหญ่บางแห่งสูงกว่าตัวธุรกิจการบินเอง) — morning brief หาบทความจริงที่เข้าถึงฟรีเอง ห้ามแต่ง URL |
+| อังคาร (Listening) | Listening **S3** ตามรอบ (เพิ่งทำ S2 วันที่ 22 ธ.ค. · รอบที่ 3 → ใช้ `ielts-up.com` Sample #14 S3) + warm-up คลิปใหม่เรื่องโปรแกรมสะสมแต้ม/การเดินทาง/สายการบิน — **หมุนสำเนียงกลับ British หรือ Australian** (สัปดาห์ก่อนใช้ American TED-Ed) |
+| พุธ (Writing T1) | **Table** (รอบหมุนถัดจาก pie chart 23 ธ.ค.): เปรียบเทียบรายได้ อัตรากำไรขั้นต้น (operating margin) และส่วนแบ่งรายได้จาก loyalty programme vs passenger flights ของสายการบินสมมติ 3–4 แห่ง — ตัวเลขสมมติ ต้องบอกในโจทย์ · เน้น overview + เก็บครบทุกแถว/คอลัมน์ + ≥150 คำ + ตรวจสะกด/ตัวพิมพ์ใหญ่ 4 นาทีท้าย |
+| พฤหัส (Speaking) | Cue card (ชีวิตประจำวัน · ไม่ซ้ำ Mock #4 ชุด A/B): *Describe a company or brand that you think treats its regular customers well* + Part 3: ทำไมคนชอบสะสมแต้ม/ยึดติดแบรนด์เดิม · โปรแกรมสะสมแต้มทำให้คนใช้จ่ายเกินความจำเป็นไหม · ธุรกิจควรทุ่มงบดึงลูกค้าใหม่หรือรักษาลูกค้าเก่ามากกว่า (ฝึก P3 ต่อเนื่อง 4–5 นาที) |
+| ศุกร์ (Writing T2) | **Discussion (รอบหมุนที่ 3 · จบไม่เกิน 90 นาทีก่อนวันสอบ Mock #4):** *Some people believe that customer loyalty programmes and reward points genuinely benefit ordinary consumers, while others argue that they mainly encourage unnecessary spending. Discuss both these views and give your own opinion.* |
+
+**Vocab เป้าหมายของสัปดาห์:** frequent-flyer programme · loyalty points · co-branded card · operating margin · redeem · brand loyalty · customer retention · incentive
+
+**ข้อมูลตั้งต้น:** ยังไม่ได้ตรวจตัวเลขรายได้/มูลค่า loyalty programme ของสายการบินล่าสุด — morning brief ต้องหาจากแหล่งจริงเอง ห้ามแต่งตัวเลข · ถ้าใช้ตัวเลขสมมติใน T1 ต้องบอกตรงๆ
+
+**Listening warm-up ของสัปดาห์นี้:** *(morning brief วันจันทร์ 28 ธ.ค. เลือกคลิปสำเนียง British หรือ Australian 3–4 นาทีที่มี transcript เปิดได้ฟรี)*
+
+**Backlog:** งานค้างตรวจ **67 การ์ด** ในแท็บ 🎯 IELTS (รวม 5 การ์ดของสัปดาห์ 21–25 ธ.ค. และ Writing Mock 20 ธ.ค. 2 การ์ด · ไม่ได้เพิ่มการ์ด Shared Mock #4 ลง repo สาธารณะ) · Shared Mock #3 ยังไม่ยืนยันว่าทำแล้ว
+
+---
+
+## สัปดาห์ก่อนหน้า: 21 – 25 ธ.ค. 2026 (เก็บไว้อ้างอิง — ออกโจทย์ครบ 5/5 · ส่งตรวจ 0/5)
 
 ✅ **เลือกโดย `sunday-english-lesson` อาทิตย์ 20 ธ.ค.** — ใช้ธีมนี้จันทร์ 21 ธ.ค. – ศุกร์ 25 ธ.ค.
 ℹ️ เสาร์-อาทิตย์ 26–27 ธ.ค. ไม่ใช่รอบ Shared Mock · **🚨 อาทิตย์หน้า 27 ธ.ค. = รอบสร้างชุด Shared Mock #4 (สอบจริง 2–3 ม.ค. 2027 — รอบตัดสินใจจองสอบของ Ness)** ต้องบันทึกชุดใน `SHARED\mock-staging\brief-2027-01-02-ielts-mock-04.md` เท่านั้น!
@@ -22,17 +52,26 @@
 |---|---|
 | จันทร์ (Reading) | บทความเรื่องโมเดลรายได้ของบริษัท BNPL (merchant discount rate 3–6% vs late fees vs interest) และทำไมร้านค้ายอมจ่ายค่าธรรมเนียมแพงกว่าค่ารูดบัตร — morning brief ต้องหาบทความจริงที่เข้าถึงฟรีเอง ห้ามแต่ง URL |
 | อังคาร (Listening) | Listening **S2** ตามรอบ (เพิ่งทำ S1 วันที่ 15 ธ.ค. · รอบที่ 3) + warm-up คลิปใหม่เรื่อง BNPL / หนี้ผู้บริโภค / การซื้อผ่อน — **หมุนสำเนียงไป American หรือ Australian** (สัปดาห์ก่อนใช้ British) |
-| พุธ (Writing T1) | **Pie chart** (รอบหมุนถัดจาก bar chart 16 ธ.ค.): เปรียบเทียบโครงสร้างรายได้ของบริษัท BNPL vs ธนาคารบัตรเครดิต หรือสัดส่วนหมวดสินค้าที่ใช้ BNPL — ตัวเลขสมมติ ต้องบอกในโจทย์ · เน้น overview + ≥150 คำ + ตรวจสะกด/ตัวพิมพ์ใหญ่ 4 นาทีท้าย |
-| พฤหัส (Speaking) | Cue card (ชีวิตประจำวัน): Describe an expensive item you saved up to buy (or bought in instalments) + P3: ทำไมคนรุ่นใหม่ชอบผ่อน 0% / การผ่อนง่ายเกินไปทำให้เกิดหนี้เสียไหม / รัฐควรจำกัดโฆษณาบริการผ่อนจ่ายหรือเปล่า (ฝึก P3 ต่อเนื่อง 4–5 นาที ตาม milestone ธ.ค.) |
-| ศุกร์ (Writing T2) | **Opinion (เริ่มรอบหมุนที่ 3):** "Buy now, pay later" services make it too easy for young people to fall into debt and should be regulated as strictly as credit cards. To what extent do you agree or disagree? |
+| พุธ (Writing T1) | **Pie chart** (รอบหมุนถัดจาก bar chart 16 ธ.ค.): เปรียบเทียบโครงสร้างรายได้ของบริษัท BNPL vs ธนาคารบัตรเครดิต หรือสัดส่วนหมวดสินค้าที่ใช้ BNPL — ตัวเลขสมมติ ต้องบอกในโจทย์ · เน้น overview + ≥150 คำ + ตรวจสะกด/ตัวพิมพ์ใหญ่ 4 นาทีท้าย (ออกโจทย์แล้ว 23 ธ.ค. — การ์ด `i1223` · BNPL Provider vs Traditional Credit Card Issuer × 5 แหล่งรายได้) |
+| พฤหัส (Speaking) | Cue card (ชีวิตประจำวัน): Describe an expensive item you saved up to buy (or bought in instalments) + P3: ทำไมคนรุ่นใหม่ชอบผ่อน 0% / การผ่อนง่ายเกินไปทำให้เกิดหนี้เสียไหม / รัฐควรจำกัดโฆษณาบริการผ่อนจ่ายหรือเปล่า (ฝึก P3 ต่อเนื่อง 4–5 นาที ตาม milestone ธ.ค.) (ออกโจทย์แล้ว 24 ธ.ค. — การ์ด `i1224`) |
+| ศุกร์ (Writing T2) | **Opinion (เริ่มรอบหมุนที่ 3):** "Buy now, pay later" services make it too easy for young people to fall into debt and should be regulated as strictly as credit cards. To what extent do you agree or disagree? (ออกโจทย์แล้ว 25 ธ.ค. — การ์ด `i1225`) |
 
 **Vocab เป้าหมายของสัปดาห์:** instalment · merchant fee · impulse buying · consumer debt · default rate · interest-free · credit check · regulation
 
 **ข้อมูลตั้งต้น:** ยังไม่ได้ตรวจตัวเลขอัตรา merchant fee หรือ default rate ล่าสุดของบริษัท BNPL — morning brief ต้องหาจากแหล่งจริงเอง ห้ามแต่งตัวเลข · ถ้าใช้ตัวเลขสมมติใน T1 ต้องบอกตรงๆ
 
-**Listening warm-up ของสัปดาห์นี้:** ยังไม่ได้เลือก — `morning-study-brief` จันทร์ 21 ธ.ค. ต้องเลือกคลิป 3–4 นาที ที่มี transcript จริง (**สำเนียง American หรือ Australian**) แล้วบันทึกลงตรงนี้
+**Listening warm-up ของสัปดาห์นี้:**
+- ✅ **เลือกแล้ว (21 ธ.ค.):** "How we got hooked on credit cards" — Nidhi Upadhyaya, *TED-Ed* (4:34 นาที · สำเนียง **American** ✅ หมุนกลับจาก British สัปดาห์ก่อน)
+  วิดีโอ/เสียง: https://www.ted.com/talks/nidhi_upadhyaya_how_we_got_hooked_on_credit_cards
+  Transcript: https://www.ted.com/talks/nidhi_upadhyaya_how_we_got_hooked_on_credit_cards?view=transcript
+- หาคลิป BNPL ล้วน 3–4 นาทีสำเนียง American/Australian ที่มีหน้า transcript เปิดได้ฟรีตรงๆ ไม่เจอ (หน้า NPR/Marketplace บล็อกการเข้าถึงอัตโนมัติ) → ใช้ TED-Ed เรื่องระบบซื้อเชื่อ/บัตรเครดิตและหนี้ผู้บริโภคแทน (เชื่อมตรงจากธีมบัตรเครดิตสัปดาห์ก่อนสู่ BNPL สัปดาห์นี้)
+- โหมด: จ. ฟังดิบ · อ. ฟังซ้ำ+จด · พ. พร้อม transcript · พฤ. shadowing · ศ. ถอดเทป 1 นาทีแรก
 
-**Backlog:** งานค้างตรวจ 62 การ์ด (20 ธ.ค.: รวม `i1220mockT1` + `i1220mockT2` · สัปดาห์ 14–18 ธ.ค. ออกโจทย์ครบ 5/5 วัน · ส่งตรวจ 1 ชิ้น `i1113` Band 4.0 ย้ายเข้า archive แล้ว) · Shared Mock #3 ยังไม่ยืนยันว่าทำแล้ว
+**Reading จันทร์ 21 ธ.ค. (ใช้แล้ว):** Federal Reserve Bank of Richmond (*Economic Brief*, Jan 2025, No. 25-03) — "Buy Now, Pay Later: Market Impact and Policy Considerations" (Zhu Wang) · ครึ่งแรก (Intro + Merchant Adoption + Consumer Financing, ~1,097 คำ, Section A–D)
+  https://www.richmondfed.org/publications/research/economic_brief/2025/eb_25-03
+  ข้อมูลจริงที่ตรวจแล้วในบทความ: US top 5 BNPL lenders โตจาก 16.8M loans ($2B) ปี 2019 → 180M loans ($24.2B) ปี 2021 (CFPB Sep 2022) · NY Fed Oct 2023: 20% เคยใช้ · NY Fed Jun 2023: 64% เคยถูกเสนอ, 19% ใช้ในปีล่าสุด (คนรายได้น้อยถูกเสนอน้อยกว่าแต่ใช้บ่อยกว่า) · CFPB May 2024 จัด BNPL ใต้ Regulation Z (disputes, refunds, billing statements) · ครึ่งหลัง (Financial Stability): charge-off rate 1.83% (2020) → 2.39% (2021), FTA delinquency <2% vs หนี้ครัวเรือนรวม 3.5% / บัตรเครดิต 8.8% (Q3 2024), แนวคิด "phantom debt" & spillover risk · **ไม่ได้ระบุตัวเลข % merchant fee** (ถ้าวันพุธ T1 ใช้ตัวเลขสมมติ ต้องบอกตรงๆ)
+
+**Backlog:** งานค้างตรวจ 67 การ์ด (25 ธ.ค.: รวม `i1225` Writing T2 — ออกโจทย์ครบ **5/5 วัน** · 24 ธ.ค.: `i1224` Speaking · 23 ธ.ค.: `i1223` Writing T1 Pie charts · 22 ธ.ค.: `i1222` Listening S2 · 21 ธ.ค.: `i1221` Reading · ก่อนหน้า 62 การ์ด รวม `i1220mockT1` + `i1220mockT2`) · Shared Mock #3 ยังไม่ยืนยันว่าทำแล้ว
 
 ---
 
@@ -312,7 +351,6 @@
 - Sovereign wealth fund — กองทุนความมั่งคั่งแห่งชาติลงทุนอะไร
 - ทำไมหุ้น dividend กับหุ้น growth ถึงเหมาะกับนักลงทุนคนละแบบ
 - ผู้ออก stablecoin หาเงินจากดอกเบี้ยพันธบัตรที่ค้ำเหรียญ
-- โปรแกรมสะสมไมล์ของสายการบิน — ขายไมล์ทำเงินมากกว่าขายตั๋ว?
 - Take rate ของแพลตฟอร์ม ride-hailing / food delivery (เช่น Grab)
 
 ---
@@ -332,4 +370,5 @@
 - Credit rating agency (S&P, Moody's, Fitch) หากินยังไงและมีอำนาจแค่ไหน (30 พ.ย.–4 ธ.ค. 2026 — ออกโจทย์ครบ 5/5)
 - ทำไม insurance ถึงเป็นธุรกิจ "เงินลอยตัว" (float) (7–11 ธ.ค. 2026 — ออกโจทย์ 4/5 ขาด อ. Listening S1)
 - ค่าธรรมเนียม interchange ของบัตรเครดิต 1–3% ใครได้เงินบ้าง (14–18 ธ.ค. 2026 — ออกโจทย์ครบ 5/5)
-- Buy now, pay later (BNPL) หาเงินจากใคร — ร้านค้าหรือผู้ซื้อ (21–25 ธ.ค. 2026 — สัปดาห์ปัจจุบัน)
+- Buy now, pay later (BNPL) หาเงินจากใคร — ร้านค้าหรือผู้ซื้อ (21–25 ธ.ค. 2026 — ออกโจทย์ครบ 5/5)
+- โปรแกรมสะสมไมล์ของสายการบิน — ขายไมล์ทำเงินมากกว่าขายตั๋ว? (28 ธ.ค. 2026 – 1 ม.ค. 2027 — สัปดาห์ปัจจุบัน)
