@@ -224,13 +224,13 @@
     {
       "batch_id": "round-2",
       "label": "🎥 รอบที่ 2 — คิดเรื่องชีวิต: วันที่ทำเป้าได้แล้ว... ทำไมไม่ฟิน? (raw-storytelling)",
-      "shoot_date": "2026-12-26",
+      "shoot_date": "2026-12-28",
       "est_minutes": 40,
       "status": "scheduled",
       "reminded_eve_at": "2026-12-25 21:05",
       "reminded_day_at": "2026-12-26 08:13",
       "broll_checklist": [
-        "นั่งมุมโต๊ะ/ในรถ/ร้านกาแฟ พูดสดตามจังหวะหายใจ + B-roll กิจกรรมวันเสาร์ (LifeDesign-EP02-Storyboard-v6.md)"
+        "นั่งมุมโต๊ะ/ในรถ/ร้านกาแฟ พูดสดตามจังหวะหายใจ + B-roll กิจกรรม (LifeDesign-EP02-Storyboard-v6.md) + ถ่ายรูปนิ่งจริง 3–4 ช็อตเข้า ness-portraits"
       ],
       "episodes": [
         {
@@ -238,75 +238,128 @@
           "title": "วันที่ทำเป้าได้แล้ว ทำไมมันเงียบกว่าที่คิด? (คำถามที่คนวัย 30 มักเจอ)",
           "cover_text": "ทำได้แล้ว... แต่ไม่ฟิน",
           "duration": "~7-9 นาที",
-          "target_release": "2027-01-12 19:00",
+          "target_release": "2026-12-30 19:00",
           "script_path": "THE-MONEY-NESS/series-life-design/LifeDesign-EP02-RawStorytelling-v6.md"
-        },
-        {
-          "code": "2A-PDF",
-          "title": "โพยอัดมือถือ 4 หมุด (PDF โหมดมืด เปิดข้างกล้อง)",
-          "duration": "โพย 4 ช่วง",
-          "target_release": "ใช้ตอนถ่าย",
-          "script_path": "THE-MONEY-NESS/series-life-design/LifeDesign-EP02-โพยอัดมือถือ-คลีนปลอดภัย.pdf"
         }
       ]
     },
     {
-      "batch_id": "round-3",
-      "label": "🎥 รอบที่ 3 — AI × งานประจำ & Ikigai (ไร้ EP · ปกคุมโทน CI)",
+      "batch_id": "inv-w1",
+      "label": "📈 แกะธุรกิจ & เทรนด์ลงทุน สัปดาห์ที่ 1 (อัด 2 คลิปให้จบก่อน Mock IELTS #4)",
+      "shoot_date": "2026-12-29",
+      "est_minutes": 55,
+      "status": "scheduled",
+      "reminded_eve_at": "",
+      "reminded_day_at": "",
+      "broll_checklist": [
+        "ถ่ายรวดเดียว 2 คลิปที่โต๊ะทำงานด้วยโพย 4 หมุด (ไม่ท่องบท) — เปลี่ยนเสื้อ 2 ชุด + ถ่ายภาพนิ่งหน้าจริง 2 ชุดหลังอัดเสร็จ"
+      ],
+      "episodes": [
+        {
+          "code": "INV-01",
+          "title": "เทรนด์ AI ชัดขนาดนี้... ทำไมผมยังไม่รีบซื้อ? (คอขวด HBM → Risk/Reward → ค่าเสียโอกาส)",
+          "cover_text": "เห็นเทรนด์ชัด แต่ยังไม่ซื้อ",
+          "duration": "~8-9 นาที",
+          "target_release": "2027-01-01 19:00",
+          "script_path": "THE-MONEY-NESS/raw-storytelling-examples/01b-AI-Bottleneck-Thesis-RawScript.md"
+        },
+        {
+          "code": "INV-02",
+          "title": "ทำไมบริษัทที่ขายของแทบไม่เอากำไร... กลับรวยกว่าคนบวกกำไรโหดๆ? (โตจนเจ๊ง vs Float & ดาบสองคม)",
+          "cover_text": "แทบไม่เอากำไร แต่รวยกว่า",
+          "duration": "~6 นาที",
+          "target_release": "2027-01-03 19:00",
+          "script_path": "THE-MONEY-NESS/raw-storytelling-examples/02b-CashFlow-Game-RawScript.md"
+        }
+      ]
+    },
+    {
+      "batch_id": "inv-w2",
+      "label": "📈 แกะธุรกิจ & เทรนด์ลงทุน สัปดาห์ที่ 2 — Visa & BNPL Affirm (หลัง Mock #4)",
       "shoot_date": "2027-01-09",
-      "est_minutes": 50,
+      "est_minutes": 55,
       "status": "planned",
       "reminded_eve_at": "",
       "reminded_day_at": "",
       "broll_checklist": [
-        "นั่งคุยหน้ากล้องสไตล์ raw-storytelling (5–8 นาที พูดสดตามโพย 4 ช่วง)"
+        "เตรียมโพย 4 หมุด + กราฟไวท์บอร์ดล่วงหน้า 1 วัน · อัดรวดเดียว 2 คลิปสลับเสื้อ 2 ชุด"
       ],
       "episodes": [
         {
-          "code": "3A",
-          "title": "ความกลัวเงียบๆ ของคนทำงานประจำยุค AI — เตรียมตัวยังไงให้ยังยืนอยู่ได้",
-          "cover_text": "งานจะหาย หรือใจเราแพนิก?",
-          "duration": "~6-7 นาที",
+          "code": "INV-03",
+          "title": "ไม่ให้กู้สักบาท แต่ทำไมกำไรเกิน 50%? (เบื้องหลังโมเดล Visa & 4-Party Network)",
+          "cover_text": "ไม่ให้กู้ แต่กำไร 50%+",
+          "duration": "~7-8 นาที",
           "target_release": "2027-01-12 19:00",
-          "script_path": "THE-MONEY-NESS/series-life-design/00-series-plan.md"
+          "script_path": "Projects/Content-Pipeline/weekly/W8-2026-12-14/02-แกะ-Visa.md"
         },
         {
-          "code": "3B",
-          "title": "ไม่ต้องลาออก ก็มีเหตุผลให้อยากตื่นเช้า (มุมมองใหม่จาก Ken Mogi)",
-          "cover_text": "Ikigai ที่เข้าใจผิด",
-          "duration": "~5-6 นาที",
-          "target_release": "2027-01-16 19:00",
-          "script_path": "THE-MONEY-NESS/series-life-design/00-series-plan.md"
+          "code": "INV-04",
+          "title": "ผ่อน 0% ไม่มีอยู่จริง: BNPL หาเงินจากร้านค้าหรือผู้ซื้อ? (Affirm & PayLater)",
+          "cover_text": "ผ่อน 0% ใครจ่ายแทน?",
+          "duration": "~7-8 นาที",
+          "target_release": "2027-01-15 19:00",
+          "script_path": "Projects/Content-Pipeline/weekly/W9-2026-12-21/02-แกะ-Affirm-BNPL.md"
         }
       ]
     },
     {
-      "batch_id": "round-4",
-      "label": "🎥 รอบที่ 4 — AI Agent × ลงทุน & แยก Signal vs Noise (ไร้ EP · ปกคุมโทน CI)",
-      "shoot_date": "2027-01-23",
-      "est_minutes": 50,
+      "batch_id": "inv-w3",
+      "label": "📈 แกะธุรกิจ & เทรนด์ลงทุน สัปดาห์ที่ 3 — คอขวดพลังงาน AI & Costco Membership",
+      "shoot_date": "2027-01-16",
+      "est_minutes": 55,
       "status": "planned",
       "reminded_eve_at": "",
       "reminded_day_at": "",
       "broll_checklist": [
-        "นั่งคุยหน้ากล้องสไตล์ raw-storytelling (5–8 นาที พูดสดตามโพย 4 ช่วง)"
+        "เตรียมโพย 4 หมุด + สลิป clean-board ล่วงหน้า · อัดรวดเดียว 2 คลิปสลับเสื้อ 2 ชุด"
       ],
       "episodes": [
         {
-          "code": "4A",
-          "title": "เมื่อ AI Agent เริ่มทำงานแทนคนได้... พอร์ตการลงทุนควรอยู่ฝั่งไหน?",
-          "cover_text": "AI ทำงานแทนทั้งระบบ",
-          "duration": "~6-7 นาที",
-          "target_release": "2027-01-26 19:00",
-          "script_path": "THE-MONEY-NESS/series-life-design/00-series-plan.md"
+          "code": "INV-05",
+          "title": "คอขวดถัดไปของ AI ไม่ใช่ชิป... แต่คือ \"ปลั๊กไฟ & พลังงาน Data Center\"",
+          "cover_text": "คอขวดใหม่ไม่ใช่ชิป",
+          "duration": "~7-8 นาที",
+          "target_release": "2027-01-19 19:00",
+          "script_path": "THE-MONEY-NESS/raw-storytelling-examples/01b-AI-Bottleneck-Thesis-RawScript.md"
         },
         {
-          "code": "4B",
-          "title": "แยก \"สัญญาณจริง\" ออกจาก \"เสียงรบกวน\" ยังไงในวันที่ข่าววิ่งไวกว่าคน",
-          "cover_text": "ข่าวเร็ว จนคิดไม่ทัน",
+          "code": "INV-06",
+          "title": "ทำไม Costco ขายของแทบเท่าทุน แต่กำไร 64% มาจากบัตรสมาชิก",
+          "cover_text": "ขายเท่าทุน แต่กำไร 64%",
           "duration": "~6-7 นาที",
-          "target_release": "2027-01-30 19:00",
-          "script_path": "THE-MONEY-NESS/series-life-design/00-series-plan.md"
+          "target_release": "2027-01-22 19:00",
+          "script_path": "Projects/Content-Pipeline/weekly/W6-2026-11-30/02-แกะ-Costco.md"
+        }
+      ]
+    },
+    {
+      "batch_id": "inv-w4",
+      "label": "📈 แกะธุรกิจ & เทรนด์ลงทุน สัปดาห์ที่ 4 — CPALL เงินสด & กับดัก P/E หุ้นวัฏจักร",
+      "shoot_date": "2027-01-23",
+      "est_minutes": 55,
+      "status": "planned",
+      "reminded_eve_at": "",
+      "reminded_day_at": "",
+      "broll_checklist": [
+        "เช็กงบ CPALL ล่าสุดก่อนอัด + เตรียมโพย 4 หมุด · อัดรวดเดียว 2 คลิปสลับเสื้อ 2 ชุด"
+      ],
+      "episodes": [
+        {
+          "code": "INV-07",
+          "title": "เครื่องจักรเงินสดหน้าปากซอย: เบื้องหลังโมเดล CPALL / 7-Eleven",
+          "cover_text": "เงินสดหน้าปากซอย",
+          "duration": "~7-8 นาที",
+          "target_release": "2027-01-26 19:00",
+          "script_path": "Projects/Content-Pipeline/weekly/W2-cpall-cards/02-แกะ-CPALL.md"
+        },
+        {
+          "code": "INV-08",
+          "title": "P/E ต่ำไม่ได้แปลว่าถูก: กับดักหุ้นวัฏจักร & กรอบ Risk/Reward ที่ผมใช้จริง",
+          "cover_text": "P/E ต่ำ แต่ติดดอย?",
+          "duration": "~7-8 นาที",
+          "target_release": "2027-01-29 19:00",
+          "script_path": "Projects/Content-Pipeline/weekly/W3-2026-11-09/_thai-drafts/02-แกะ.md"
         }
       ]
     }
