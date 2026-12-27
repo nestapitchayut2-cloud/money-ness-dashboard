@@ -42,7 +42,8 @@
           "slot": "2026-12-23 19:00",
           "stream": "🔍 แกะธุรกิจ (Flagship)",
           "format": "คลิป 9:16 2D สมจริง + โลโก้ VISA จริง + ปก 9:16 Eng-First",
-          "title": "EP.03 Visa — Zero Loans, 50%+ Profit Margin on Every Swipe",
+          "title": "Zero Loans, 50%+ Margin: How Visa Makes Money on Every Swipe",
+          "cover_text": "No Loans. 50%+ Profit.",
           "source": "Projects/Content-Pipeline/weekly/W8-2026-12-14/02-แกะ-Visa-4นาที.md"
         },
         {
@@ -50,15 +51,16 @@
           "slot": "2026-12-24 19:00",
           "stream": "📝 โพสต์เดี่ยว / มูซาชิ",
           "format": "Single Image + Long-form Caption (FB/IG)",
-          "title": "ทำไมต้องอ่าน 'มูซาชิ' ให้เร็วที่สุดในชีวิต (4 กฎจาก D:Code EP.71)",
+          "title": "ทำไมต้องอ่าน 'มูซาชิ' ให้เร็วที่สุดในชีวิต (4 กฎจาก D:Code)",
           "source": "THE-MONEY-NESS/content-briefs/dcode-ep71/02b-post-and-script-musashi-basics.md"
         },
         {
           "day": "ศุกร์ 25 ธ.ค.",
           "slot": "2026-12-25 19:00",
-          "stream": "❓ คำถาม (Life Design)",
+          "stream": "❓ คำถาม (คิดเรื่องชีวิต)",
           "format": "คลิป 9:16 2D Storytelling Editorial + ปก 9:16 Eng-First",
-          "title": "EP.04 FIRE — Freedom, or Just Running Away from a Job You Hate?",
+          "title": "FIRE: Real Freedom, or Just Running Away from a Job You Hate?",
+          "cover_text": "Freedom or Escaping?",
           "source": "Projects/Content-Pipeline/weekly/W8-2026-12-14/03-คำถาม-4นาที.md"
         },
         {
@@ -105,17 +107,19 @@
         {
           "day": "พุธ 30 ธ.ค.",
           "slot": "2026-12-30 19:00",
-          "stream": "🔍 หุ้นโลก (Flagship)",
-          "format": "คลิป 9:16 2D สมจริง + โลโก้ SVG จริง 11 แบรนด์ + ปก 9:16 Eng-First",
-          "title": "EP.05 AI Memory Chips (HBM) — Everyone Watches the Chef (NVIDIA), Nobody Checks the Ingredients",
-          "source": "THE-MONEY-NESS/series-global-stocks/EP00-pilot-ai-memory-chips.md"
+          "stream": "🔍 แกะธุรกิจ & เทรนด์ลงทุน",
+          "format": "คลิป 9:16 Vox/Clean-Board + โลโก้ SVG จริง + ปกคุมโทน CI",
+          "title": "เทรนด์ AI ชัดขนาดนี้... ทำไมผมยังไม่รีบซื้อ? (เบื้องหลังคอขวด HBM)",
+          "cover_text": "ทุกคนดูเชฟ แต่ลืมดูโต๊ะ",
+          "source": "THE-MONEY-NESS/raw-storytelling-examples/01b-AI-Bottleneck-Thesis-RawScript.md"
         },
         {
           "day": "ศุกร์ 1 ม.ค.",
           "slot": "2027-01-01 19:00",
-          "stream": "📚 หนังสือ (New Year Special)",
-          "format": "คลิป 9:16 2D Storytelling Editorial + ปก 9:16 Eng-First",
-          "title": "EP.06 Die With Zero — Why Memories Pay Compound Interest",
+          "stream": "📚 คิดเรื่องชีวิต & ความพอดี",
+          "format": "คลิป Storytelling Editorial + ปกคุมโทน CI",
+          "title": "ทำไมความทรงจำถึงจ่ายดอกเบี้ยทบต้นให้ชีวิต (บทเรียน Die With Zero)",
+          "cover_text": "เงินเหลือ แต่เวลาหมด",
           "source": "Projects/Content-Pipeline/weekly/W6-2026-11-30/04-บทเรียน-DieWithZero-4นาที.md"
         },
         {
@@ -160,17 +164,19 @@
         {
           "day": "พุธ 6 ม.ค.",
           "slot": "2027-01-06 19:00",
-          "stream": "🔍 แกะธุรกิจ (Flagship)",
-          "format": "คลิป 9:16 2D สมจริง + โลโก้ 7-Eleven/CPALL + ปก 9:16 Eng-First",
-          "title": "EP.07 CPALL (7-Eleven) — Inside the Cash Machine on Every Corner",
+          "stream": "🔍 แกะธุรกิจ & เทรนด์ลงทุน",
+          "format": "คลิป 9:16 2D สมจริง + โลโก้ 7-Eleven/CPALL + ปกคุมโทน CI",
+          "title": "เบื้องหลังโมเดล 7-Eleven ที่ทำให้ลูกค้าจ่ายเงินสดทุกวัน (CPALL)",
+          "cover_text": "เครื่องจักรเงินสดหน้าปากซอย",
           "source": "Projects/Content-Pipeline/weekly/W2-cpall-cards/02-แกะ-CPALL.md"
         },
         {
           "day": "ศุกร์ 8 ม.ค.",
           "slot": "2027-01-08 19:00",
-          "stream": "❓ คำถาม (Life Design)",
-          "format": "คลิป 9:16 2D Storytelling Editorial + ปก 9:16 Eng-First",
-          "title": "EP.08 Working Hard Because You Want To — or Because You're Scared?",
+          "stream": "❓ คิดเรื่องชีวิต & ความพอดี",
+          "format": "คลิป Storytelling Editorial + ปกคุมโทน CI",
+          "title": "เราทำงานหนักเพราะอยากไปต่อ หรือเพราะกลัวหยุดไม่ได้กันแน่",
+          "cover_text": "ขยัน... หรือแค่กลัว?",
           "source": "Projects/Content-Pipeline/weekly/W6-2026-11-30/03-คำถาม-4นาที.md"
         },
         {
@@ -217,54 +223,57 @@
     },
     {
       "batch_id": "round-2",
-      "label": "🎥 รอบที่ 2 — Life Design EP.02 (v5 คลีน & ปลอดภัย · พูดสดตามโพย)",
+      "label": "🎥 รอบที่ 2 — คิดเรื่องชีวิต: วันที่ทำเป้าได้แล้ว... ทำไมไม่ฟิน? (raw-storytelling)",
       "shoot_date": "2026-12-26",
       "est_minutes": 40,
       "status": "scheduled",
       "reminded_eve_at": "2026-12-25 21:05",
       "reminded_day_at": "2026-12-26 08:13",
       "broll_checklist": [
-        "นั่งมุมโต๊ะ/เก้าอี้ถือไมค์เหมือน EP.01 พูดสดตามจังหวะหายใจ (ไม่ต้องถ่าย B-roll แยก)"
+        "นั่งมุมโต๊ะ/ในรถ/ร้านกาแฟ พูดสดตามจังหวะหายใจ + B-roll กิจกรรมวันเสาร์ (LifeDesign-EP02-Storyboard-v6.md)"
       ],
       "episodes": [
         {
           "code": "2A",
-          "title": "Life Design EP.02 — วันที่ทำเป้าได้แล้ว... ทำไมมันไม่ฟินเหมือนที่คิด? (v5 คลีนปลอดภัย)",
-          "duration": "~5-6 นาที",
+          "title": "วันที่ทำเป้าได้แล้ว ทำไมมันเงียบกว่าที่คิด? (คำถามที่คนวัย 30 มักเจอ)",
+          "cover_text": "ทำได้แล้ว... แต่ไม่ฟิน",
+          "duration": "~7-9 นาที",
           "target_release": "2027-01-12 19:00",
-          "script_path": "THE-MONEY-NESS/series-life-design/LifeDesign-EP02-โพยพูดสด-v5-คลีนปลอดภัย.md"
+          "script_path": "THE-MONEY-NESS/series-life-design/LifeDesign-EP02-RawStorytelling-v6.md"
         },
         {
           "code": "2A-PDF",
-          "title": "โพยอัดมือถือ EP.02 (PDF โหมดมืด เปิดข้างกล้อง)",
+          "title": "โพยอัดมือถือ 4 หมุด (PDF โหมดมืด เปิดข้างกล้อง)",
           "duration": "โพย 4 ช่วง",
-          "target_release": "ใช้ตอนถ่าย EP.02",
+          "target_release": "ใช้ตอนถ่าย",
           "script_path": "THE-MONEY-NESS/series-life-design/LifeDesign-EP02-โพยอัดมือถือ-คลีนปลอดภัย.pdf"
         }
       ]
     },
     {
       "batch_id": "round-3",
-      "label": "🎥 รอบที่ 3 — EP.03 (AI × เกราะการลงทุน) & EP.04 (Ikigai) สไตล์ v5 พูดสดคลีนปลอดภัย",
+      "label": "🎥 รอบที่ 3 — AI × งานประจำ & Ikigai (ไร้ EP · ปกคุมโทน CI)",
       "shoot_date": "2027-01-09",
       "est_minutes": 50,
       "status": "planned",
       "reminded_eve_at": "",
       "reminded_day_at": "",
       "broll_checklist": [
-        "นั่งคุยหน้ากล้องสไตล์ EP.01–02 (5–8 นาที พูดสดตามโพย 4 ช่วง)"
+        "นั่งคุยหน้ากล้องสไตล์ raw-storytelling (5–8 นาที พูดสดตามโพย 4 ช่วง)"
       ],
       "episodes": [
         {
           "code": "3A",
-          "title": "EP.03 — ความกลัวเงียบๆ ของคนทำงานประจำยุค AI: เตรียมตัวยังไงไม่ให้แพนิก? (AI × เกราะการลงทุน)",
+          "title": "ความกลัวเงียบๆ ของคนทำงานประจำยุค AI — เตรียมตัวยังไงให้ยังยืนอยู่ได้",
+          "cover_text": "งานจะหาย หรือใจเราแพนิก?",
           "duration": "~6-7 นาที",
           "target_release": "2027-01-12 19:00",
           "script_path": "THE-MONEY-NESS/series-life-design/00-series-plan.md"
         },
         {
           "code": "3B",
-          "title": "EP.04 — Ikigai ที่คนเข้าใจผิดมาตลอด (ไม่ต้องลาออกก็มีเหตุผลให้อยากตื่นเช้า)",
+          "title": "ไม่ต้องลาออก ก็มีเหตุผลให้อยากตื่นเช้า (มุมมองใหม่จาก Ken Mogi)",
+          "cover_text": "Ikigai ที่เข้าใจผิด",
           "duration": "~5-6 นาที",
           "target_release": "2027-01-16 19:00",
           "script_path": "THE-MONEY-NESS/series-life-design/00-series-plan.md"
@@ -273,26 +282,28 @@
     },
     {
       "batch_id": "round-4",
-      "label": "🎥 รอบที่ 4 — EP.05 (ยุค AI Agent × การลงทุน) & EP.06 (แยก Signal vs Noise)",
+      "label": "🎥 รอบที่ 4 — AI Agent × ลงทุน & แยก Signal vs Noise (ไร้ EP · ปกคุมโทน CI)",
       "shoot_date": "2027-01-23",
       "est_minutes": 50,
       "status": "planned",
       "reminded_eve_at": "",
       "reminded_day_at": "",
       "broll_checklist": [
-        "นั่งคุยหน้ากล้องสไตล์ EP.01–02 (5–8 นาที พูดสดตามโพย 4 ช่วง)"
+        "นั่งคุยหน้ากล้องสไตล์ raw-storytelling (5–8 นาที พูดสดตามโพย 4 ช่วง)"
       ],
       "episodes": [
         {
           "code": "4A",
-          "title": "EP.05 — ยุค AI Agent: เมื่อ AI เริ่มทำงานแทนได้ทั้งระบบ (ลงทุนให้คลื่น AI ทำงานให้เรา)",
+          "title": "เมื่อ AI Agent เริ่มทำงานแทนคนได้... พอร์ตการลงทุนควรอยู่ฝั่งไหน?",
+          "cover_text": "AI ทำงานแทนทั้งระบบ",
           "duration": "~6-7 นาที",
           "target_release": "2027-01-26 19:00",
           "script_path": "THE-MONEY-NESS/series-life-design/00-series-plan.md"
         },
         {
           "code": "4B",
-          "title": "EP.06 — โลกที่ข่าววิ่งเร็วกว่ามนุษย์รับไหว: แยกสัญญาณจริงออกจากเสียงรบกวนยังไง",
+          "title": "แยก \"สัญญาณจริง\" ออกจาก \"เสียงรบกวน\" ยังไงในวันที่ข่าววิ่งไวกว่าคน",
+          "cover_text": "ข่าวเร็ว จนคิดไม่ทัน",
           "duration": "~6-7 นาที",
           "target_release": "2027-01-30 19:00",
           "script_path": "THE-MONEY-NESS/series-life-design/00-series-plan.md"
