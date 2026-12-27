@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26 22:33",
+  "updated": "2026-12-27 08:36",
   "platforms": {
     "fb": {
       "name": "Facebook Page",
@@ -28,6 +28,30 @@
     }
   },
   "jobs": [
+    {
+      "id": "quote-card_08_biz-1227",
+      "title": "💬 การ์ดคำคม #8 — เริ่มก่อนแล้วค่อยรู้ว่าต้องเตรียมอะไร",
+      "kind": "quote",
+      "media_kind": "image",
+      "platforms": [
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "status": "ready",
+      "approved": false,
+      "scheduled_at": "",
+      "created_at": "2026-12-27 08:36",
+      "updated_at": "2026-12-27 08:36",
+      "published_at": "",
+      "slide_count": 1,
+      "previews": [
+        "media-outbox/quote-card_08_biz-1227/card_08_biz.png"
+      ],
+      "caption_fb": "รอ \"พร้อม 100%\" คือการรอที่ไม่มีวันจบ\nลงมือทำเวอร์ชันเล็กที่สุดก่อน แล้วให้ของจริงบอกคุณเองว่าต้องแก้อะไร\n\n#ธุรกิจ #ลงมือทำ #startup #mindset #คำคม #ข้อคิด #คำคมสอนใจ #พัฒนาตัวเอง #themoneyness",
+      "caption_ig": "รอ \"พร้อม 100%\" คือการรอที่ไม่มีวันจบ\nลงมือทำเวอร์ชันเล็กที่สุดก่อน แล้วให้ของจริงบอกคุณเองว่าต้องแก้อะไร\n\n#ธุรกิจ #ลงมือทำ #startup #mindset #คำคม #ข้อคิด #คำคมสอนใจ #พัฒนาตัวเอง #themoneyness",
+      "results": {}
+    },
     {
       "id": "quote-card_24_letgo-1226",
       "title": "💬 การ์ดคำคม #24 — กำมือแน่น vs แบมือ",
