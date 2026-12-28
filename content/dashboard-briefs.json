@@ -1,6 +1,12 @@
 {
-    "updated":  "2026-12-27",
+    "updated":  "2026-12-28",
     "morningBriefs":  [
+                          {
+                              "label":  "28 ธ.ค.",
+                              "day":  "จันทร์",
+                              "topic":  "🌅 Morning Brief — จันทร์ 28 ธันวาคม 2569",
+                              "path":  "content/morning/morning-brief-28dec2026.md"
+                          },
                           {
                               "label":  "25 ธ.ค.",
                               "day":  "ศุกร์",

@@ -29,9 +29,17 @@
 
 **ข้อมูลตั้งต้น:** ยังไม่ได้ตรวจตัวเลขรายได้/มูลค่า loyalty programme ของสายการบินล่าสุด — morning brief ต้องหาจากแหล่งจริงเอง ห้ามแต่งตัวเลข · ถ้าใช้ตัวเลขสมมติใน T1 ต้องบอกตรงๆ
 
-**Listening warm-up ของสัปดาห์นี้:** *(morning brief วันจันทร์ 28 ธ.ค. เลือกคลิปสำเนียง British หรือ Australian 3–4 นาทีที่มี transcript เปิดได้ฟรี)*
+**Listening warm-up ของสัปดาห์นี้:**
+- ✅ **เลือกแล้ว (28 ธ.ค.) — fallback:** "Is tourism harmful?" — Rob & Sam, BBC Learning English *6 Minute English* (EP 190912 · ~6 นาที · สำเนียง **British** ✅ หมุนกลับจาก American สัปดาห์ก่อน)
+  https://www.bbc.co.uk/learningenglish/english/features/6-minute-english/ep-190912 (มีเสียง + transcript + PDF ในหน้าเดียวกัน)
+- หาคลิป British/Australian 3–4 นาทีที่เจาะเรื่อง frequent-flyer programme โดยตรงและมี transcript ฟรีไม่เจอ → ใช้ BBC 6 Minute English แทนตามกฎ fallback (ตรงธีมท่องเที่ยวปีใหม่ + อ้าง Mastercard Global Destination Cities Index / กรุงเทพฯ + ศัพท์ `to cap`, `clampdown`, `objective`)
+- โหมด: จ. ฟังดิบ · อ. ฟังซ้ำ+จด · พ. พร้อม transcript · พฤ. shadowing · ศ. ถอดเทป 1 นาทีแรก
 
-**Backlog:** งานค้างตรวจ **67 การ์ด** ในแท็บ 🎯 IELTS (รวม 5 การ์ดของสัปดาห์ 21–25 ธ.ค. และ Writing Mock 20 ธ.ค. 2 การ์ด · ไม่ได้เพิ่มการ์ด Shared Mock #4 ลง repo สาธารณะ) · Shared Mock #3 ยังไม่ยืนยันว่าทำแล้ว
+**Reading จันทร์ 28 ธ.ค. (ใช้แล้ว):** *The Wise Marketer* — "How Airlines Turn Miles Into Gold: Inside the Business of Loyalty" (Wise Marketer Staff, 10 ก.ย. 2025) · ~1,017 คำ (Section A–D, หยุดก่อน `Lessons Beyond Aviation`)
+  https://thewisemarketer.com/how-airlines-turn-miles-into-gold-lessons-from-the-business-of-loyalty/
+  ข้อมูลจริงที่ตรวจแล้วในบทความ: มูลค่าโปรแกรม Delta SkyMiles ~$28B (เกิน market cap บางช่วง) · American AAdvantage ~$24B · United MileagePlus $22B · BA Avios >$7B · Loyalty arms ของสายการบินสหรัฐฯ = 7–10% ของรายได้รวม · Delta operating margin พลิกจาก −10% เป็น +9% · ดีล Delta–AmEx = $7.4B ปี 2024 (เป้า $10B/ปี ภายใน 2029) · ค้ำประกันเงินกู้โควิด: United $6.8B / Delta $9B / American $10B / IAG £750M · American AAdvantage ดึง premium cabin bookings สูงสุด 75% · Emirates Skywards >30M members · Gen Z 65% / Millennials 70% vs ~90% รุ่นเก่า · U.S. DOT เปิดสอบสวนปี 2024 (devaluation, hidden pricing, transparency) · **ไม่ได้ระบุราคาขายต่อไมล์ (cents/mile)** (ถ้าวันพุธ T1 ใช้ตัวเลขสมมติ ต้องระบุตรงๆ)
+
+**Backlog:** งานค้างตรวจ **68 การ์ด** ในแท็บ 🎯 IELTS (28 ธ.ค.: รวม `i1228` Reading วันนี้ · ก่อนหน้า 67 การ์ด รวม 5 การ์ดของสัปดาห์ 21–25 ธ.ค. และ Writing Mock 20 ธ.ค. · ไม่ได้เพิ่มการ์ด Shared Mock #4 ลง repo สาธารณะ) · Shared Mock #3 ยังไม่ยืนยันว่าทำแล้ว
 
 ---
 
