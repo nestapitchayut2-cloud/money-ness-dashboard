@@ -1,6 +1,39 @@
 {
-  "updated": "2026-12-28 09:56",
+  "updated": "2026-12-28 19:03",
   "posts": [
+    {
+      "id": "quote-card_08_biz-1228",
+      "title": "💬 การ์ดคำคม #8 — เริ่มก่อนแล้วค่อยรู้ว่าต้องเตรียมอะไร",
+      "kind": "quote",
+      "published_at": "2026-12-28 19:03",
+      "date": "2026-12-28",
+      "platforms": {
+        "fb": {
+          "platform": "fb",
+          "post_id": "100488735895510_1174228015198578",
+          "url": "https://www.facebook.com/100488735895510_1174228015198578"
+        },
+        "ig": {
+          "platform": "ig",
+          "post_id": "18109547930429448",
+          "slides": 1,
+          "thumbnail_set": false,
+          "url": "https://www.instagram.com/p/DhfdQqFmK3o/"
+        },
+        "tt": {
+          "platform": "tt",
+          "post_id": "studio_1798459410",
+          "mode": "studio_public",
+          "privacy": "PUBLIC",
+          "status": "PUBLISHED",
+          "url": "https://www.tiktok.com/@the.money.ness",
+          "studio_url": "https://www.tiktok.com/tiktokstudio/content",
+          "mood_track": "Modern business groove (mixkit-driving-ambition-32.mp3)"
+        }
+      },
+      "stats": {},
+      "notes": ""
+    },
     {
       "id": "quote-card_15_wisdom-1222",
       "title": "💬 การ์ดคำคม #15 — ความเงียบก็เป็นคำตอบ",

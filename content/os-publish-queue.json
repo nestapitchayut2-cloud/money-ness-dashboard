@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28 09:56",
+  "updated": "2026-12-28 19:03",
   "platforms": {
     "fb": {
       "name": "Facebook Page",
@@ -61,19 +61,43 @@
         "ig",
         "tt"
       ],
-      "status": "scheduled",
+      "status": "published",
       "approved": true,
       "scheduled_at": "2026-12-28 19:00",
       "created_at": "2026-12-28 08:36",
-      "updated_at": "2026-12-28 09:56",
-      "published_at": "",
+      "updated_at": "2026-12-28 19:03",
+      "published_at": "2026-12-28 19:03",
       "slide_count": 1,
       "previews": [
+        "media-outbox/quote-card_08_biz-1228/card_08_biz-ig.jpg",
         "media-outbox/quote-card_08_biz-1228/card_08_biz.png"
       ],
       "caption_fb": "รอ \"พร้อม 100%\" คือการรอที่ไม่มีวันจบ\nลงมือทำเวอร์ชันเล็กที่สุดก่อน แล้วให้ของจริงบอกคุณเองว่าต้องแก้อะไร\n\n#ธุรกิจ #ลงมือทำ #startup #mindset #คำคม #ข้อคิด #คำคมสอนใจ #พัฒนาตัวเอง #themoneyness",
       "caption_ig": "รอ \"พร้อม 100%\" คือการรอที่ไม่มีวันจบ\nลงมือทำเวอร์ชันเล็กที่สุดก่อน แล้วให้ของจริงบอกคุณเองว่าต้องแก้อะไร\n\n#ธุรกิจ #ลงมือทำ #startup #mindset #คำคม #ข้อคิด #คำคมสอนใจ #พัฒนาตัวเอง #themoneyness",
-      "results": {}
+      "results": {
+        "fb": {
+          "platform": "fb",
+          "post_id": "100488735895510_1174228015198578",
+          "url": "https://www.facebook.com/100488735895510_1174228015198578"
+        },
+        "ig": {
+          "platform": "ig",
+          "post_id": "18109547930429448",
+          "slides": 1,
+          "thumbnail_set": false,
+          "url": "https://www.instagram.com/p/DhfdQqFmK3o/"
+        },
+        "tt": {
+          "platform": "tt",
+          "post_id": "studio_1798459410",
+          "mode": "studio_public",
+          "privacy": "PUBLIC",
+          "status": "PUBLISHED",
+          "url": "https://www.tiktok.com/@the.money.ness",
+          "studio_url": "https://www.tiktok.com/tiktokstudio/content",
+          "mood_track": "Modern business groove (mixkit-driving-ambition-32.mp3)"
+        }
+      }
     },
     {
       "id": "lifedesign-ep01-reel-1",
