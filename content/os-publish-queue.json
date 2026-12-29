@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29 15:21",
+  "updated": "2026-12-29 19:06",
   "platforms": {
     "fb": {
       "name": "Facebook Page",
@@ -188,19 +188,43 @@
         "ig",
         "tt"
       ],
-      "status": "scheduled",
+      "status": "published",
       "approved": true,
       "scheduled_at": "2026-12-29 19:00",
       "created_at": "2026-12-24 08:43",
-      "updated_at": "2026-12-25 09:01",
-      "published_at": "",
+      "updated_at": "2026-12-29 19:06",
+      "published_at": "2026-12-29 19:06",
       "slide_count": 1,
       "previews": [
+        "media-outbox/quote-card_16_success-1224/card_16_success-ig.jpg",
         "media-outbox/quote-card_16_success-1224/card_16_success.png"
       ],
       "caption_fb": "ประโยคนี้ Buffett ใช้กับหุ้น แต่ใช้กับชีวิตก็ได้\nของถูกที่ไม่ได้ใช้ = แพง / ของแพงที่คุ้มค่า = ถูก\n\n#คนสำเร็จ #WarrenBuffett #ลงทุน #แรงบันดาลใจ #คำคม #ข้อคิด #คำคมสอนใจ #พัฒนาตัวเอง #themoneyness",
       "caption_ig": "ประโยคนี้ Buffett ใช้กับหุ้น แต่ใช้กับชีวิตก็ได้\nของถูกที่ไม่ได้ใช้ = แพง / ของแพงที่คุ้มค่า = ถูก\n\n#คนสำเร็จ #WarrenBuffett #ลงทุน #แรงบันดาลใจ #คำคม #ข้อคิด #คำคมสอนใจ #พัฒนาตัวเอง #themoneyness",
-      "results": {}
+      "results": {
+        "fb": {
+          "platform": "fb",
+          "post_id": "100488735895510_1175246955096684",
+          "url": "https://www.facebook.com/100488735895510_1175246955096684"
+        },
+        "ig": {
+          "platform": "ig",
+          "post_id": "18137992592483333",
+          "slides": 1,
+          "thumbnail_set": false,
+          "url": "https://www.instagram.com/p/DhiCW0vBO56/"
+        },
+        "tt": {
+          "platform": "tt",
+          "post_id": "studio_1798545964",
+          "mode": "studio_public",
+          "privacy": "PUBLIC",
+          "status": "PUBLISHED",
+          "url": "https://www.tiktok.com/@the.money.ness",
+          "studio_url": "https://www.tiktok.com/tiktokstudio/content",
+          "mood_track": "Inspiring story underscore (music-inspiring.mp3)"
+        }
+      }
     },
     {
       "id": "quote-card_15_wisdom-1222",
