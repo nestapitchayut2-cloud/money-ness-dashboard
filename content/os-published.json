@@ -1,6 +1,56 @@
 {
-  "updated": "2026-12-29 19:06",
+  "updated": "2026-12-29 19:48",
   "posts": [
+    {
+      "id": "lifedesign-ep01-reel-2",
+      "title": "ดันตัวเองข้ามลิมิตมาตลอด จนวันนึงถามว่า จุดสิ้นสุดอยู่ตรงไหน? #Shorts",
+      "kind": "video",
+      "published_at": "2026-12-29 19:48",
+      "date": "2026-12-29",
+      "platforms": {
+        "fb": {
+          "platform": "fb",
+          "post_id": "1685092616441065",
+          "thumbnail_set": true,
+          "url": "https://www.facebook.com/100488735895510/videos/1685092616441065",
+          "comments_posted": 1,
+          "comment_ids": [
+            "1685092616441065_3283437321866868"
+          ]
+        },
+        "ig": {
+          "platform": "ig",
+          "post_id": "18086113151727219",
+          "slides": 1,
+          "thumbnail_set": true,
+          "url": "https://www.instagram.com/reel/DhiHDAFBsAE/"
+        },
+        "tt": {
+          "platform": "tt",
+          "post_id": "studio_1798548464",
+          "mode": "studio_public",
+          "privacy": "PUBLIC",
+          "status": "PUBLISHED",
+          "url": "https://www.tiktok.com/@the.money.ness",
+          "studio_url": "https://www.tiktok.com/tiktokstudio/content"
+        },
+        "yt": {
+          "platform": "yt",
+          "post_id": "tKvkbTQIu_4",
+          "privacy": "public",
+          "thumbnail_set": true,
+          "url": "https://youtu.be/tKvkbTQIu_4",
+          "comments": [
+            {
+              "posted": true,
+              "via": "cdp"
+            }
+          ]
+        }
+      },
+      "stats": {},
+      "notes": ""
+    },
     {
       "id": "quote-card_16_success-1224",
       "title": "💬 การ์ดคำคม #16 — ราคา vs คุณค่า (Warren Buffett)",
