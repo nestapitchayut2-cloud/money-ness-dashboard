@@ -223,10 +223,11 @@
     },
     {
       "batch_id": "round-2",
-      "label": "🎥 รอบที่ 2 — คิดเรื่องชีวิต: วันที่ทำเป้าได้แล้ว... ทำไมไม่ฟิน? (raw-storytelling)",
-      "shoot_date": "2026-12-28",
+      "label": "✅ รอบที่ 2 — คิดเรื่องชีวิต: บทเรียนส่งท้ายปี ถึงเป้าแล้วทำไมไม่ฟิน? (Published: https://youtu.be/SWnE4gQsRJo)",
+      "shoot_date": "2026-12-30",
       "est_minutes": 40,
-      "status": "scheduled",
+      "status": "done",
+      "completed_at": "2026-12-30 15:07",
       "reminded_eve_at": "2026-12-25 21:05",
       "reminded_day_at": "2026-12-26 08:13",
       "broll_checklist": [
@@ -235,11 +236,11 @@
       "episodes": [
         {
           "code": "2A",
-          "title": "วันที่ทำเป้าได้แล้ว ทำไมมันเงียบกว่าที่คิด? (คำถามที่คนวัย 30 มักเจอ)",
-          "cover_text": "ทำได้แล้ว... แต่ไม่ฟิน",
-          "duration": "~7-9 นาที",
-          "target_release": "2026-12-30 19:00",
-          "script_path": "THE-MONEY-NESS/series-life-design/LifeDesign-EP02-RawStorytelling-v6.md"
+          "title": "✅ บทเรียนส่งท้ายปี: วันที่ชีวิตได้ตามที่หวัง... ทำไมเรายังหยุดวิ่งไม่เป็น? (https://youtu.be/SWnE4gQsRJo)",
+          "cover_text": "ถึงเป้าแล้ว ...แต่ทำไม ไม่ฟิน?",
+          "duration": "12:12 นาที",
+          "target_release": "2026-12-30 15:07 (Published)",
+          "script_path": "THE-MONEY-NESS/series-life-design/ep02-build/lifedesign-ep02-v2-clean-1080p.mp4"
         }
       ]
     },
