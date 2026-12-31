@@ -1,6 +1,39 @@
 {
-  "updated": "2026-12-31 12:52",
+  "updated": "2026-12-31 19:06",
   "posts": [
+    {
+      "id": "quote-card_24_letgo-1218",
+      "title": "💬 Quote Card #24 — Letting Go Makes Room for What's Next (ปล่อยวาง)",
+      "kind": "quote",
+      "published_at": "2026-12-31 19:06",
+      "date": "2026-12-31",
+      "platforms": {
+        "fb": {
+          "platform": "fb",
+          "post_id": "100488735895510_1177343041553742",
+          "url": "https://www.facebook.com/100488735895510_1177343041553742"
+        },
+        "ig": {
+          "platform": "ig",
+          "post_id": "17963127456297150",
+          "slides": 1,
+          "thumbnail_set": false,
+          "url": "https://www.instagram.com/p/DhnL75MBwWA/"
+        },
+        "tt": {
+          "platform": "tt",
+          "post_id": "studio_1798718764",
+          "mode": "studio_public",
+          "privacy": "PUBLIC",
+          "status": "PUBLISHED",
+          "url": "https://www.tiktok.com/@the.money.ness",
+          "studio_url": "https://www.tiktok.com/tiktokstudio/content",
+          "mood_track": "Calm reflective piano (music-hopeful-piano.mp3)"
+        }
+      },
+      "stats": {},
+      "notes": ""
+    },
     {
       "id": "w9-musashi-post",
       "title": "🇬🇧 Why Read Musashi Early? 4 Samurai Rules (FB Single + Comment Slides · IG/TT 7 Slides · D:Code EP.71)",

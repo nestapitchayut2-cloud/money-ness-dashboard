@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31 12:52",
+  "updated": "2026-12-31 19:06",
   "platforms": {
     "fb": {
       "name": "Facebook Page",
@@ -578,19 +578,43 @@
         "ig",
         "tt"
       ],
-      "status": "scheduled",
+      "status": "published",
       "approved": true,
       "scheduled_at": "2026-12-31 19:00",
       "created_at": "2026-12-18 08:40",
-      "updated_at": "2026-12-28 09:56",
-      "published_at": "",
+      "updated_at": "2026-12-31 19:06",
+      "published_at": "2026-12-31 19:06",
       "slide_count": 1,
       "previews": [
+        "media-outbox/quote-card_24_letgo-1218/card_24_letgo-ig.jpg",
         "media-outbox/quote-card_24_letgo-1218/card_24_letgo.png"
       ],
       "caption_fb": "As long as your hands stay clenched around the old, there is zero room left for the new. 🌿\n\nPause and check today: what habit, worry, or sunk cost have you been holding onto far longer than you should?\n\n🇹🇭 ตราบใดที่มือยังกำของเก่าไว้ ก็ไม่มีที่ว่างให้ของใหม่ ลองเช็กดูครับว่ามีอะไรในชีวิตหรือการเงินที่เราถือไว้นานเกินไป ทั้งที่ควรวางได้แล้ว\n\n📒 IELTS Vocab: clench (กำแน่น) · sunk cost (ต้นทุนจมที่เสียไปแล้ว) · let go (ปล่อยวาง)\n\n#TheMoneyNess #EnglishJournal #Mindfulness #LettingGo #PersonalGrowth",
       "caption_ig": "Hands clenched around the old leave no room for the new. 🌿\n\nLet go of what no longer serves you — so what's next finally has space to arrive.\n\n🇹🇭 ตราบใดที่มือยังกำของเก่าไว้ ก็ไม่มีที่ว่างให้ของใหม่\n\n#TheMoneyNess #EnglishJournal #Mindfulness #LettingGo #PersonalGrowth",
-      "results": {}
+      "results": {
+        "fb": {
+          "platform": "fb",
+          "post_id": "100488735895510_1177343041553742",
+          "url": "https://www.facebook.com/100488735895510_1177343041553742"
+        },
+        "ig": {
+          "platform": "ig",
+          "post_id": "17963127456297150",
+          "slides": 1,
+          "thumbnail_set": false,
+          "url": "https://www.instagram.com/p/DhnL75MBwWA/"
+        },
+        "tt": {
+          "platform": "tt",
+          "post_id": "studio_1798718764",
+          "mode": "studio_public",
+          "privacy": "PUBLIC",
+          "status": "PUBLISHED",
+          "url": "https://www.tiktok.com/@the.money.ness",
+          "studio_url": "https://www.tiktok.com/tiktokstudio/content",
+          "mood_track": "Calm reflective piano (music-hopeful-piano.mp3)"
+        }
+      }
     },
     {
       "id": "market-btc-1216",
