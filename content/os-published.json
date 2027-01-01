@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01 19:08",
+  "updated": "2027-01-01 22:30",
   "posts": [
     {
       "id": "fire-ep04",
@@ -99,11 +99,11 @@
           "platform": "tt",
           "post_id": "p_inbox_url~v2.7725067870208428040",
           "mode": "photo_inbox",
-          "privacy": "inbox",
+          "privacy": "PUBLIC",
           "slides": 7,
-          "status": "SEND_TO_USER_INBOX",
-          "url": "เปิดแอป TikTok หลัก → Inbox (กล่องข้อความ) → System notifications เพื่อเลือกเพลงแล้วโพสต์!",
-          "fallback_reason": "studio_error: TikTok Studio อัปโหลดไฟล์นานเกินกำหนด (timeout)"
+          "status": "PUBLISHED",
+          "url": "https://www.tiktok.com/@the.money.ness",
+          "published_from_inbox_at": "2027-01-01 22:30"
         }
       },
       "stats": {},
