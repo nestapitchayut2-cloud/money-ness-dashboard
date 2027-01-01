@@ -1,6 +1,46 @@
 {
-  "updated": "2027-01-01 08:39",
+  "updated": "2027-01-01 19:08",
   "posts": [
+    {
+      "id": "fire-ep04",
+      "title": "EP.04 FIRE — Freedom, or Just Running Away from a Job You Hate? (English Journal)",
+      "kind": "video",
+      "published_at": "2027-01-01 19:08",
+      "date": "2027-01-01",
+      "platforms": {
+        "fb": {
+          "platform": "fb",
+          "post_id": "1691104525886441",
+          "thumbnail_set": true,
+          "url": "https://www.facebook.com/100488735895510/videos/1691104525886441"
+        },
+        "ig": {
+          "platform": "ig",
+          "post_id": "17950783242368382",
+          "slides": 1,
+          "thumbnail_set": true,
+          "url": "https://www.instagram.com/reel/Dhpw1soBYm_/"
+        },
+        "tt": {
+          "platform": "tt",
+          "post_id": "studio_1798805259",
+          "mode": "studio_public",
+          "privacy": "PUBLIC",
+          "status": "PUBLISHED",
+          "url": "https://www.tiktok.com/@the.money.ness",
+          "studio_url": "https://www.tiktok.com/tiktokstudio/content"
+        },
+        "yt": {
+          "platform": "yt",
+          "post_id": "-zbQSCK5Ma4",
+          "privacy": "public",
+          "thumbnail_set": true,
+          "url": "https://youtu.be/-zbQSCK5Ma4"
+        }
+      },
+      "stats": {},
+      "notes": ""
+    },
     {
       "id": "quote-card_24_letgo-1218",
       "title": "💬 Quote Card #24 — Letting Go Makes Room for What's Next (ปล่อยวาง)",

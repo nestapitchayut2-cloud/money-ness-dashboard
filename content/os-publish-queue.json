@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01 08:39",
+  "updated": "2027-01-01 19:08",
   "platforms": {
     "fb": {
       "name": "Facebook Page",
@@ -399,19 +399,50 @@
         "tt",
         "yt"
       ],
-      "status": "scheduled",
+      "status": "published",
       "approved": true,
       "scheduled_at": "2027-01-01 19:00",
       "created_at": "2026-12-20 18:47",
-      "updated_at": "2026-12-28 09:56",
-      "published_at": "",
+      "updated_at": "2027-01-01 19:08",
+      "published_at": "2027-01-01 19:08",
       "slide_count": 1,
       "previews": [
-        "media-outbox/fire-ep04/cover-fire-ep04.png"
+        "media-outbox/fire-ep04/cover-fire-ep04.png",
+        "media-outbox/fire-ep04/cover-reel.jpg"
       ],
       "caption_fb": "Monday morning. 6:00 AM. The alarm rings. ⏰\nAnd your very first thought is: \"How many more years of this?\"\n\nI noticed a funny pattern in myself: I never search for early retirement (FIRE) videos on a Saturday afternoon — always on a **Sunday night**.\n\nSaying \"just survive 10 more years, then life begins\" isn't a financial plan — **it's a prison countdown.**\nBecause running away from a bad Monday doesn't automatically build a good Tuesday. If you only know what you hate, a full bank account just buys you a bigger empty room.\n\nKeep saving. Keep investing for options and a strong safety net — just stop treating money as a magic escape door. **Building a life you don't need to escape from is way cheaper than retiring at 40.** 🌿\n\n🇹🇭 **สรุปสั้นๆ:** เคยถามตัวเองไหมว่าเราอยากทำ FIRE เพราะอยากมีอิสรภาพจริงๆ หรือแค่เกลียดเช้าวันจันทร์? การทนอีก 10 ปีเพื่อรอหลุดพ้นไม่ใช่แผนการเงิน แต่คือการนับถอยหลังออกจากคุก — เราควรออมและลงทุนเพื่อสร้าง \"ทางเลือก\" ไปพร้อมๆ กับการออกแบบชีวิตวันอังคารที่เราอยากตื่นมาเจอครับ\n\n📒 **IELTS Vocab:** uncomfortable (ชวนอึดอัดแต่ต้องถาม) · escape (หลีกหนี) · countdown (การนับถอยหลัง) · fast-forward (กรอไปข้างหน้า) · safety net (ตาข่ายรองรับความเสี่ยง)\n\n💬 If you didn't have to work tomorrow, what would your random Tuesday morning look like? Comment below! 👇\n\n#TheMoneyNess #EnglishJournal #FIRE #LifeDesign #PersonalFinance",
       "caption_ig": "Monday 6:00 AM. Alarm rings. ⏰\nDo you actually want freedom — or do you just hate your job?\n\n🔴 Escape FIRE: survive 10 years → prison countdown\n🟢 Design Life: save for options + fix small things today\n\n\"Running away from a bad Monday doesn't build a good Tuesday.\"\n\n🇹🇭 สร้างชีวิตที่เราไม่ต้องหนีมัน ถูกกว่าเก็บเงินรีไทร์ตอน 40 เยอะครับ\n📒 Vocab: escape · countdown · sleep in · safety net\n💬 If you didn't have to work tomorrow, what would your Tuesday look like? 👇\n\n#TheMoneyNess #EnglishJournal #FIRE #LifeDesign #PersonalFinance",
-      "results": {}
+      "results": {
+        "fb": {
+          "platform": "fb",
+          "post_id": "1691104525886441",
+          "thumbnail_set": true,
+          "url": "https://www.facebook.com/100488735895510/videos/1691104525886441"
+        },
+        "ig": {
+          "platform": "ig",
+          "post_id": "17950783242368382",
+          "slides": 1,
+          "thumbnail_set": true,
+          "url": "https://www.instagram.com/reel/Dhpw1soBYm_/"
+        },
+        "tt": {
+          "platform": "tt",
+          "post_id": "studio_1798805259",
+          "mode": "studio_public",
+          "privacy": "PUBLIC",
+          "status": "PUBLISHED",
+          "url": "https://www.tiktok.com/@the.money.ness",
+          "studio_url": "https://www.tiktok.com/tiktokstudio/content"
+        },
+        "yt": {
+          "platform": "yt",
+          "post_id": "-zbQSCK5Ma4",
+          "privacy": "public",
+          "thumbnail_set": true,
+          "url": "https://youtu.be/-zbQSCK5Ma4"
+        }
+      }
     },
     {
       "id": "w9-musashi-post",
