@@ -1,6 +1,12 @@
 {
-    "updated":  "2026-12-31",
+    "updated":  "2027-01-01",
     "morningBriefs":  [
+                          {
+                              "label":  "1 ม.ค.",
+                              "day":  "ศุกร์",
+                              "topic":  "🌅 Morning Brief — ศุกร์ 1 มกราคม 2570",
+                              "path":  "content/morning/morning-brief-01jan2027.md"
+                          },
                           {
                               "label":  "31 ธ.ค.",
                               "day":  "พฤหัส",
