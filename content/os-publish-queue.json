@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01 22:30",
+  "updated": "2027-01-02 08:39",
   "platforms": {
     "fb": {
       "name": "Facebook Page",
@@ -28,6 +28,30 @@
     }
   },
   "jobs": [
+    {
+      "id": "quote-card_12_life-0102",
+      "title": "💬 การ์ดคำคม #12 — ทำซ้ำทุกวัน ชนะทำนานๆ ที",
+      "kind": "quote",
+      "media_kind": "image",
+      "platforms": [
+        "fb",
+        "ig",
+        "tt"
+      ],
+      "status": "ready",
+      "approved": false,
+      "scheduled_at": "",
+      "created_at": "2027-01-02 08:39",
+      "updated_at": "2027-01-02 08:39",
+      "published_at": "",
+      "slide_count": 1,
+      "previews": [
+        "media-outbox/quote-card_12_life-0102/card_12_life.png"
+      ],
+      "caption_fb": "วันที่ไม่มีแรงบันดาลใจคือวันที่วินัยทำงาน\nเล็กๆ แต่ทุกวัน สะสมไปไกลกว่าที่คิด\n\n#ปรัชญาชีวิต #วินัย #พัฒนาตัวเอง #habits #คำคม #ข้อคิด #คำคมสอนใจ #พัฒนาตัวเอง #themoneyness",
+      "caption_ig": "วันที่ไม่มีแรงบันดาลใจคือวันที่วินัยทำงาน\nเล็กๆ แต่ทุกวัน สะสมไปไกลกว่าที่คิด\n\n#ปรัชญาชีวิต #วินัย #พัฒนาตัวเอง #habits #คำคม #ข้อคิด #คำคมสอนใจ #พัฒนาตัวเอง #themoneyness",
+      "results": {}
+    },
     {
       "id": "quote-card_13_wisdom-0101",
       "title": "💬 การ์ดคำคม #13 — เรียนจากความผิดของคนอื่น",
