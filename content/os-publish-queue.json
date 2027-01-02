@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02 09:27",
+  "updated": "2027-01-02 19:05",
   "platforms": {
     "fb": {
       "name": "Facebook Page",
@@ -86,19 +86,43 @@
         "ig",
         "tt"
       ],
-      "status": "scheduled",
+      "status": "published",
       "approved": true,
       "scheduled_at": "2027-01-02 19:00",
       "created_at": "2026-12-30 08:39",
-      "updated_at": "2026-12-30 10:02",
-      "published_at": "",
+      "updated_at": "2027-01-02 19:05",
+      "published_at": "2027-01-02 19:05",
       "slide_count": 1,
       "previews": [
+        "media-outbox/quote-card_09_life-1230/card_09_life-ig.jpg",
         "media-outbox/quote-card_09_life-1230/card_09_life.png"
       ],
       "caption_fb": "เรามักบอกว่า \"ไม่มีเวลา\" ทั้งที่จริงคือ \"ยังไม่ได้จัดลำดับ\"\nลองจดว่าวันนี้เวลาหายไปกับอะไรบ้าง คำตอบมักทำให้ตกใจ\n\n#ปรัชญาชีวิต #บริหารเวลา #mindset #ใช้ชีวิต #คำคม #ข้อคิด #คำคมสอนใจ #พัฒนาตัวเอง #themoneyness",
       "caption_ig": "เรามักบอกว่า \"ไม่มีเวลา\" ทั้งที่จริงคือ \"ยังไม่ได้จัดลำดับ\"\nลองจดว่าวันนี้เวลาหายไปกับอะไรบ้าง คำตอบมักทำให้ตกใจ\n\n#ปรัชญาชีวิต #บริหารเวลา #mindset #ใช้ชีวิต #คำคม #ข้อคิด #คำคมสอนใจ #พัฒนาตัวเอง #themoneyness",
-      "results": {}
+      "results": {
+        "fb": {
+          "platform": "fb",
+          "post_id": "100488735895510_1179689397985773",
+          "url": "https://www.facebook.com/100488735895510_1179689397985773"
+        },
+        "ig": {
+          "platform": "ig",
+          "post_id": "18135364675893126",
+          "slides": 1,
+          "thumbnail_set": false,
+          "url": "https://www.instagram.com/p/DhsVg9SBAzo/"
+        },
+        "tt": {
+          "platform": "tt",
+          "post_id": "studio_1798891555",
+          "mode": "studio_public",
+          "privacy": "PUBLIC",
+          "status": "PUBLISHED",
+          "url": "https://www.tiktok.com/@the.money.ness",
+          "studio_url": "https://www.tiktok.com/tiktokstudio/content",
+          "mood_track": "Calm reflective piano (music-hopeful-piano.mp3)"
+        }
+      }
     },
     {
       "id": "lifedesign-ep01-reel-2",
