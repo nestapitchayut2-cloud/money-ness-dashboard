@@ -139,8 +139,8 @@
       "review_date": "2027-01-02",
       "post_range": "4–10 ม.ค. 2570",
       "theme": "หุ้นไทยใกล้ตัว (CPALL / 7-Eleven) + การเลือกประกัน + ถ่าย YouTube ไทย รอบ 2",
-      "status": "planned",
-      "proposed_at": "",
+      "status": "proposed",
+      "proposed_at": "2027-01-02 09:09",
       "approved_at": "",
       "rendered_at": "",
       "reminded_sunday_at": "",
@@ -188,7 +188,8 @@
           "source": "Projects/Quick-Content-Quotes/"
         }
       ],
-      "flex_note": "เสาร์ 9 ม.ค. (เช้า) = 🎥 ถ่ายทำ Track B รอบที่ 2 (Life Design EP.2 + D:Code EP.71 ตอนที่ 2)"
+      "flex_note": "เสาร์ 9 ม.ค. (เช้า) = 🎥 ถ่ายทำ Track B รอบที่ 2 (Life Design EP.2 + D:Code EP.71 ตอนที่ 2)",
+      "discord_message_id": 1588740987818344562
     }
   ],
   "filming_batches": [
