@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2027-01-02",
   "items": [
+    {
+      "word": "remuneration",
+      "meaning": "ค่าตอบแทนหรือเงินที่จ่ายให้ตามสัญญาหรือผลงาน",
+      "example": "\"Executive remuneration packages are increasingly tied to long-term profit targets rather than short-term share prices.\"",
+      "cat": "IELTS"
+    },
+    {
+      "word": "switching cost",
+      "meaning": "ต้นทุนหรือความยุ่งยากที่ลูกค้าต้องแบกรับหากเปลี่ยนไปใช้คู่แข่ง",
+      "example": "\"Cloud software providers create a high switching cost once a company stores years of operational data on their platform.\"",
+      "cat": "IELTS"
+    },
+    {
+      "word": "deferred revenue",
+      "meaning": "รายได้รับล่วงหน้า (ได้เงินสดมาก่อน แต่ยังต้องส่งมอบบริการในอนาคต)",
+      "example": "\"Annual gym memberships generate strong upfront cash flow, though accountants record the balance as deferred revenue until services are delivered.\"",
+      "cat": "IELTS"
+    },
+    {
+      "word": "subsidize",
+      "meaning": "อุดหนุนหรือนำกำไรจากส่วนหนึ่งมาช่วยแบกรับต้นทุนอีกส่วนหนึ่ง",
+      "example": "\"Streaming platforms sometimes subsidize low monthly fees with advertising income to expand their subscriber base quickly.\"",
+      "cat": "IELTS"
+    },
+    {
+      "word": "devaluation",
+      "meaning": "การลดลงของมูลค่า (เช่น ค่าเงิน แต้มสะสม หรือสินทรัพย์)",
+      "example": "\"Frequent devaluation of reward points erodes customer trust and pushes cardholders toward simple cashback alternatives.\"",
+      "cat": "IELTS"
+    },
     {
       "word": "conversion rate",
       "meaning": "อัตราการเปลี่ยนผู้เข้าชมหรือผู้เลือกดูสินค้าให้กลายเป็นผู้ซื้อจริง",

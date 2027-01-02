@@ -1,6 +1,56 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2027-01-02",
   "ideas": [
+    {
+      "id": "news-2027-01-02-01",
+      "week": "2027-01-02",
+      "grade": "yellow",
+      "flavor": "แกะ",
+      "stream": "flagship",
+      "title": "แกะโมเดล \"ธนาคารขายไมล์\" ของสายการบิน (Delta–AmEx $8B+/ปี & Southwest ยกเครื่อง 1 ม.ค. 2027) — ทำไมขายแต้มกำไรดีกว่าขายตั๋ว",
+      "why": "1 ม.ค. 2027 Southwest ยกเครื่อง Rapid Rewards ผูกสถานะกับบัตรเครดิตเต็มรูปแบบ ตามรอย Delta ที่โกยค่าตอบแทนจาก AmEx กว่า $8.2–$9B/ปี — จังหวะตรงช่วงเดินทางปีใหม่และเชื่อมตรงธีม IELTS สัปดาห์นี้",
+      "source": "Southwest Rapid Rewards 1 ม.ค. 2027 · Delta–AmEx filings / Nilson Report"
+    },
+    {
+      "id": "news-2027-01-02-02",
+      "week": "2027-01-02",
+      "grade": "yellow",
+      "flavor": "กลไก",
+      "stream": "flagship",
+      "title": "ปีแรกที่ US Spot Bitcoin ETF เงินไหลออกสุทธิ -$7.29 พันล้าน และ BTC ปิดปี -43.6% — ทำไม ETF ไม่ใช่ \"เกราะกันดอย\"",
+      "why": "ปิดงบปี 2026 เป็นปีแรกในประวัติศาสตร์ที่ US Spot BTC ETF เงินไหลออกสุทธิทั้งปี (-$7.29B) และ BTC ยืนต่ำกว่า $50k รับปีใหม่ 2027 — จังหวะทบทวนพอร์ตต้นปีเรื่องกลไก ETF Flow และ Position Sizing",
+      "source": "Cointelegraph / Crypto.news / The Block 31 ธ.ค. 2026 – 2 ม.ค. 2027 (BTC ~$49k, 2026 -43.6%, ETF -$7.29B)"
+    },
+    {
+      "id": "news-2027-01-02-03",
+      "week": "2027-01-02",
+      "grade": "white",
+      "flavor": "แกะ",
+      "stream": "flagship",
+      "title": "แกะศึก VOO vs SPY — ทำไมค่าธรรมเนียมต่างกันแค่ 0.06% ถึงดัน Vanguard แซง BlackRock ขึ้นเบอร์ 1 ตลาด ETF โลก",
+      "why": "",
+      "source": "Morningstar / Webull / ETF.com ธ.ค. 2026 (VOO AUM >$1.1T, TER 0.03% vs SPY 0.0945%, Vanguard #1 US ETF)"
+    },
+    {
+      "id": "news-2027-01-02-04",
+      "week": "2027-01-02",
+      "grade": "white",
+      "flavor": "กลไก",
+      "stream": "flagship",
+      "title": "FOMC Minutes สายเหยี่ยว ดันบอนด์ยีลด์สหรัฐฯ แตะ 5.21% และเยนอ่อนจ่อ 163 — กลไก \"ส่วนต่างดอกเบี้ย\" ดันบาท-กดทองยังไง",
+      "why": "",
+      "source": "FOMC Minutes 30 ธ.ค. 2026 (Fed funds 4.00–4.25%) · Nasdaq / Investing.com 31 ธ.ค. 2026 (US10Y ~5.21%, USD/JPY 163, USD/THB 34.11)"
+    },
+    {
+      "id": "news-2027-01-02-05",
+      "week": "2027-01-02",
+      "grade": "white",
+      "flavor": "กลไก",
+      "stream": "flagship",
+      "title": "สรุปบทเรียนตลาดปี 2026: SET พลิกบวก +18% รอบ 4 ปี ส่วน S&P 500 ลบ 4 เดือนติดแต่ทั้งปียัง +6.1% — ทำไมคนรอ \"จังหวะเป๊ะ\" มักตกรถ",
+      "why": "",
+      "source": "SET / Bangkok Post 30 ธ.ค. 2569 (SET 1,487.13, +18.06%) · Nasdaq / Admiral Markets 31 ธ.ค. 2026 (S&P 500 7,265.61, +6.14%)"
+    },
     {
       "id": "news-2026-12-26-01",
       "week": "2026-12-26",
@@ -150,57 +200,6 @@
       "title": "psych-money-ep02",
       "why": "ไอเดียจากมือถือ (Discord #ideas-content)",
       "source": "Discord #ideas-content"
-    },
-    {
-      "id": "mobile-20261216-095718",
-      "week": "2026-12-16",
-      "grade": "yellow",
-      "flavor": "กลไก",
-      "stream": "flagship",
-      "title": "Ref สไตล์คลิป Human-Connect ถือไมค์จิ๋วริมหน้าต่าง (bbambiely — 4.1K shares)",
-      "why": "FaceTime vibe ใกล้กล้อง แสงธรรมชาติ ซับ 2 ภาษาบางๆ ไม่มีเอฟเฟกต์รกตา — เหมาะกับ English Journal ฝั่งปมชีวิต/การเงิน (ขยันเพราะกลัว / FIRE / Life Design EP.1) · URL: https://www.facebook.com/reel/2127765014505069/",
-      "source": "Discord #ideas-content"
-    },
-    {
-      "id": "mobile-20261215-221102",
-      "week": "2026-12-15",
-      "grade": "yellow",
-      "flavor": "กลไก",
-      "stream": "flagship",
-      "title": "แบบ 1 การ์ตูนลายเส้นสมุดโน้ต (0 Token)",
-      "why": "ไอเดียจากมือถือ (Discord #ideas-content)",
-      "source": "Discord #ideas-content"
-    },
-    {
-      "id": "mobile-20261215-215744",
-      "week": "2026-12-15",
-      "grade": "yellow",
-      "flavor": "กลไก",
-      "stream": "flagship",
-      "title": "@everyone เหมือนเราคุย Format ในการทำโพสต์ตัว 7 สไลด์ว่าจะต้องเป็นภาษาอังกฤษเป็นหลักและมีคำแปลอธิบายภาษาไทยควบคู่ไม่ใช่หรอ",
-      "why": "ไอเดียจากมือถือ (Discord #ideas-content)",
-      "source": "Discord #ideas-content"
-    },
-    {
-      "id": "news-2026-12-05-01",
-      "week": "2026-12-05",
-      "grade": "red",
-      "flavor": "กลไก",
-      "stream": "flagship",
-      "title": "Bitcoin หลุด 50,000 ดอลลาร์ครั้งแรกตั้งแต่ปี 2024 เพราะคำเตือน 'ควอนตัม' ที่ไม่ได้บอกว่าระบบไหนเสี่ยง — ข่าวที่ยังไม่มีหลักฐานทำให้ตลาดร่วง 14% ในวันเดียวได้ยังไง",
-      "why": "พฤหัส 3 ธ.ค. BTC -14% ศุกร์ -6% ต่ำกว่า $50k, long โดนบังคับปิด ~$1.45B มากเป็นอันดับ 2 ตั้งแต่ 2021, Fear & Greed เหลือ 6 — เป็นข่าวทั้งวงการ คนที่ถือ BTC จะถามว่า 'ควอนตัมจะทำให้ BTC เป็นศูนย์ไหม' ต้องตอบแบบแยกข้อเท็จจริงกับความกลัว (ผู้เชี่ยวชาญหลายคนบอกหลักฐานยังบางมาก)",
-      "source": "CoinDesk 3 ธ.ค. 2026 · Yahoo Finance/TheStreet 4 ธ.ค. 2026 (BTC $49,795) · Admirals 4 ธ.ค. 2026",
-      "used": "W7"
-    },
-    {
-      "id": "news-2026-12-05-02",
-      "week": "2026-12-05",
-      "grade": "yellow",
-      "flavor": "แกะ",
-      "stream": "flagship",
-      "title": "แกะ Oracle — สัญญา $300B กับ OpenAI = ~45% ของงานในมือ: เมื่อลูกค้ารายเดียวชะลอ คนที่กู้มาสร้าง data center เก็บหนี้ไว้เอง",
-      "why": "ศุกร์ 4 ธ.ค. WSJ รายงานรายได้ OpenAI ต่ำกว่าเป้าภายในเกือบ 20% → Oracle -9.4%, CoreWeave -12%, NVDA -7.8% ในวันเดียว — เคสสดสอนความเสี่ยงลูกค้ากระจุกตัว",
-      "source": "Motley Fool 4 ธ.ค. 2026 (อ้าง WSJ) · Oracle backlog $664B ณ ต.ค."
     }
   ]
 }
